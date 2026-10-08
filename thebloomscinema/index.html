@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Blooms maps ecological blooms, speculation, and capitalist enclosures through an interactive sci-fi diagram of metabolic and financial entanglements.">
+  <title>The Blooms</title>
+  <link rel="icon" type="image/png" href="spider-web.png">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600&family=Barlow+Condensed:ital,wght@0,300;0,400;0,500;0,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="openingSequence" class="opening-sequence active" aria-hidden="false">
+    <div id="openingContent" class="opening-content title-card" role="button" tabindex="0" aria-label="Advance opening sequence">
+      <div id="openingTitle" class="opening-title">The Blooms</div>
+      <div id="openingCredit" class="opening-credit hidden-card">a film by Noam Youngrak Son</div>
+    </div>
+  </div>
+
+  <div id="transitionOverlay" class="transition-overlay" aria-hidden="true"></div>
+
+  <div id="container">
+    <main id="mainContent">
+      <section id="cinema" class="cinema-card" aria-label="Film screening">
+        <div class="cinema-image-wrapper"><img id="cinemaImage" src="img/default.jpg" alt="Film still" /></div>
+        <div class="subtitle-space"><div id="caption" role="status" aria-live="polite"></div></div>
+      </section>
+
+      <aside id="diagramDock" class="diagram-dock ui-visible" aria-label="Navigation">
+        <button id="mapButton" class="map-handle" aria-expanded="false" aria-controls="mapPanel">◌ navigate <span id="mapArrow">↗</span></button>
+        <div id="mapPanel" class="map-panel">
+          <div class="map-topline">
+            <span class="popup-title">The Blooms</span>
+            <div class="popup-actions">
+              <button id="fullscreenButton" class="text-button" title="Fullscreen">fullscreen</button>
+            </div>
+          </div>
+          <div id="diagram"></div>
+          <div id="modeControl">
+            <span id="modeLabel">manual</span>
+            <label class="switch" aria-label="Playback mode">
+              <input type="checkbox" id="modeToggle">
+              <span class="slider"></span>
+            </label>
+            <span class="mode-end-label">auto</span>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
