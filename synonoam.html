@@ -118,7 +118,43 @@ button:hover{border-color:var(--green);background:#f1f8ee}
  .card.category{padding:5px 3px 20px}
  .card-set-count{right:5px;bottom:5px;font-size:9px}
 }
-</style></head><body><header><div><h1>synonoam</h1><small>synonym solitaire</small></div><div class="tools"><button id="undo">Undo</button><button id="hint">Hint</button><button id="new">New game</button><button id="help">Rules</button></div></header><main><div class="meta"><span>Placed <strong id="score">0 / 0</strong></span><div class="bar"><span id="progress" style="width:0"></span></div><span>Moves <strong id="moves">0</strong></span><span>Deal <strong id="dealId">—</strong></span><span id="source">Loading WordNet…</span></div><p class="label">Sets</p><section class="foundations" id="foundations"></section><p class="label">Tableau</p><section class="tableau" id="tableau"></section><div class="bottom"><div><p class="label">Draw</p><div class="deck" id="deck"></div></div><div><p class="label">Waste</p><div class="waste-pair"><div class="waste" id="waste0"></div><div class="waste" id="waste1"></div></div></div><div class="info"><b id="last">Match synonyms.</b><div id="wordnetStatus" class="data-status"></div><div id="definition" class="definition" aria-live="polite">Select a word to read its definition.</div></div></div><div class="notice" id="notice" role="status"></div><div class="legend">WordNet 3.1 synonyms · US English spellings (SCOWL)</div></main><script id="americanLexicon" type="text/plain">
+
+/* Reliable mobile drawing: the stock itself is a native button and both its
+   face-down graphic and count are transparent to pointer targeting. */
+.deck{appearance:none;-webkit-appearance:none;padding:0;font:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent;cursor:pointer}
+.deck .card,.deck .count{pointer-events:none}
+.deck:focus-visible{outline:3px solid #005a9c;outline-offset:3px}
+.deck:disabled{opacity:.7;cursor:default}
+
+/* Accessible drag feedback: blue = acceptable, burnt orange = rejected.
+   Solid/dashed outlines and text labels give non-color cues as well. */
+.slot.valid,.column.valid,.waste.valid{
+ background:#dfedf9!important;
+ outline:3px solid #005a9c!important;outline-offset:2px;
+}
+.slot.invalid,.column.invalid,.waste.invalid{
+ background:#f9e9d8!important;
+ outline:3px dashed #a14c00!important;outline-offset:2px;
+}
+.slot.valid::after,.column.valid::after,.waste.valid::after,
+.slot.invalid::after,.column.invalid::after,.waste.invalid::after{
+ position:absolute;right:4px;bottom:4px;z-index:90;
+ font:700 10px/1.15 Arial,Helvetica,sans-serif;
+ padding:3px 5px;border-radius:3px;pointer-events:none;
+ box-shadow:0 1px 3px #18362433;
+}
+.slot.valid::after,.column.valid::after,.waste.valid::after{
+ content:"✓ Place";background:#005a9c;color:#fff;
+}
+.slot.invalid::after,.column.invalid::after,.waste.invalid::after{
+ content:"× No match";background:#a14c00;color:#fff;
+}
+@media(max-width:650px){
+ .slot.valid::after,.column.valid::after,.slot.invalid::after,.column.invalid::after{
+  left:2px;right:2px;bottom:3px;text-align:center;padding:3px 1px;font-size:8px;
+ }
+}
+</style></head><body><header><div><h1>synonoam</h1><small>synonym solitaire</small></div><div class="tools"><button id="undo">Undo</button><button id="hint">Hint</button><button id="new">New game</button><button id="help">Rules</button></div></header><main><div class="meta"><span>Placed <strong id="score">0 / 0</strong></span><div class="bar"><span id="progress" style="width:0"></span></div><span>Moves <strong id="moves">0</strong></span><span>Deal <strong id="dealId">—</strong></span><span id="source">Loading WordNet…</span></div><p class="label">Sets</p><section class="foundations" id="foundations"></section><p class="label">Tableau</p><section class="tableau" id="tableau"></section><div class="bottom"><div><p class="label">Draw</p><button class="deck" id="deck" type="button" aria-label="Draw two cards"></button></div><div><p class="label">Waste</p><div class="waste-pair"><div class="waste" id="waste0"></div><div class="waste" id="waste1"></div></div></div><div class="info"><b id="last">Match synonyms.</b><div id="wordnetStatus" class="data-status"></div><div id="definition" class="definition" aria-live="polite">Select a word to read its definition.</div></div></div><div class="notice" id="notice" role="status"></div><div class="legend">WordNet 3.1 synonyms · US English spellings (SCOWL)</div></main><script id="americanLexicon" type="text/plain">
 H4sIAAAAAAAC/3S97bqbsM61+/85EY6LBjdhlUCWgbT06Lc1xpAsut59XXNGt+RvY4wxxoz/N47t79X+l3luv3X6jvVXwLAHkn5vy0+Hb2m2H+1vtP+HfneI
 eT8gf+H33CUGBwQdf8LTsq3FJT0YAd4f/pZaAuQAsU7b6rJMnZbLeV6fju+yHpmHiALAn8LficKDkAZ5oXjxV15fnmgjuSvp/RWxvFIscj0KfycK93qkBA9G
 eHiIWaoychzbXAOGbgP9mcelSTtMOE52bBCuwQVxyEfBD8L/KPp14dZdDhd/Zb4gtoO/gzSIip/ylZhZXscp8d6ZBXUFR7grw35Tk7Z5YmZ7bOeyvX90MuM0
@@ -4621,7 +4657,7 @@ function render(){
  const deck=document.getElementById('deck');deck.replaceChildren();
  if(state.deck.length){const back=document.createElement('div');back.className='card back';deck.append(back)}
  else{const label=document.createElement('span');label.textContent=state.wastes.some(w=>w.length)?'Recycle':'Empty';deck.append(label)}
- const count=document.createElement('span');count.className='count';count.textContent=state.deck.length;deck.append(count);deck.onclick=draw;
+ const count=document.createElement('span');count.className='count';count.textContent=state.deck.length;deck.append(count);deck.setAttribute('aria-label',state.deck.length?`Draw up to two cards. ${state.deck.length} remaining.`:'Recycle waste cards into draw pile.');deck.disabled=!state.deck.length&&!state.wastes.some(w=>w.length);
  for(let i=0;i<2;i++){
   const waste=document.getElementById('waste'+i);waste.replaceChildren();const pile=state.wastes[i];
   if(pile.length)waste.append(cardEl(pile.at(-1),{zone:'waste',i}));else waste.textContent='Empty';
@@ -4694,6 +4730,30 @@ function hint(){
  for(const src of sources)for(let i=0;i<TABLEAU_COLUMNS;i++)if(canMove(src,{zone:'column',i})){say('Try moving '+peek(src)[0].word+' → column '+(i+1)+'.');return}
  say('No available move. Draw or undo.');
 }
+// Keep the draw target stable during re-rendering. Native button clicks cover
+// keyboard, mouse and assistive technologies; touch pointer-up is handled
+// directly to avoid intermittent synthesized click behavior in mobile Safari.
+const drawButton=document.getElementById('deck');
+let drawTouchStart=null, lastTouchDrawAt=-Infinity;
+drawButton.addEventListener('pointerdown',e=>{
+ if(e.pointerType!=='touch'&&e.pointerType!=='pen')return;
+ drawTouchStart={id:e.pointerId,x:e.clientX,y:e.clientY};
+});
+drawButton.addEventListener('pointercancel',()=>{drawTouchStart=null});
+drawButton.addEventListener('pointerup',e=>{
+ if(!drawTouchStart||e.pointerId!==drawTouchStart.id)return;
+ const start=drawTouchStart;drawTouchStart=null;
+ if(Math.hypot(e.clientX-start.x,e.clientY-start.y)>14)return;
+ e.preventDefault();
+ lastTouchDrawAt=performance.now();
+ if(!drawButton.disabled&&state)draw();
+});
+drawButton.addEventListener('click',e=>{
+ // Ignore the click synthesized after a touch draw; a second physical tap
+ // still produces a new pointer-up draw, regardless of the interval.
+ if(performance.now()-lastTouchDrawAt<750){e.preventDefault();return}
+ if(!drawButton.disabled&&state)draw();
+});
 document.addEventListener('dragstart',e=>e.preventDefault());
 document.addEventListener('selectstart',e=>{if(e.target.closest('.card,.column,.slot,.deck,.waste'))e.preventDefault()});
 document.getElementById('new').onclick=()=>{if(wordnetReady)newGame();else loadWordnet()};
