@@ -1,160 +1,141 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Synonoam — synonym solitaire</title><style>
-:root{font-family:Arial,Helvetica,sans-serif;color:#222;background:#fafafa}*{box-sizing:border-box}body{margin:0}button,select{font:inherit}button{cursor:pointer}header{max-width:1050px;margin:auto;padding:25px 18px 15px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid #ddd}h1{font-size:29px;letter-spacing:-1.3px;margin:0;font-weight:750}header small{color:#777;font-size:12px}.tools{display:flex;gap:7px;flex-wrap:wrap}button{border:1px solid #ddd;border-radius:5px;background:#fff;padding:9px 12px;color:#222}button:hover{border-color:#777}button:disabled{opacity:.4;cursor:default}main{max-width:1050px;margin:auto;padding:22px 18px 60px}.meta{display:flex;gap:22px;align-items:center;flex-wrap:wrap;font-size:13px;color:#666;margin-bottom:25px}.meta strong{color:#222}.bar{height:5px;background:#e9e9e9;flex:1;min-width:70px;border-radius:8px}.bar span{display:block;background:#222;height:100%;transition:width .2s}.label{font-size:11px;text-transform:uppercase;letter-spacing:1.6px;color:#777;margin:0 0 12px}.foundations,.tableau{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.foundations{margin-bottom:29px}.slot{min-height:104px;border:1px dashed #ccc;border-radius:6px;position:relative;display:flex;align-items:center;justify-content:center;color:#aaa;font-size:12px}.slot .card{width:100%;height:100%;position:absolute;inset:0}.slot.valid,.column.valid,.waste.valid{background:#e5f4e8!important;outline:2px solid #3c9a5e;outline-offset:2px}.slot.invalid,.column.invalid,.waste.invalid{outline:2px solid #d66}.slot-name{position:absolute;bottom:8px;font-size:10px;color:#999;pointer-events:none}.slot:has(.card) .slot-name{display:none}.slot.has-category{padding-top:23px}.slot.has-category .card{top:23px;height:calc(100% - 23px)}.foundation-title{position:absolute;top:0;left:0;right:0;height:24px;padding:5px 7px;background:#222;color:white;font-size:11px;font-weight:700;text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border-radius:5px 5px 0 0;z-index:30;pointer-events:none}.column{position:relative;height:var(--tableau-height,260px);border-radius:6px;background:#f0f0f0;border:1px solid #e3e3e3;transition:background .1s}.card{border:1px solid #bbb;background:#fff;border-radius:6px;display:flex;align-items:center;justify-content:center;text-align:center;padding:9px 5px;font-size:clamp(12px,1.8vw,19px);font-weight:600;overflow-wrap:anywhere;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none;position:absolute;left:0;right:0;height:96px;box-shadow:0 2px 0 #e7e7e7}.card.back{background:#e6e6e6;border-color:#d4d4d4;background-image:repeating-linear-gradient(45deg,transparent,transparent 10px,#dadada 10px,#dadada 11px)}.card.front{cursor:grab}.card.front:active{cursor:grabbing}.card.selected{border:2px solid #111;z-index:12!important}.card.dragging{opacity:.25}.card.drag-hidden{visibility:hidden}.drag-bundle{position:fixed;z-index:1000;pointer-events:none;transform:rotate(-2deg)}.drag-bundle .card{position:absolute;left:0;right:0;width:100%;box-shadow:0 5px 16px #0002}.card.category{background:#222;color:white;border-color:#222}.card .tag{position:absolute;bottom:8px;font-size:9px;font-weight:400;color:#888}.card.category .tag{color:#aaa}.card.ghost{position:fixed!important;z-index:1000!important;pointer-events:none;opacity:.95;box-shadow:0 8px 22px #0002;transform:rotate(-2deg)}.bottom{display:flex;gap:15px;margin-top:26px;align-items:flex-start;flex-wrap:wrap}.deck,.waste{position:relative;width:120px;height:96px;flex:none;border:1px dashed #ccc;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#999;font-size:12px}.deck{cursor:pointer}.deck .card,.waste .card{inset:0;width:100%;height:100%}.deck .count{position:absolute;right:6px;bottom:6px;font-size:12px;color:#555;background:white;padding:2px 5px;border-radius:3px;z-index:2}.info{flex:1;min-width:180px;font-size:13px;line-height:1.5;color:#666}.info b{color:#222}.notice{min-height:22px;margin-top:20px;font-size:13px;color:#555}.legend{margin-top:26px;border-top:1px solid #e5e5e5;padding-top:16px;font-size:12px;color:#888;line-height:1.6}.pill{font-size:11px;border:1px solid #ddd;padding:4px 7px;border-radius:4px}.overlay{position:fixed;inset:0;background:#0008;display:grid;place-items:center;z-index:2000}.dialog{background:white;max-width:420px;margin:20px;padding:25px;border-radius:8px;line-height:1.6}.dialog h2{margin:0 0 8px}.dialog p{font-size:14px;color:#555}.dialog button{background:#222;color:white}@media(max-width:650px){header{padding-top:17px}main{padding:18px 10px}.foundations,.tableau{gap:5px}.card{height:75px;font-size:clamp(10px,2.8vw,15px);padding:5px 2px}.slot{min-height:83px}.column{height:var(--tableau-height,230px)}.deck,.waste{width:85px;height:75px}.meta{gap:10px}.card .tag{font-size:8px;bottom:4px}.slot-name{font-size:9px}}
-
-html,body,button,.card,.column,.slot,.deck,.waste,.drag-bundle{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-.card,.drag-bundle{-webkit-user-drag:none}
-.slot.has-category{min-height:148px;display:block;padding:0;overflow:hidden;background:#fff}
-.slot.has-category .foundation-title{height:25px;line-height:15px;padding:5px 8px;padding-right:47px}
-.foundation-title{pointer-events:auto;cursor:help}.foundation-count{position:absolute;right:6px;top:4px;z-index:35;color:#fff;font-size:11px;font-weight:700;pointer-events:none}
-.foundation-words{position:absolute;inset:25px 0 0;display:flex;flex-direction:column;justify-content:flex-start;overflow:hidden}
-.foundation-word{height:22px;flex:0 0 22px;border-bottom:1px solid #e7e7e7;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;padding:2px 5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.foundation-word:last-child{background:#f0f0f0;flex:1;min-height:26px;font-size:clamp(12px,1.4vw,17px)}
-.column .card{overflow:hidden}
-@media(max-width:650px){.slot.has-category{min-height:138px}.foundation-word{font-size:10px;height:19px;flex-basis:19px}.foundation-title{font-size:10px}}
-
-.waste-pair{display:flex;gap:8px}.waste-pair .waste{width:108px}.definition{margin-top:12px;padding:10px 12px;border-left:2px solid #bbb;background:#f4f4f4;min-height:46px}.definition strong{color:#222}.slot.complete{border-style:solid;background:#f0f0f0;color:#666}.slot.complete .complete-label{font-size:12px;text-align:center;padding:12px}.foundation-word{cursor:help}.foundation-word:hover{background:#eee}.card.front{cursor:grab}.column .card.front{touch-action:none}.column .card.front:not(:last-child){align-items:flex-start;justify-content:center;padding-top:7px}.column .card.front:not(:last-child) .card-word{font-size:clamp(10px,1.2vw,14px)}.card-word{pointer-events:none}.column .card.front{transition:none}.waste-pair .card{font-size:clamp(11px,1.3vw,16px)}@media(max-width:650px){.waste-pair .waste{width:68px}.waste-pair{gap:5px}.definition{width:100%}}
-
-/* Make stacked cards readable and keep the tableau clear of the draw/waste row. */
-.tableau{align-items:start}
-.column{min-height:260px;height:var(--tableau-height,260px)}
-@media(max-width:650px){.column{min-height:230px;height:var(--tableau-height,230px)}}
-.column .card.front:not(:last-child){align-items:flex-start;justify-content:center;padding-top:7px}
-.drag-bundle .card:not(:last-child){align-items:flex-start;justify-content:center;padding-top:7px;font-size:clamp(10px,1.2vw,14px)}
-.slot.has-category .foundation-word:last-child{font-weight:700}
-.column.capped{background:#eaeaea}
-.column.capped .card.category{border-color:#222}
-
-/* Foundation titles are full words, wrapped above their own counters. */
-.slot.has-category{display:flex;flex-direction:column;justify-content:flex-start;min-height:185px;height:auto;overflow:hidden;padding:0;border-style:dashed;background:#fff}
-.foundation-head{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:flex-start;gap:6px;flex:0 0 auto;width:100%;min-height:36px;padding:7px 8px;background:#222;color:#fff;border-radius:5px 5px 0 0;cursor:pointer}
-.slot.has-category .foundation-title{position:static;flex:1;min-width:0;width:auto;height:auto;max-height:none;background:none;border-radius:0;padding:0;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;word-break:normal;text-align:left;font-size:clamp(11px,1.4vw,14px);line-height:1.18;pointer-events:none}
-.foundation-count{position:static;z-index:auto;flex:0 0 auto;font-size:11px;white-space:nowrap;line-height:1.2;pointer-events:none}
-.foundation-words{position:static;inset:auto;flex:1 0 auto;min-height:0;width:100%;overflow:visible;display:flex;flex-direction:column}
-.foundation-word{width:100%;height:auto;min-height:22px;flex:0 0 auto;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;white-space:normal;text-align:center;line-height:1.1}
-.foundation-word:last-child{min-height:30px;flex:1 0 auto}
-.slot{min-height:185px}
-.data-status{font-size:12px;margin-top:8px;color:#888}
-@media(max-width:650px){
- .slot.has-category,.slot{min-height:185px}
- .foundation-head{flex-direction:column;align-items:stretch;gap:4px;min-height:50px;padding:6px 4px}
- .slot.has-category .foundation-title{font-size:clamp(9px,2vw,12px);line-height:1.12;overflow-wrap:anywhere}
- .foundation-count{text-align:right;font-size:10px}
- .foundation-word{font-size:10px;min-height:19px;flex-basis:auto;padding:3px 1px}
- .foundation-word:last-child{font-size:10px;min-height:24px}
- .slot-name{font-size:8px}
+:root {
+  font-family: Arial, sans-serif;
+  color: #20392b;
+  background: #d9ead3;
+  --page: #d9ead3;
+  --ink: #20392b;
+  --muted: #5c7763;
+  --dark: #244633;
+  --paper: #fbfdf9;
+  --table: #cbdcc8;
+  --back: #d3e3ce;
+  --stroke: #abc3a7;
+  --line: #c1d5bd;
+  --radius: 7px;
+  --blue: #005a9c;
+  --orange: #a14c00;
 }
-
-/* Soft green palette: page background requested as #d9ead3. */
-:root{
-  --page:#d9ead3;
-  --ink:#20392b;
-  --green:#284c3a;
-  --deep:#244633;
-  --muted:#597462;
-  --line:#a6c0a4;
-  --softline:#c2d5bd;
-  --paper:#fbfdf9;
-  --table:#cbdcc8;
-  --back:#d3e3ce;
-  --back-stripe:#b7cdb4;
-  color:var(--ink);
-  background:var(--page);
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: var(--page); color: var(--ink); }
+body, button, select { font-family: Arial, sans-serif; }
+button, .card, .column, .slot, .deck, .waste, .drag-bundle, .foundation-head {
+  -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
 }
-html,body{background:var(--page);color:var(--ink)}
-header{border-bottom-color:var(--line)}
-header small,.meta,.info,.notice,.data-status{color:var(--muted)}
-h1,.meta strong,.info b,.definition strong{color:var(--ink)}
-.label,.legend{color:#58735c}
-.legend{border-top-color:var(--softline)}
-.bar{background:#bcd1b9}
-.bar span{background:var(--green)}
-button{background:var(--paper);border-color:var(--line);color:var(--ink)}
-button:hover{border-color:var(--green);background:#f1f8ee}
-.slot,.deck,.waste{border-color:var(--line);color:var(--muted)}
-.slot{background:#e4f0de}
-.slot.has-category{background:var(--paper);border-color:var(--line)}
-.slot-name{color:#6b866e}
-.foundation-head,.card.category,.dialog button{background:var(--deep);color:#fff;border-color:var(--deep)}
-.foundation-title{background:var(--deep)}
-.foundation-count{color:#f1f8ef}
-.foundation-word{border-bottom-color:var(--softline);background:var(--paper);color:var(--ink)}
-.foundation-word:last-child{background:#e3f0de;color:var(--ink)}
-.foundation-word:hover{background:#dcebd5}
-.slot.complete{background:#c7dbc2;border-color:var(--line);color:var(--green)}
-.column,.column.capped{background:var(--table);border-color:#b4c9b1}
-.column.capped{background:#c0d5bc}
-.card{background:var(--paper);color:var(--ink);border-color:#a3baa3;box-shadow:0 2px 0 #b6cbb3}
-.card.back{background:var(--back);border-color:#b9ceb5;background-image:repeating-linear-gradient(45deg,transparent,transparent 10px,var(--back-stripe) 10px,var(--back-stripe) 11px)}
-.card.category{border-color:var(--deep);box-shadow:0 2px 0 #aec5aa}
-.card.selected{border-color:var(--green)}
-.drag-bundle .card{box-shadow:0 5px 16px #18362433}
-.deck .count{background:var(--paper);color:var(--green)}
-.definition{background:#eaf3e5;border-left-color:#678d72;color:var(--ink)}
-.slot.valid,.column.valid,.waste.valid{background:#e3f4da!important;outline-color:#3e8b54}
-.slot.invalid,.column.invalid,.waste.invalid{outline-color:#bd735f}
-.dialog{background:var(--paper);color:var(--ink)}
-.dialog p{color:var(--muted)}
-
-/* Compact mobile set slots. Empty and short sets no longer reserve 185px.
-   Longer sets grow naturally so that every selected synonym stays readable. */
-@media (max-width:650px){
- .foundations{align-items:stretch}
- .slot,.slot.has-category,.slot.complete{min-height:108px}
- .foundation-head{min-height:0;gap:2px;padding:5px 4px 4px}
- .slot.has-category .foundation-title{font-size:clamp(9px,2.4vw,11px);line-height:1.1}
- .foundation-count{font-size:9px;line-height:1.1}
- .foundation-words{flex:1 0 auto}
- .foundation-word{min-height:14px;padding:2px 1px;font-size:9px;line-height:1.08}
- .foundation-word:last-child{min-height:18px;font-size:9px}
- .slot.complete .complete-label{font-size:10px;padding:5px 2px}
+button, .card, .drag-bundle { -webkit-user-drag: none; }
+button { -webkit-appearance: none; appearance: none; -webkit-tap-highlight-color: transparent; }
+button:focus-visible, [role="button"]:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+header { max-width: 1050px; margin: auto; padding: 24px 18px 18px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; border-bottom: 1px solid var(--stroke); }
+h1 { font-size: 32px; letter-spacing: -.045em; line-height: 1.1; margin: 0 0 3px; font-weight: 700; }
+header small { display: block; color: var(--muted); font-size: 12px; line-height: 1.4; }
+.tools { display: flex; flex-wrap: wrap; gap: 8px; }
+.tools button, .dialog button, .win-again {
+  min-height: 39px; border: 1px solid var(--stroke); border-radius: var(--radius);
+  background: var(--paper); color: var(--ink); padding: 8px 14px; font-size: 14px;
+  font-weight: 600; line-height: 1.3; cursor: pointer; touch-action: manipulation;
 }
-
-/* Twelve sets / four tableau columns; black cards always show their capacity. */
-.tableau{grid-template-columns:repeat(4,minmax(0,1fr))}
-.card.category{padding-bottom:22px}
-.card-set-count{position:absolute;right:7px;bottom:6px;font-size:11px;line-height:1;font-weight:700;color:#e2f3de;pointer-events:none;letter-spacing:.1px}
-@media(max-width:650px){
- .tableau{grid-template-columns:repeat(4,minmax(0,1fr))}
- .card.category{padding:5px 3px 20px}
- .card-set-count{right:5px;bottom:5px;font-size:9px}
+.tools button:disabled { opacity: .45; cursor: default; }
+@media (hover: hover) and (pointer: fine) {
+  .tools button:not(:disabled):hover, .dialog button:hover, .win-again:hover { border-color: var(--dark); background: #f0f7ed; }
 }
-
-/* Reliable mobile drawing: the stock itself is a native button and both its
-   face-down graphic and count are transparent to pointer targeting. */
-.deck{appearance:none;-webkit-appearance:none;padding:0;font:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent;cursor:pointer}
-.deck .card,.deck .count{pointer-events:none}
-.deck:focus-visible{outline:3px solid #005a9c;outline-offset:3px}
-.deck:disabled{opacity:.7;cursor:default}
-
-/* Accessible drag feedback: blue = acceptable, burnt orange = rejected.
-   Solid/dashed outlines and text labels give non-color cues as well. */
-.slot.valid,.column.valid,.waste.valid{
- background:#dfedf9!important;
- outline:3px solid #005a9c!important;outline-offset:2px;
+main { max-width: 1050px; margin: auto; padding: 20px 18px 60px; }
+.meta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 25px; font-size: 13px; line-height: 1.5; color: var(--muted); }
+.meta strong { color: var(--ink); }
+.bar { height: 5px; border-radius: 8px; background: #bad0b7; flex: 1; min-width: 55px; }
+.bar span { display: block; height: 100%; background: var(--dark); border-radius: inherit; transition: width .2s ease; }
+.label { margin: 0 0 12px; font-size: 11px; line-height: 1.3; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+.foundations { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; align-items: stretch; margin-bottom: 28px; }
+.slot { position: relative; border: 1px dashed var(--stroke); border-radius: var(--radius); background: #e3f0de; min-height: 145px; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 12px; }
+.slot-name { position: absolute; bottom: 9px; left: 0; right: 0; text-align: center; font-size: 10px; color: var(--muted); pointer-events: none; }
+.slot.has-category { padding: 0; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-start; background: var(--paper); }
+.foundation-head { display: flex; width: 100%; gap: 6px; justify-content: space-between; align-items: flex-start; flex: 0 0 auto; padding: 8px; color: var(--paper); background: var(--dark); cursor: pointer; }
+.foundation-title { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; font-size: 12px; font-weight: 700; line-height: 1.2; }
+.foundation-count { flex: 0 0 auto; white-space: nowrap; font-size: 11px; line-height: 1.2; font-weight: 700; }
+.foundation-words { width: 100%; flex: 1 0 auto; display: flex; flex-direction: column; }
+.foundation-word { display: flex; align-items: center; justify-content: center; text-align: center; padding: 4px; overflow-wrap: anywhere; font-size: 12px; font-weight: 600; line-height: 1.2; min-height: 23px; border-bottom: 1px solid var(--line); background: var(--paper); cursor: help; }
+.foundation-word:last-child { flex: 1 0 auto; min-height: 29px; border-bottom: 0; background: #e8f2e4; }
+.slot.complete { border-style: solid; background: #c8ddc4; }
+.complete-label { text-align: center; padding: 6px; line-height: 1.45; font-size: 12px; }
+.tableau { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; align-items: start; }
+.column { position: relative; height: var(--tableau-height, 260px); min-height: 260px; border: 1px solid var(--stroke); border-radius: var(--radius); background: var(--table); }
+.column.capped { background: #c2d8be; }
+.card { position: absolute; left: 0; right: 0; height: 96px; padding: 8px 6px; border: 1px solid var(--stroke); border-radius: var(--radius); background: var(--paper); color: var(--ink); display: flex; align-items: center; justify-content: center; font-size: clamp(12px, 1.7vw, 18px); font-weight: 700; text-align: center; line-height: 1.16; overflow-wrap: anywhere; overflow: hidden; box-shadow: 0 2px 0 #afc7ab; touch-action: none; }
+.card.back { background: var(--back); background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, #b9cfb5 10px, #b9cfb5 11px); pointer-events: none; }
+.card.front { cursor: grab; }
+.card.front:active { cursor: grabbing; }
+.card.category { color: var(--paper); background: var(--dark); border-color: var(--dark); padding-bottom: 23px; }
+.card-word { pointer-events: none; }
+.card-set-count { position: absolute; right: 6px; bottom: 6px; color: #e4f2df; font-size: 11px; line-height: 1; font-weight: 700; pointer-events: none; }
+.column .card.front:not(:last-child), .drag-bundle .card:not(:last-child) { align-items: flex-start; padding-top: 7px; }
+.column .card.front:not(:last-child) .card-word, .drag-bundle .card:not(:last-child) .card-word { font-size: clamp(10px, 1.2vw, 14px); }
+.card.selected { border: 2px solid var(--blue); z-index: 12 !important; }
+.card.drag-hidden { visibility: hidden; }
+.drag-bundle { position: fixed; pointer-events: none; z-index: 1000; transform: rotate(-2deg); }
+.drag-bundle .card { width: 100%; box-shadow: 0 5px 14px #20392b24; }
+.bottom { display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap; margin-top: 28px; }
+.deck, .waste { flex: none; position: relative; width: 110px; height: 96px; display: flex; align-items: center; justify-content: center; border: 1px dashed var(--stroke); border-radius: var(--radius); color: var(--muted); background: transparent; font-size: 12px; }
+.deck { padding: 0; cursor: pointer; touch-action: manipulation; }
+.deck:disabled { opacity: .6; cursor: default; }
+.deck .card, .waste .card { inset: 0; width: 100%; height: 100%; }
+.deck .card, .deck .count { pointer-events: none; }
+.deck .count { position: absolute; z-index: 2; right: 5px; bottom: 5px; background: var(--paper); color: var(--ink); border-radius: 4px; padding: 2px 5px; font-size: 12px; font-weight: 700; }
+.waste-pair { display: flex; gap: 8px; }
+.waste-pair .waste { width: 104px; }
+.waste-pair .card { font-size: clamp(11px, 1.3vw, 16px); }
+.info { flex: 1; min-width: 180px; max-width: 100%; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.info b, .definition strong { color: var(--ink); }
+.data-status { margin-top: 7px; color: var(--muted); font-size: 12px; }
+.definition { margin-top: 12px; padding: 10px 12px; min-height: 45px; border-left: 2px solid var(--stroke); background: #edf5e9; color: var(--ink); }
+.legend { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--stroke); color: var(--muted); font-size: 12px; line-height: 1.5; }
+.slot.valid, .column.valid, .waste.valid { background: #dfedf9 !important; outline: 3px solid var(--blue); outline-offset: 1px; }
+.slot.invalid, .column.invalid, .waste.invalid { background: #f9e9d8 !important; outline: 3px dashed var(--orange); outline-offset: 1px; }
+.slot.valid::after, .column.valid::after, .waste.valid::after, .slot.invalid::after, .column.invalid::after, .waste.invalid::after { position: absolute; z-index: 90; right: 4px; bottom: 4px; padding: 3px 5px; border-radius: 3px; color: white; font: 700 10px/1.2 Arial, sans-serif; pointer-events: none; }
+.slot.valid::after, .column.valid::after, .waste.valid::after { content: '✓ Place'; background: var(--blue); }
+.slot.invalid::after, .column.invalid::after, .waste.invalid::after { content: '× No match'; background: var(--orange); }
+.overlay { position: fixed; inset: 0; z-index: 2000; display: grid; place-items: center; padding: 20px; background: #182a2280; }
+.dialog { width: min(100%, 390px); background: var(--paper); color: var(--ink); border: 1px solid var(--stroke); border-radius: var(--radius); padding: 23px; line-height: 1.55; }
+.dialog h2 { margin: 0 0 14px; font-size: 23px; letter-spacing: -.03em; }
+.dialog p { margin: 0 0 12px; color: var(--ink); font-size: 14px; }
+.dialog button { margin-top: 8px; }
+/* The celebration never intercepts the toolbar. Individual word cards fly free. */
+.victory-layer { position: fixed; inset: 0; z-index: 1200; pointer-events: none; overflow: hidden; }
+.celebrate-card { position: absolute; top: 0; left: 0; min-width: 54px; max-width: 140px; padding: 7px 9px; border: 1px solid var(--stroke); border-radius: 5px; background: var(--paper); color: var(--ink); font: 700 12px/1.1 Arial, sans-serif; text-align: center; overflow-wrap: anywhere; box-shadow: 0 3px 8px #20392b20; will-change: transform, opacity; }
+.celebrate-card.is-set { background: var(--dark); border-color: var(--dark); color: var(--paper); }
+.win-panel { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 1201; width: min(85vw, 350px); padding: 30px 24px; background: var(--paper); color: var(--ink); border: 1px solid var(--stroke); border-radius: var(--radius); box-shadow: 0 14px 60px #1c35252e; text-align: center; pointer-events: none; animation: win-appear .45s ease-out both; }
+.win-panel h2 { font: 700 clamp(38px, 10vw, 64px)/1 Arial, sans-serif; letter-spacing: -.06em; margin: 0 0 12px; }
+.win-panel p { margin: 0 0 20px; color: var(--muted); font-size: 14px; }
+.win-panel .win-again { pointer-events: auto; }
+@keyframes win-appear { from { opacity: 0; transform: translate(-50%, -44%) scale(.94); } to { opacity: 1; transform: translate(-50%, -50%) scale(1); } }
+@media (max-width: 650px) {
+  header { padding: 18px 12px 16px; gap: 15px; }
+  h1 { font-size: 32px; }
+  .tools { gap: 6px; }
+  .tools button { min-height: 38px; padding: 8px 11px; font-size: 13px; }
+  main { padding: 18px 10px 50px; }
+  .meta { gap: 9px; margin-bottom: 23px; }
+  .foundations, .tableau { gap: 5px; }
+  .foundations { margin-bottom: 24px; }
+  .slot, .slot.has-category, .slot.complete { min-height: 108px; }
+  .foundation-head { flex-direction: column; gap: 3px; padding: 5px 4px; }
+  .foundation-title { font-size: clamp(9px, 2.4vw, 11px); }
+  .foundation-count { align-self: flex-end; font-size: 9px; }
+  .foundation-word { font-size: 9px; padding: 2px 1px; min-height: 15px; }
+  .foundation-word:last-child { min-height: 18px; }
+  .slot-name { font-size: 8px; }
+  .complete-label { font-size: 10px; padding: 3px; }
+  .column { min-height: 230px; height: var(--tableau-height, 230px); }
+  .card { height: 75px; font-size: clamp(10px, 2.8vw, 15px); padding: 5px 2px; }
+  .card.category { padding: 4px 2px 19px; }
+  .card-set-count { font-size: 9px; right: 4px; bottom: 4px; }
+  .deck, .waste { width: 74px; height: 75px; }
+  .waste-pair { gap: 5px; }
+  .waste-pair .waste { width: 68px; }
+  .definition { width: 100%; }
+  .slot.valid::after, .column.valid::after, .slot.invalid::after, .column.invalid::after { left: 2px; right: 2px; bottom: 3px; padding: 3px 1px; text-align: center; font-size: 8px; }
+  .celebrate-card { font-size: 10px; max-width: 88px; min-width: 42px; padding: 5px 6px; }
 }
-.slot.invalid,.column.invalid,.waste.invalid{
- background:#f9e9d8!important;
- outline:3px dashed #a14c00!important;outline-offset:2px;
-}
-.slot.valid::after,.column.valid::after,.waste.valid::after,
-.slot.invalid::after,.column.invalid::after,.waste.invalid::after{
- position:absolute;right:4px;bottom:4px;z-index:90;
- font:700 10px/1.15 Arial,Helvetica,sans-serif;
- padding:3px 5px;border-radius:3px;pointer-events:none;
- box-shadow:0 1px 3px #18362433;
-}
-.slot.valid::after,.column.valid::after,.waste.valid::after{
- content:"✓ Place";background:#005a9c;color:#fff;
-}
-.slot.invalid::after,.column.invalid::after,.waste.invalid::after{
- content:"× No match";background:#a14c00;color:#fff;
-}
-@media(max-width:650px){
- .slot.valid::after,.column.valid::after,.slot.invalid::after,.column.invalid::after{
-  left:2px;right:2px;bottom:3px;text-align:center;padding:3px 1px;font-size:8px;
- }
-}
-</style></head><body><header><div><h1>synonoam</h1><small>synonym solitaire</small></div><div class="tools"><button id="undo">Undo</button><button id="hint">Hint</button><button id="new">New game</button><button id="help">Rules</button></div></header><main><div class="meta"><span>Placed <strong id="score">0 / 0</strong></span><div class="bar"><span id="progress" style="width:0"></span></div><span>Moves <strong id="moves">0</strong></span><span>Deal <strong id="dealId">—</strong></span><span id="source">Loading WordNet…</span></div><p class="label">Sets</p><section class="foundations" id="foundations"></section><p class="label">Tableau</p><section class="tableau" id="tableau"></section><div class="bottom"><div><p class="label">Draw</p><button class="deck" id="deck" type="button" aria-label="Draw two cards"></button></div><div><p class="label">Waste</p><div class="waste-pair"><div class="waste" id="waste0"></div><div class="waste" id="waste1"></div></div></div><div class="info"><b id="last">Match synonyms.</b><div id="wordnetStatus" class="data-status"></div><div id="definition" class="definition" aria-live="polite">Select a word to read its definition.</div></div></div><div class="notice" id="notice" role="status"></div><div class="legend">WordNet 3.1 synonyms · US English spellings (SCOWL)</div></main><script id="americanLexicon" type="text/plain">
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+</style></head><body><header><div><h1>Synonoam</h1><small>synonym solitaire</small></div><div class="tools"><button id="undo" type="button">Undo</button><button id="hint" type="button">Hint</button><button id="new" type="button">New game</button><button id="help" type="button">Rules</button></div></header><main><div class="meta"><span>Placed <strong id="score">0 / 0</strong></span><div class="bar"><span id="progress" style="width:0"></span></div><span>Moves <strong id="moves">0</strong></span><span id="source">Loading WordNet…</span></div><p class="label">Sets</p><section class="foundations" id="foundations"></section><p class="label">Tableau</p><section class="tableau" id="tableau"></section><div class="bottom"><div><p class="label">Draw</p><button class="deck" id="deck" type="button" aria-label="Draw two cards"></button></div><div><p class="label">Waste</p><div class="waste-pair"><div class="waste" id="waste0"></div><div class="waste" id="waste1"></div></div></div><div class="info"><b id="last" role="status" aria-live="polite">Match synonyms.</b><div id="wordnetStatus" class="data-status"></div><div id="definition" class="definition" aria-live="polite">Select a word to read its definition.</div></div></div><div class="legend">Synonyms from WordNet 3.1</div></main><script id="americanLexicon" type="text/plain">
 H4sIAAAAAAAC/3S97bqbsM61+/85EY6LBjdhlUCWgbT06Lc1xpAsut59XXNGt+RvY4wxxoz/N47t79X+l3luv3X6jvVXwLAHkn5vy0+Hb2m2H+1vtP+HfneI
 eT8gf+H33CUGBwQdf8LTsq3FJT0YAd4f/pZaAuQAsU7b6rJMnZbLeV6fju+yHpmHiALAn8LficKDkAZ5oXjxV15fnmgjuSvp/RWxvFIscj0KfycK93qkBA9G
 eHiIWaoychzbXAOGbgP9mcelSTtMOE52bBCuwQVxyEfBD8L/KPp14dZdDhd/Zb4gtoO/gzSIip/ylZhZXscp8d6ZBXUFR7grw35Tk7Z5YmZ7bOeyvX90MuM0
@@ -4323,7 +4304,7 @@ async function loadWordnet(){
  if(loading)return;
  loading=true;wordnetReady=false;
  document.getElementById('source').textContent='Loading WordNet 3.1…';
- document.getElementById('wordnetStatus').textContent='Loading the complete WordNet 3.1 database and checking its lemmas against an embedded US English spelling dictionary. Internet is required for WordNet.';
+ document.getElementById('wordnetStatus').textContent='Loading the complete synonym database…';
  document.getElementById('new').disabled=true;
  try{
   const [contents,americanWords]=await Promise.all([Promise.all(POS.map(async type=>{
@@ -4342,15 +4323,15 @@ async function loadWordnet(){
   pool=buildPool();
   if(pool.length<SETS_PER_GAME)throw Error('Too few playable synonym sets');
   wordnetReady=true;
-  document.getElementById('source').textContent='WordNet 3.1 · US English';
-  document.getElementById('wordnetStatus').textContent=`${allSynsets.length.toLocaleString()} WordNet synsets loaded · ${pool.length.toLocaleString()} playable sets after US English spelling filter.`;
+  document.getElementById('source').textContent='WordNet 3.1';
+  document.getElementById('wordnetStatus').textContent=`${allSynsets.length.toLocaleString()} WordNet synsets · ${pool.length.toLocaleString()} playable sets.`;
   document.getElementById('new').disabled=false;
   document.getElementById('hint').disabled=false;
   newGame();
  }catch(error){
   state=null;pool=[];allSynsets=[];
   document.getElementById('source').textContent='WordNet unavailable';
-  document.getElementById('wordnetStatus').textContent=`Could not load the full database: ${error.message}. Check internet access, then press “Retry WordNet”. The game will not silently switch to a reduced word list.`;
+  document.getElementById('wordnetStatus').textContent=`Could not load WordNet: ${error.message}. Check your connection and retry.`;
   document.getElementById('new').textContent='Retry WordNet';
   document.getElementById('new').disabled=false;
   renderLoading();say('WordNet data unavailable. Retry to load the complete database.');
@@ -4376,11 +4357,7 @@ function dealKey(groups,columns,stockOrder){
    columns.map(col=>col.map(c=>c.id+(c.faceUp?'u':'d')).join('.')).join('|')+'|'+
    stockOrder.map(c=>c.id).join(',');
 }
-function dealCode(key){
- let h=2166136261;
- for(let i=0;i<key.length;i++){h^=key.charCodeAt(i);h=Math.imul(h,16777619)}
- return (h>>>0).toString(36).toUpperCase().padStart(7,'0');
-}
+
 function buildDeal(){
  const selections=[], usedWords=new Set(), chosenSynsets=new Set();
  // Independent uniformly random target sizes. Pick larger sets first because
@@ -4432,7 +4409,7 @@ function buildDeal(){
  return {
   foundations:[[],[],[],[]],completed:[],columns,
   deck:stock,wastes:[[],[]],moves:0,total,placed:0,groups:selections,
-  dealId:dealCode(key),dealKey:key
+  dealKey:key
  };
 }
 function newGame(){
@@ -4445,8 +4422,8 @@ function newGame(){
  }
  state=next;history=[];selected=null;
  document.getElementById('new').textContent='New game';
- document.getElementById('definition').textContent='Click a word to see its WordNet definition and part of speech.';
- render();say(`New deal ${state.dealId}.`);
+ document.getElementById('definition').textContent='Select a word for its definition.';
+ clearCelebration();render();say('New game.');
 }
 function renderLoading(){
  document.getElementById('foundations').replaceChildren();
@@ -4456,7 +4433,6 @@ function renderLoading(){
  document.getElementById('waste1').replaceChildren();
  document.getElementById('score').textContent='0 / 0';
  document.getElementById('moves').textContent='0';
- document.getElementById('dealId').textContent='—';
  document.getElementById('progress').style.width='0%';
  document.getElementById('undo').disabled=true;
  document.getElementById('hint').disabled=true;
@@ -4552,7 +4528,7 @@ function move(src,dst){
   }
  }
  state.moves++;selected=null;render();say(message);
- if(state.placed===state.total)say('All synonym sets completed. You won!');
+ if(state.placed===state.total){say('All sets complete. You win!');celebrateWin();}
  return true;
 }
 function draw(){
@@ -4562,7 +4538,7 @@ function draw(){
  save();for(let i=0;i<2&&state.deck.length;i++){const card=state.deck.pop();card.faceUp=true;state.wastes[i].push(card)}
  state.moves++;selected=null;render();say('Drew two cards.');
 }
-function say(message){document.getElementById('notice').textContent=message;document.getElementById('last').textContent=message}
+function say(message){document.getElementById('last').textContent=message}
 function showDefinition(cardOrWord){
  const card=typeof cardOrWord==='string'?null:cardOrWord;
  const word=card?card.word:cardOrWord;
@@ -4665,7 +4641,6 @@ function render(){
  document.getElementById('score').textContent=state.placed+' / '+state.total;
  document.getElementById('progress').style.width=(state.total?100*state.placed/state.total:0)+'%';
  document.getElementById('moves').textContent=state.moves;
- document.getElementById('dealId').textContent=state.dealId;
  document.getElementById('undo').disabled=!history.length;
 }
 function pointerStart(e,src,el){
@@ -4756,14 +4731,103 @@ drawButton.addEventListener('click',e=>{
 });
 document.addEventListener('dragstart',e=>e.preventDefault());
 document.addEventListener('selectstart',e=>{if(e.target.closest('.card,.column,.slot,.deck,.waste'))e.preventDefault()});
-document.getElementById('new').onclick=()=>{if(wordnetReady)newGame();else loadWordnet()};
-document.getElementById('undo').onclick=()=>{if(state&&history.length){state=history.pop();selected=null;render();say('Move undone.')}};
-document.getElementById('hint').onclick=hint;
-document.getElementById('help').onclick=()=>{
+// A touch may synthesize its click against a *new* element if a pointer-up
+// opens or removes a dialog. Swallow only that ghost click at the last tap's
+// coordinates; a new physical touch clears the guard immediately.
+let recentUiTouch=null;
+document.addEventListener('pointerdown',e=>{
+ if(e.pointerType==='touch'||e.pointerType==='pen')recentUiTouch=null;
+},true);
+document.addEventListener('click',e=>{
+ if(recentUiTouch && e.detail>0 &&
+    performance.now()-recentUiTouch.at<900 &&
+    Math.hypot(e.clientX-recentUiTouch.x,e.clientY-recentUiTouch.y)<24){
+  e.preventDefault();e.stopImmediatePropagation();recentUiTouch=null;
+ }
+},true);
+// Touch controls act on physical pointer-up, rather than waiting for a
+// synthesized click (which can be delayed or swallowed by mobile Safari).
+// The subsequent synthetic click is ignored. Mouse and keyboard use click.
+function onSingleTap(button, action){
+ let start=null, touchAt=-Infinity;
+ button.addEventListener('pointerdown', e=>{
+  if(e.pointerType==='touch'||e.pointerType==='pen')start={id:e.pointerId,x:e.clientX,y:e.clientY};
+ });
+ button.addEventListener('pointercancel', ()=>{start=null});
+ button.addEventListener('pointerup', e=>{
+  if(!start || e.pointerId!==start.id)return;
+  const s=start;start=null;
+  if(Math.hypot(e.clientX-s.x,e.clientY-s.y)>16)return;
+  e.preventDefault();touchAt=performance.now();
+  recentUiTouch={x:e.clientX,y:e.clientY,at:touchAt};
+  if(!button.disabled)action();
+ });
+ button.addEventListener('click',e=>{
+  // Keep keyboard activation possible; only suppress touch-generated clicks.
+  if(e.detail && performance.now()-touchAt<600){e.preventDefault();return}
+  if(!button.disabled)action();
+ });
+}
+function openRules(){
+ if(document.querySelector('.overlay'))return;
  const overlay=document.createElement('div');overlay.className='overlay';
- overlay.innerHTML='<div class="dialog"><h2>How to play</h2><p>Match words with the same meaning. Black cards name sets; their numbers show collected and required synonyms.</p><p>Stack matching words in the tableau. A black card caps its stack: move the whole stack onto more matching words, or into an empty set slot to continue.</p><p>Draw two cards at a time. Complete all 12 sets to win. Select a word to see its definition. US English spellings only.</p><button>Close</button></div>';
- document.body.append(overlay);overlay.onclick=e=>{if(e.target===overlay||e.target.tagName==='BUTTON')overlay.remove()};
-};
+ overlay.innerHTML='<div class="dialog" role="dialog" aria-modal="true" aria-labelledby="rules-title"><h2 id="rules-title">Rules</h2><p>Group words with the same meaning. Move matching cards as stacks.</p><p>Dark cards cap a stack. Move a capped stack to an empty set slot to collect its remaining synonyms.</p><p>Draw two cards at a time. Finish all 12 sets to win.</p><button type="button">Close</button></div>';
+ const close=()=>{overlay.remove();document.removeEventListener('keydown',keyClose)};
+ const keyClose=e=>{if(e.key==='Escape')close()};
+ overlay.addEventListener('click',e=>{if(e.target===overlay)close()});
+ document.addEventListener('keydown',keyClose);
+ document.body.append(overlay);
+ const closeButton=overlay.querySelector('button');onSingleTap(closeButton,close);closeButton.focus({preventScroll:true});
+}
+onSingleTap(document.getElementById('new'),()=>{if(wordnetReady)newGame();else loadWordnet()});
+onSingleTap(document.getElementById('undo'),()=>{
+ if(state&&history.length){clearCelebration();state=history.pop();selected=null;render();say('Move undone.')}
+});
+onSingleTap(document.getElementById('hint'),hint);
+onSingleTap(document.getElementById('help'),openRules);
+
+let victoryLayer=null, victoryPanel=null, victoryTimer=null;
+function clearCelebration(){
+ if(victoryTimer!==null){clearTimeout(victoryTimer);victoryTimer=null}
+ victoryLayer?.remove();victoryLayer=null;
+ victoryPanel?.remove();victoryPanel=null;
+}
+function showWinPanel(){
+ if(!state || state.placed!==state.total)return;
+ const panel=document.createElement('section');panel.className='win-panel';
+ panel.setAttribute('role','status');panel.setAttribute('aria-label','You win');
+ panel.innerHTML='<h2>You win!</h2><p>All 12 sets completed.</p><button class="win-again" type="button">Play again</button>';
+ document.body.append(panel);victoryPanel=panel;
+ onSingleTap(panel.querySelector('button'),newGame);
+}
+function celebrateWin(){
+ clearCelebration();
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(reduced){showWinPanel();return}
+ const layer=document.createElement('div');layer.className='victory-layer';
+ layer.setAttribute('aria-hidden','true');document.body.append(layer);victoryLayer=layer;
+ const summary=document.querySelector('.slot.complete');
+ const rect=summary?.getBoundingClientRect();
+ const originX=rect?rect.left+rect.width/2:innerWidth/2;
+ const originY=rect?rect.top+rect.height/2:innerHeight/2;
+ const words=state.groups.flatMap(g=>[{word:g.title,isSet:true},...g.words.map(word=>({word,isSet:false}))]);
+ for(const [i,entry] of words.entries()){
+  const el=document.createElement('span');el.className='celebrate-card'+(entry.isSet?' is-set':'');
+  el.textContent=entry.word;el.style.left=originX+'px';el.style.top=originY+'px';
+  layer.append(el);
+  const dx=(Math.random()-.5)*Math.max(innerWidth*1.4,560);
+  const dy=(Math.random()-.6)*Math.max(innerHeight*1.25,680);
+  const angle=(Math.random()-.5)*900;
+  const delay=(i%19)*19+Math.random()*130;
+  el.animate([
+   {opacity:0,transform:'translate(-50%,-50%) scale(.35) rotate(0deg)',offset:0},
+   {opacity:1,transform:'translate(-50%,-50%) translate('+dx*.12+'px,'+dy*.12+'px) scale(1) rotate('+angle*.12+'deg)',offset:.16},
+   {opacity:1,transform:'translate(-50%,-50%) translate('+dx*.65+'px,'+dy*.55+'px) rotate('+angle*.65+'deg)',offset:.65},
+   {opacity:0,transform:'translate(-50%,-50%) translate('+dx+'px,'+dy+'px) scale(.4) rotate('+angle+'deg)',offset:1}
+  ],{duration:1550+Math.random()*600,delay,fill:'forwards',easing:'cubic-bezier(.15,.6,.3,1)'});
+ }
+ victoryTimer=setTimeout(()=>{victoryTimer=null;victoryLayer?.remove();victoryLayer=null;showWinPanel()},2360);
+}
 renderLoading();loadWordnet();
 
 </script></body></html>
