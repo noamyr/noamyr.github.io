@@ -4,29 +4,89 @@
   "custom": [],
   "roots": [
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "wall",
-      "unitId": "b9",
+      "id": "local-wall-port-economy",
+      "unitId": "b17",
+      "category": "Propositional",
+      "name": "Conjunction",
+      "template": "Both of the following hold: (). ().",
       "slots": [
-        "the low wall at the Port of Anarres",
         {
           "refs": [
-            "boundary",
-            "port-economy",
-            "departure",
-            "formation"
+            "wall"
           ],
-          "join": "semicolon",
-          "text": "the same boundary encloses the foreign port when seen from one side and isolates the entire settlement when seen from the other",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "port-economy"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
-      "recurrence": "the ambiguity of the boundary persists",
       "pos": {
         "x": 0,
-        "y": -84.5
+        "y": 325.5
+      }
+    },
+    {
+      "name": "Conjunction",
+      "category": "Propositional",
+      "template": "Both of the following hold: (). ().",
+      "id": "wall",
+      "unitId": "b17",
+      "slots": [
+        {
+          "refs": [
+            "wall-observation"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "boundary"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "reference": "port boundary",
+      "pos": {
+        "x": 320,
+        "y": 129.5
+      }
+    },
+    {
+      "id": "wall-observation",
+      "name": "Proposition",
+      "unitId": "b15",
+      "category": "Propositional",
+      "template": "It is asserted that ().",
+      "slots": [
+        {
+          "refs": [
+            "phrase-31",
+            "phrase-18"
+          ],
+          "segments": [
+            "the ",
+            " at the Port of ",
+            " encloses the foreign port from one side and isolates the whole settlement from the other"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 640,
+        "y": 0
       }
     },
     {
@@ -36,82 +96,117 @@
       "id": "boundary",
       "unitId": "b15",
       "slots": [
-        "inside and outside depend on the position from which the boundary is approached"
-      ],
-      "recurrence": "the ambiguity of the boundary persists",
-      "pos": {
-        "x": 320,
-        "y": -1164.373291015625
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "port-economy",
-      "unitId": "b9",
-      "slots": [
-        "the Port as a material interface",
         {
           "refs": [
-            "boundary"
+            "phrase-32"
           ],
-          "join": "semicolon",
-          "text": "freight crosses between worlds even though ordinary persons cannot circulate freely; the autonomy of the settlement therefore includes a negotiated relation of material exchange",
-          "textAt": 0
-        }
-      ],
-      "pos": {
-        "x": 320,
-        "y": -1028.373291015625
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "departure",
-      "unitId": "b9",
-      "slots": [
-        "Shevek’s departure for Urras",
-        {
-          "refs": [
-            "closure",
-            "departing-crowd",
-            "empty-hands",
-            "kimoe"
+          "segments": [
+            "the distinction between inside and outside depends on the position from which a ",
+            " is approached"
           ],
-          "join": "semicolon",
-          "text": "he crosses the boundary amid hostility from members of his own society and travels to a world that has invited him",
-          "textAt": 0
-        }
-      ],
-      "pos": {
-        "x": 320,
-        "y": -822.373291015625
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "closure",
-      "unitId": "b9",
-      "slots": [
-        "the historical separation of Anarres from Urras",
-        {
-          "refs": [
-            "coordination",
-            "fear"
-          ],
-          "join": "semicolon",
-          "text": "the Odonian settlement protects an experiment in freedom by limiting exchange with the world from which its inhabitants came",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
         "x": 640,
-        "y": -1133.123291015625
+        "y": 322
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "It is asserted that ().",
+      "id": "port-economy",
+      "unitId": "b15",
+      "slots": [
+        "freight crosses between the worlds although ordinary persons cannot circulate freely, so the settlement’s autonomy incorporates a negotiated material exchange"
+      ],
+      "pos": {
+        "x": 320,
+        "y": 490.5
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
+      "id": "departure",
+      "unitId": "b37",
+      "slots": [
+        {
+          "refs": [
+            "wall",
+            "phrase-1"
+          ],
+          "segments": [
+            "Shevek crosses the ",
+            " amid ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-18"
+          ],
+          "segments": [
+            "isolation on ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "a situation in which he travels to the world that invited him"
+      ],
+      "pos": {
+        "x": 1266,
+        "y": 0
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "id": "closure",
+      "unitId": "b25",
+      "slots": [
+        {
+          "refs": [
+            "phrase-18",
+            "phrase-19"
+          ],
+          "segments": [
+            "the historical separation of ",
+            " from ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-2",
+            "phrase-34"
+          ],
+          "segments": [
+            "a protective limit on exchange intended to preserve an ",
+            " experiment in ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 5328,
+        "y": 0
       }
     },
     {
@@ -121,74 +216,129 @@
       "id": "coordination",
       "unitId": "b25",
       "slots": [
-        "Production and Distribution Coordination (PDC)",
-        "the coordinating network linking syndicates, federatives and individual producers on Anarres"
+        {
+          "refs": [
+            "phrase-3"
+          ],
+          "segments": [
+            "Production and Distribution Coordination (",
+            ")"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-18"
+          ],
+          "segments": [
+            "the coordinating network linking syndicates, federatives and individual producers on ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
       ],
       "pos": {
-        "x": 960,
-        "y": -1203.373291015625
+        "x": 2476,
+        "y": 1031
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
       "id": "fear",
-      "unitId": "b9",
+      "unitId": "b26",
       "slots": [
-        "the defence of an isolated society",
+        "the unfamiliar threatens collective survival, a belief that can arise among members defending an isolated society"
+      ],
+      "pos": {
+        "x": 0,
+        "y": 1904
+      }
+    },
+    {
+      "id": "local-public-opinion-obedience",
+      "unitId": "b17",
+      "category": "Propositional",
+      "name": "Conjunction",
+      "template": "Both of the following hold: (). ().",
+      "slots": [
         {
           "refs": [
             "public-opinion"
           ],
-          "join": "semicolon",
-          "text": "its members may come to regard the unfamiliar as a threat to their collective survival",
-          "textAt": 0
-        }
-      ],
-      "recurrence": "the fear of the stranger returns",
-      "pos": {
-        "x": 960,
-        "y": -1036.373291015625
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "public-opinion",
-      "unitId": "b9",
-      "slots": [
-        "Bedap’s analysis of informal power",
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
         {
           "refs": [
             "obedience"
           ],
-          "join": "semicolon",
-          "text": "a society without formal government can still constrain initiative through institutional stability, professional gatekeeping and fear of social disapproval",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
-      "recurrence": "public opinion can become a mechanism of exclusion",
       "pos": {
-        "x": 1280,
-        "y": -1036.373291015625
+        "x": 306,
+        "y": 2044
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that (). Bedap identifies institutional stability, professional gatekeeping and fear of social disapproval as means of exercising it.",
+      "id": "public-opinion",
+      "unitId": "b16",
+      "slots": [
+        {
+          "refs": [
+            "phrase-23"
+          ],
+          "segments": [
+            "abolishing formal government abolishes power over ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 626,
+        "y": 1904
       }
     },
     {
       "name": "State transition",
       "category": "Transformational",
-      "template": "Under the condition (), a state () may become a state ().",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "obedience",
       "unitId": "b37",
       "slots": [
-        "that administrative conventions become binding through social pressure",
-        "of voluntary cooperation",
-        "of practical obedience"
+        {
+          "refs": [
+            "phrase-24"
+          ],
+          "segments": [
+            "",
+            " conventions become binding through social pressure"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "voluntary cooperation",
+        "practical obedience"
       ],
       "pos": {
-        "x": 1600,
-        "y": -1052.873291015625
+        "x": 626,
+        "y": 2208
       }
     },
     {
@@ -201,75 +351,79 @@
         "the people who oppose Shevek’s departure",
         {
           "refs": [
-            "fear"
+            "phrase-32",
+            "phrase-1"
           ],
-          "join": "semicolon",
-          "text": "the boundary of an anarchist society is defended through collective hostility; the exercise of initiative can be perceived as a violation of the society that made it possible",
-          "textAt": 0
+          "segments": [
+            "the ",
+            " of an anarchist society is defended through ",
+            "; the exercise of initiative can be perceived as a violation of the society that made it possible"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 640,
-        "y": -920.123291015625
+        "x": 1892,
+        "y": 0
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "empty-hands",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "Shevek’s position as a traveler without money",
         {
           "refs": [
-            "appropriation"
+            "phrase-33"
           ],
-          "join": "semicolon",
-          "text": "his inability to bring the customary gifts or payment makes him dependent on hospitality; the meaning of what he can give remains to be determined",
-          "textAt": 0
-        }
+          "segments": [
+            "the ",
+            " available to Shevek, who travels without money or customary gifts"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "dependence",
+        "what his hosts are willing to provide and what he can give, whose meaning remains uncertain"
       ],
       "pos": {
-        "x": 640,
-        "y": -714.123291015625
+        "x": 4674,
+        "y": 1904
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "appropriation",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "knowledge treated as an asset",
-        {
-          "refs": [
-            "exclusive"
-          ],
-          "join": "semicolon",
-          "text": "the capacity of research to enable communication also makes its exclusive control attractive to states and institutions",
-          "textAt": 0
-        }
+        "the interest of states and institutions in exclusively controlling research",
+        "dependence",
+        "its capacity to enable communication and thus be treated as an asset"
       ],
-      "recurrence": "the question of who controls knowledge returns",
       "pos": {
-        "x": 960,
-        "y": -714.123291015625
+        "x": 2810,
+        "y": 2624
       }
     },
     {
-      "name": "Negation",
+      "name": "Proposition",
       "category": "Propositional",
-      "template": "It is not the case that ().",
+      "template": "The proposition that ().",
       "id": "exclusive",
-      "unitId": "b16",
+      "unitId": "b15",
       "slots": [
-        "giving an idea to others requires its giver to cease to have access to it"
+        "giving an idea to others need not deprive its giver of access to it"
       ],
       "pos": {
-        "x": 1280,
-        "y": -679.123291015625
+        "x": 1558,
+        "y": 2937
       }
     },
     {
@@ -280,62 +434,80 @@
       "unitId": "b9",
       "slots": [
         "the encounter with the ship’s physician",
+        "differences in speech and bodily conventions make even routine medical and social exchanges require interpretation"
+      ],
+      "pos": {
+        "x": 3116,
+        "y": 2624
+      }
+    },
+    {
+      "id": "local-language-possessive",
+      "unitId": "b17",
+      "category": "Propositional",
+      "name": "Conjunction",
+      "template": "Both of the following hold: (). ().",
+      "slots": [
         {
           "refs": [
             "language"
           ],
-          "join": "semicolon",
-          "text": "differences in speech and bodily conventions make even routine medical and social exchanges require interpretation",
-          "textAt": 0
-        }
-      ],
-      "pos": {
-        "x": 640,
-        "y": -508.123291015625
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "language",
-      "unitId": "b9",
-      "slots": [
-        "Pravic",
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
         {
           "refs": [
             "possessive"
           ],
-          "join": "semicolon",
-          "text": "a collectively instituted language gives linguistic form to Odonian social relations, yet its speakers continue to produce meanings that its designers did not anticipate",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 960,
-        "y": -508.123291015625
+        "x": 0,
+        "y": 1196.75
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "possessive",
-      "unitId": "b9",
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "id": "language",
+      "unitId": "b25",
       "slots": [
-        "the idiom of Pravic",
+        "Pravic",
         {
           "refs": [
-            "use"
+            "phrase-2"
           ],
-          "join": "semicolon",
-          "text": "ordinary expressions tend to distinguish use and attachment from possession; the linguistic convention still leaves room for actual practices of appropriation",
-          "textAt": 0
+          "segments": [
+            "a collectively instituted language that gives form to ",
+            " social relations while acquiring meanings unforeseen by its designers"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 1280,
-        "y": -508.123291015625
+        "x": 320,
+        "y": 1031
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "id": "possessive",
+      "unitId": "b16",
+      "slots": [
+        "linguistic conventions distinguishing use and attachment from possession prevent actual appropriation"
+      ],
+      "pos": {
+        "x": 320,
+        "y": 1377
       }
     },
     {
@@ -345,11 +517,22 @@
       "id": "use",
       "unitId": "b16",
       "slots": [
-        "use of a thing necessarily establishes a right of exclusive ownership"
+        {
+          "refs": [
+            "phrase-35"
+          ],
+          "segments": [
+            "use of a thing necessarily establishes a right of exclusive ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
       ],
       "pos": {
-        "x": 1600,
-        "y": -473.123291015625
+        "x": 3422,
+        "y": 2624
       }
     },
     {
@@ -359,108 +542,127 @@
       "id": "formation",
       "unitId": "b9",
       "slots": [
-        "Shevek’s formation on Anarres",
         {
           "refs": [
-            "sun",
-            "mother",
-            "palat",
-            "language",
-            "dream-wall",
-            "prison",
-            "tirin-question",
-            "mitis",
-            "guest"
+            "phrase-18"
           ],
-          "join": "semicolon",
-          "text": "the apparent naturalness of Odonian institutions is tested through childhood, friendships and education",
-          "textAt": 0
+          "segments": [
+            "Shevek’s formation on ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-2"
+          ],
+          "segments": [
+            "the apparent naturalness of ",
+            " institutions is tested through childhood, friendships and education"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 320,
-        "y": 1021.373291015625
+        "x": 5954,
+        "y": 0
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that (). The matron insists that the sunlight is available for shared use.",
       "id": "sun",
-      "unitId": "b9",
+      "unitId": "b16",
       "slots": [
-        "the child Shevek’s encounter with a patch of sunlight",
-        {
-          "refs": [
-            "use"
-          ],
-          "join": "semicolon",
-          "text": "the desire to exclude another child from its warmth is met by the matron’s insistence that the sunlight is available for shared use",
-          "textAt": 0
-        }
+        "the child Shevek can exclusively own the warmth of a patch of sunlight"
       ],
       "pos": {
-        "x": 640,
-        "y": -302.123291015625
+        "x": 4660,
+        "y": 2624
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "mother",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "Shevek’s childhood separation from Rulag",
         {
           "refs": [
-            "loyalty"
+            "phrase-8"
           ],
-          "join": "semicolon",
-          "text": "the departure of his mother leaves a particular experience of loss even in a society where a child need not belong exclusively to its parents",
-          "textAt": 0
-        }
+          "segments": [
+            "",
+            " leaves during Shevek's childhood"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the child's attachment to both parents",
+        "a situation in which her absence constitutes a particular loss, even without exclusive parental possession"
       ],
       "pos": {
-        "x": 640,
-        "y": -96.123291015625
+        "x": 4966,
+        "y": 2624
       }
     },
     {
       "name": "Proposition",
       "category": "Propositional",
-      "template": "The proposition that ().",
+      "template": "It is asserted that ().",
       "id": "loyalty",
       "unitId": "b15",
       "slots": [
-        "a freely sustained attachment can have a history and obligations without becoming a relation of ownership"
-      ],
-      "recurrence": "loyalty remains a question of time",
-      "pos": {
-        "x": 960,
-        "y": -61.123291015625
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "palat",
-      "unitId": "b9",
-      "slots": [
-        "Palat’s relation to Shevek",
         {
           "refs": [
-            "loyalty"
+            "phrase-35"
           ],
-          "join": "semicolon",
-          "text": "he continues to care for the child when Rulag leaves for the central engineering institute; the institutional allocation of work intersects with the child’s particular attachments",
-          "textAt": 0
+          "segments": [
+            "a freely sustained attachment can have a history and obligations without becoming a relation of ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 640,
-        "y": 109.876708984375
+        "x": 4048,
+        "y": 2624
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "id": "palat",
+      "unitId": "b10",
+      "slots": [
+        {
+          "refs": [
+            "phrase-8"
+          ],
+          "segments": [
+            "Palat, who stays when ",
+            " leaves for the central engineering institute"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of continuing care",
+        "Shevek, whose particular attachments intersect with work allocation"
+      ],
+      "pos": {
+        "x": 5592,
+        "y": 2624
       }
     },
     {
@@ -470,88 +672,111 @@
       "id": "dream-wall",
       "unitId": "b9",
       "slots": [
-        "Shevek’s childhood dream of a wall",
         {
           "refs": [
-            "boundary"
+            "phrase-31"
           ],
-          "join": "semicolon",
-          "text": "a numerical and affective experience brings the problem of unity and multiplicity together with a sense of home; later dreams do not resolve the wall",
-          "textAt": 0
+          "segments": [
+            "Shevek’s childhood dream of a ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-31"
+          ],
+          "segments": [
+            "a numerical and affective experience brings the problem of unity and multiplicity together with a sense of home; later dreams do not resolve the ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 640,
-        "y": 315.876708984375
+        "x": 4396,
+        "y": 0
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "prison",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "the boys’ experiment with imprisonment",
-        {
-          "refs": [
-            "odo-history",
-            "kadagv",
-            "boundary"
-          ],
-          "join": "semicolon",
-          "text": "Tirin and Shevek discover the power of confinement by recreating it with another child; releasing him makes the effects of their apparently voluntary game impossible to ignore",
-          "textAt": 0
-        }
+        "the boys recreate imprisonment with Kadagv",
+        "a seemingly voluntary historical game",
+        "a situation in which confinement's effects become impossible to ignore when they release him"
       ],
-      "recurrence": "the memory of a prison built by children returns",
       "pos": {
-        "x": 640,
-        "y": 521.876708984375
+        "x": 1850,
+        "y": 3199
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "odo-history",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "the boys’ historical reading",
-        {
-          "refs": [
-            "boundary"
-          ],
-          "join": "semicolon",
-          "text": "Odo’s imprisonment gives children who live without prisons a concept they attempt to realize in play; a historical description can supply the means of reproducing an abolished institution",
-          "textAt": 0
-        }
+        "children without prisons read about Odo’s imprisonment",
+        "a concept absent from their everyday life",
+        "a situation in which they attempt to realize that abolished institution in play"
       ],
       "pos": {
-        "x": 960,
-        "y": 422.376708984375
+        "x": 2156,
+        "y": 3199
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "kadagv",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "Kadagv’s confinement",
+        "Shevek's respect for himself during the boys' exercise of power over the unseen Kadagv",
+        "dependence",
+        "his decision to release him"
+      ],
+      "pos": {
+        "x": 2462,
+        "y": 3199
+      }
+    },
+    {
+      "id": "local-mutual-aid-social-capacity",
+      "unitId": "b17",
+      "category": "Propositional",
+      "name": "Conjunction",
+      "template": "Both of the following hold: (). ().",
+      "slots": [
         {
           "refs": [
             "mutual-aid"
           ],
-          "join": "semicolon",
-          "text": "the boys discover the effects of their power over a person whom they cannot see; Shevek’s own self-respect becomes dependent on releasing him",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "social-capacity"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 960,
-        "y": 628.376708984375
+        "x": 1252,
+        "y": 2070.75
       }
     },
     {
@@ -562,342 +787,330 @@
       "unitId": "b25",
       "slots": [
         "solidarity in Shevek’s account of social life",
-        {
-          "refs": [
-            "social-capacity"
-          ],
-          "join": "semicolon",
-          "text": "the interdependence through which the capacity of an individual becomes possible and can contribute to the capacities of others",
-          "textAt": 0
-        }
+        "the interdependence through which the capacity of an individual becomes possible and can contribute to the capacities of others"
       ],
       "pos": {
-        "x": 1280,
-        "y": 628.376708984375
+        "x": 1572,
+        "y": 1904
       }
     },
     {
       "name": "Proposition",
       "category": "Propositional",
-      "template": "The proposition that ().",
+      "template": "It is asserted that ().",
       "id": "social-capacity",
       "unitId": "b15",
       "slots": [
         {
           "refs": [
-            "agency"
+            "phrase-23"
           ],
-          "join": "semicolon",
-          "text": "collectively sustained conditions make individual initiative practicable",
-          "textAt": 0
+          "segments": [
+            "collectively sustained conditions make ",
+            " practicable"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
-      "recurrence": "collective life sustains individual initiative",
       "pos": {
-        "x": 1600,
-        "y": 643.876708984375
+        "x": 1572,
+        "y": 2289
       }
     },
     {
       "name": "Proposition",
       "category": "Propositional",
-      "template": "The proposition that ().",
+      "template": "It is asserted that ().",
       "id": "agency",
       "unitId": "b15",
       "slots": [
-        {
-          "refs": [
-            "social-capacity"
-          ],
-          "join": "semicolon",
-          "text": "a person’s initiative can change the social conditions through which that initiative becomes possible",
-          "textAt": 0
-        }
+        "a person’s initiative can change the social conditions through which that initiative becomes possible"
       ],
-      "recurrence": "individual initiative changes the conditions of collective life",
       "pos": {
-        "x": 1920,
-        "y": 643.876708984375
+        "x": 2768,
+        "y": 3199
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
       "id": "tirin-question",
-      "unitId": "b9",
+      "unitId": "b26",
       "slots": [
-        "Tirin’s questioning of Anarresti knowledge about Urras",
         {
           "refs": [
-            "fear"
+            "phrase-19",
+            "phrase-4"
           ],
-          "join": "semicolon",
-          "text": "the possibility that people might wish to visit the other world disturbs his friends; their response illustrates how shared conviction can discourage inquiry",
-          "textAt": 0
+          "segments": [
+            "people might wish to visit ",
+            " if they knew more about it, as ",
+            " suggests to his disturbed friends, whose shared convictions discourage inquiry"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 640,
-        "y": 734.876708984375
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "mitis",
-      "unitId": "b9",
-      "slots": [
-        "Mitis’s advice to the young physicist",
-        {
-          "refs": [
-            "institution"
-          ],
-          "join": "semicolon",
-          "text": "the regional teacher encourages a line of research she cannot herself pursue; she warns him that scientific centralization brings a danger of dependence",
-          "textAt": 0
-        }
-      ],
-      "pos": {
-        "x": 640,
-        "y": 940.876708984375
+        "x": 1238,
+        "y": 1031
       }
     },
     {
       "name": "Proposition",
       "category": "Propositional",
-      "template": "The proposition that ().",
+      "template": "It is asserted that ().",
+      "id": "mitis",
+      "unitId": "b15",
+      "slots": [
+        "Mitis encourages the young physicist to pursue research she cannot undertake herself while warning that scientific centralization brings dependence"
+      ],
+      "pos": {
+        "x": 3074,
+        "y": 3199
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "It is asserted that ().",
       "id": "institution",
+      "unitId": "b15",
+      "slots": [
+        "coordination of a durable institution can become a means of controlling access to its resources"
+      ],
+      "pos": {
+        "x": 3380,
+        "y": 3199
+      }
+    },
+    {
+      "name": "Term",
+      "category": "Ontological",
+      "template": "() is an instance of ().",
+      "id": "guest",
+      "unitId": "b1",
+      "slots": [
+        "Shevek's position at Ieu Eun University, a private guest invited with governmental approval and a syndic acting on his own initiative",
+        {
+          "refs": [
+            "phrase-33"
+          ],
+          "segments": [
+            "the tension between individual ",
+            " and political sponsorship"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 5300,
+        "y": 1904
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
+      "id": "allergy",
+      "unitId": "b37",
+      "slots": [
+        {
+          "refs": [
+            "phrase-19"
+          ],
+          "segments": [
+            "Shevek encounters the unfamiliar airborne material of ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "his accustomed bodily environment",
+        "a situation in which ecological richness also brings a physical disturbance diagnosed by a doctor"
+      ],
+      "pos": {
+        "x": 1864,
+        "y": 1031
+      }
+    },
+    {
+      "name": "Structure",
+      "category": "Relational",
+      "template": "A () consists of the following elements: ().",
+      "id": "ecology",
+      "unitId": "b13",
+      "slots": [
+        {
+          "refs": [
+            "phrase-18"
+          ],
+          "segments": [
+            "fragile terrestrial ecology of ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "sparse land fauna, cultivation and fishing under material constraints, and imported fruit trees requiring human pollination"
+      ],
+      "pos": {
+        "x": 4020,
+        "y": 1031
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "It is asserted that ().",
+      "id": "sadik-memory",
       "unitId": "b15",
       "slots": [
         {
           "refs": [
-            "public-opinion"
+            "phrase-9",
+            "phrase-13"
           ],
-          "join": "semicolon",
-          "text": "coordination of a durable institution can become a means of controlling access to its resources",
-          "textAt": 0
-        }
-      ],
-      "recurrence": "the relation between coordination and authority remains unsettled",
-      "pos": {
-        "x": 960,
-        "y": 956.376708984375
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "guest",
-      "unitId": "b9",
-      "slots": [
-        "Shevek’s status at Ieu Eun University",
-        {
-          "refs": [
-            "allergy",
-            "sadik-memory",
-            "titles",
-            "tour",
-            "odo-grave",
-            "ovation",
-            "institute"
+          "segments": [
+            "",
+            "'s mundane offer of a handkerchief recalls ",
+            "'s earlier offer to share hers, making geographic distance painful"
           ],
-          "join": "semicolon",
-          "text": "he arrives as a physicist and syndic acting on his own initiative; the university receives him as a private guest with governmental approval",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 640,
-        "y": 2360.869873046875
+        "x": 3686,
+        "y": 3199
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "allergy",
-      "unitId": "b9",
-      "slots": [
-        "Shevek’s first encounter with Urras as an environment",
-        {
-          "refs": [
-            "ecology"
-          ],
-          "join": "semicolon",
-          "text": "the planet’s richness is also a bodily disturbance; a doctor attributes his symptoms to unfamiliar airborne material",
-          "textAt": 0
-        }
-      ],
-      "pos": {
-        "x": 960,
-        "y": 1131.376708984375
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "ecology",
-      "unitId": "b9",
-      "slots": [
-        "the narrow terrestrial ecology of Anarres",
-        "the settlers enter a fragile system with sparse land fauna; cultivation and fishing must remain within material limits, and imported fruit trees require human pollination"
-      ],
-      "pos": {
-        "x": 1280,
-        "y": 1150.876708984375
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "sadik-memory",
-      "unitId": "b9",
-      "slots": [
-        "a handkerchief offered by Atro",
-        {
-          "refs": [
-            "loyalty"
-          ],
-          "join": "semicolon",
-          "text": "the mundane act of lending recalls Sadik’s earlier offer to share hers; geographic distance makes that earlier intimacy painful",
-          "textAt": 0
-        }
-      ],
-      "pos": {
-        "x": 960,
-        "y": 1337.376708984375
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
       "id": "titles",
-      "unitId": "b9",
+      "unitId": "b16",
       "slots": [
-        "the honorifics Pae uses",
         {
           "refs": [
-            "use"
+            "phrase-10"
           ],
-          "join": "semicolon",
-          "text": "Shevek’s insistence on being addressed as an equal meets a social convention in which honor is inseparable from rank",
-          "textAt": 0
+          "segments": [
+            "Shevek's insistence on being addressed as an equal fits readily within ",
+            "'s convention in which honor is inseparable from rank"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 960,
-        "y": 1543.376708984375
+        "x": 306,
+        "y": 3725
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
       "id": "tour",
-      "unitId": "b9",
+      "unitId": "b16",
       "slots": [
-        "the university’s program of visits",
-        {
-          "refs": [
-            "visibility"
-          ],
-          "join": "semicolon",
-          "text": "Shevek sees carefully organized institutions, landscapes and displays of prosperity; he cannot infer the whole society from the conditions of his access",
-          "textAt": 0
-        }
+        "carefully organized visits to institutions, landscapes and displays of prosperity enable Shevek to infer the entirety of Urrasti society"
       ],
       "pos": {
-        "x": 960,
-        "y": 1749.376708984375
+        "x": 1238,
+        "y": 3725
       }
     },
     {
       "name": "Proposition",
       "category": "Propositional",
-      "template": "The proposition that ().",
+      "template": "It is asserted that ().",
       "id": "visibility",
       "unitId": "b15",
       "slots": [
         "the portion of a social world made accessible to an observer does not exhaust the relations that sustain it"
       ],
-      "recurrence": "the question of what is made visible returns",
       "pos": {
-        "x": 1280,
-        "y": 1784.376708984375
+        "x": 1544,
+        "y": 3725
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Term",
+      "category": "Ontological",
+      "template": "() is an instance of ().",
       "id": "odo-grave",
-      "unitId": "b9",
+      "unitId": "b1",
       "slots": [
-        "the visit to Odo’s grave",
         {
           "refs": [
-            "return-relation"
+            "phrase-19"
           ],
-          "join": "semicolon",
-          "text": "the burial place on Urras is a material trace of the intellectual and political inheritance of Anarres",
-          "textAt": 0
+          "segments": [
+            "Odo's burial place on ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-18"
+          ],
+          "segments": [
+            "a material trace of the intellectual and political inheritance of ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 960,
-        "y": 1955.376708984375
+        "x": 626,
+        "y": 1031
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
       "id": "return-relation",
-      "unitId": "b9",
+      "unitId": "b25",
       "slots": [
-        "return as a temporal and political relation",
-        {
-          "refs": [
-            "loyalty",
-            "boundary"
-          ],
-          "join": "semicolon",
-          "text": "a return can fulfill an earlier commitment while exposing a place and its inhabitants to something new",
-          "textAt": 0
-        }
+        "return in a temporal and political sense",
+        "fulfilling an earlier commitment while opening a place and its inhabitants to something new"
       ],
-      "recurrence": "the possibility of return remains open",
       "pos": {
-        "x": 1280,
-        "y": 1951.876708984375
+        "x": 1850,
+        "y": 3725
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that (). Respectful reports omit the substance of his plea.",
       "id": "ovation",
-      "unitId": "b9",
+      "unitId": "b16",
       "slots": [
-        "Shevek’s address to the Council of World Governments",
-        {
-          "refs": [
-            "ideas"
-          ],
-          "join": "semicolon",
-          "text": "public applause and respectful reports do not entail the communication he sought; the substance of his plea fails to circulate in the press",
-          "textAt": 0
-        }
+        "applause for Shevek's address to the Council of World Governments ensures that the communication he sought takes place"
       ],
       "pos": {
-        "x": 960,
-        "y": 2161.376708984375
+        "x": 2156,
+        "y": 3725
       }
     },
     {
@@ -909,350 +1122,470 @@
       "slots": [
         "scientific ideas develop through communication among differently situated thinkers"
       ],
-      "recurrence": "the need for intellectual exchange remains",
       "pos": {
-        "x": 1280,
-        "y": 2196.376708984375
+        "x": 3116,
+        "y": 2283
       }
     },
     {
-      "name": "Predicate",
+      "id": "local-institute-centralization",
+      "unitId": "b17",
+      "category": "Propositional",
+      "name": "Conjunction",
+      "template": "Both of the following hold: (). ().",
+      "slots": [
+        {
+          "refs": [
+            "institute"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "centralization"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 4326,
+        "y": 1256.75
+      }
+    },
+    {
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "institute",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "Shevek’s scientific work on Anarres",
         {
           "refs": [
-            "centralization",
-            "translation-work",
-            "sabul",
-            "gvarab",
-            "sequency",
-            "intellectual-exchange"
+            "phrase-18"
           ],
-          "join": "semicolon",
-          "text": "he depends upon established channels of publication and access to Urrasti research while attempting to pursue a theory that challenges existing disciplinary assumptions",
-          "textAt": 0
+          "segments": [
+            "Shevek's ability to pursue a theory challenging disciplinary assumptions on ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "dependence",
+        {
+          "refs": [
+            "phrase-21"
+          ],
+          "segments": [
+            "access to Urrasti research and established channels of ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 960,
-        "y": 3609.863037109375
+        "x": 4646,
+        "y": 1031
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "centralization",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "Shevek’s move to Abbenay",
+        "Shevek moves to Abbenay",
         {
           "refs": [
-            "institution"
+            "phrase-20"
           ],
-          "join": "semicolon",
-          "text": "access to the central institute promises new research conditions while exposing him to the informal allocation of scientific opportunities",
-          "textAt": 0
-        }
+          "segments": [
+            "regional ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "a situation in which access to the central institute promises new possibilities while exposing him to informal allocation of opportunities"
       ],
       "pos": {
-        "x": 1280,
-        "y": 2332.376708984375
+        "x": 4646,
+        "y": 1411
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "translation-work",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "the effort to read Urrasti physics",
-        {
-          "refs": [
-            "ideas"
-          ],
-          "join": "semicolon",
-          "text": "linguistic access makes correspondence across the border possible; its circulation is subject to the judgment of intermediaries",
-          "textAt": 0
-        }
+        "the circulation of Shevek's correspondence across the border",
+        "dependence",
+        "linguistic access to Urrasti physics and the judgment of intermediaries"
       ],
       "pos": {
-        "x": 1280,
-        "y": 2538.376708984375
+        "x": 2462,
+        "y": 3725
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "sabul",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "Sabul’s control of circulation",
         {
           "refs": [
-            "authorship",
-            "bargain",
-            "public-opinion"
+            "phrase-7"
           ],
-          "join": "semicolon",
-          "text": "Sabul inserts his name into a publication of Shevek’s exchange with Atro; Shevek accepts an exploitative bargain because he needs access to interlocutors",
-          "textAt": 0
+          "segments": [
+            "",
+            " controls access to the interlocutors Shevek needs"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-9"
+          ],
+          "segments": [
+            "scientific exchange between Shevek and ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-7",
+            "phrase-21"
+          ],
+          "segments": [
+            "a situation in which ",
+            " inserts his own name into the ",
+            " and Shevek accepts an exploitative bargain"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 1280,
-        "y": 2744.376708984375
+        "x": 5578,
+        "y": 1031
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "authorship",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "Sabul’s addition of his name to Shevek’s published exchange",
         {
           "refs": [
-            "appropriation"
+            "phrase-7",
+            "phrase-21"
           ],
-          "join": "semicolon",
-          "text": "the publicly available product retains the work of its actual contributors while its credited authorship is altered",
-          "textAt": 0
-        }
+          "segments": [
+            "",
+            " adds his name to the ",
+            " of Shevek's exchange"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-20"
+          ],
+          "segments": [
+            "privately developed ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "a situation in which the credited authorship is altered even though the actual contributors' ideas remain"
       ],
       "pos": {
-        "x": 1600,
-        "y": 2643.126708984375
+        "x": 5272,
+        "y": 1031
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Conjunction",
+      "category": "Propositional",
+      "template": "Both of the following hold: (). ().",
       "id": "bargain",
-      "unitId": "b9",
+      "unitId": "b17",
       "slots": [
-        "Shevek’s dependence on Sabul",
         {
           "refs": [
-            "use",
-            "appropriation"
+            "bargain-observation"
           ],
-          "join": "semicolon",
-          "text": "accepting another person’s claim on the product of his labor makes the scientific work possible at the cost of a relation he considers exploitative",
-          "textAt": 0
-        }
-      ],
-      "pos": {
-        "x": 1600,
-        "y": 2849.126708984375
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "gvarab",
-      "unitId": "b9",
-      "slots": [
-        "Shevek’s encounter with Gvarab",
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
         {
           "refs": [
             "ideas"
           ],
-          "join": "semicolon",
-          "text": "her pioneering temporal work offers a lineage for his research, yet his opportunity to develop it in sustained conversation with her is limited",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 1280,
-        "y": 2957.376708984375
+        "x": 2796,
+        "y": 2066.5
       }
     },
     {
-      "name": "Predicate",
+      "id": "bargain-observation",
+      "name": "Proposition",
+      "unitId": "b15",
+      "category": "Propositional",
+      "template": "It is asserted that ().",
+      "slots": [
+        {
+          "refs": [
+            "phrase-7",
+            "phrase-18",
+            "phrase-22"
+          ],
+          "segments": [
+            "Shevek accepts ",
+            "’s terms because access to physicists beyond ",
+            " matters to his work. The resulting bargain contradicts the ",
+            " he seeks"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 3116,
+        "y": 1904
+      }
+    },
+    {
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in the relation () to ().",
+      "id": "gvarab",
+      "unitId": "b10",
+      "slots": [
+        "Gvarab's pioneering temporal work",
+        "of intellectual inheritance, despite limited opportunity for sustained conversation",
+        "Shevek's research"
+      ],
+      "pos": {
+        "x": 2768,
+        "y": 3725
+      }
+    },
+    {
+      "name": "Structure",
+      "category": "Relational",
+      "template": "A () consists of the following elements: ().",
       "id": "sequency",
-      "unitId": "b9",
+      "unitId": "b13",
       "slots": [
-        "the rival frameworks of Cetian temporal physics",
-        {
-          "refs": [
-            "time"
-          ],
-          "join": "semicolon",
-          "text": "Sequency emphasizes successive events and Simultaneity their coexistence; Shevek seeks a unifying account that preserves the explanatory capacities of both",
-          "textAt": 0
-        }
+        "problem of unifying Cetian temporal physics",
+        "Sequency's account of successive events and Simultaneity's account of coexistence, whose explanatory capacities Shevek wishes to preserve"
       ],
       "pos": {
-        "x": 1280,
-        "y": 3163.376708984375
+        "x": 3074,
+        "y": 3725
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
       "id": "time",
-      "unitId": "b9",
+      "unitId": "b26",
       "slots": [
-        "the General Temporal Theory",
+        "sequence and simultaneity can be made intelligible together in Shevek's fictional General Temporal Theory; a book encountered successively as a material whole offers an analogy"
+      ],
+      "pos": {
+        "x": 3380,
+        "y": 3725
+      }
+    },
+    {
+      "name": "Conjunction",
+      "category": "Propositional",
+      "template": "Both of the following hold: (). ().",
+      "id": "reading",
+      "unitId": "b17",
+      "slots": [
+        "the pages of a book coexist materially",
+        "A reader encounters them successively; this reading interprets the alternating strands of the novel as a formal instance of the same tension"
+      ],
+      "pos": {
+        "x": 3686,
+        "y": 3725
+      }
+    },
+    {
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
+      "id": "determinism",
+      "unitId": "b26",
+      "slots": [
         {
           "refs": [
-            "reading",
-            "determinism"
+            "phrase-34"
           ],
-          "join": "semicolon",
-          "text": "Shevek’s fictional physics seeks to make sequence and simultaneity intelligible together; the form of a book provides an analogy for a whole that can also be encountered successively",
-          "textAt": 0
+          "segments": [
+            "if events already coexist, responsibility may be impossible, as Dearri asks; Shevek identifies a difficulty in strictly successive time too, leaving ",
+            " and temporal order an open problem"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
-      "recurrence": "sequence and coexistence must be thought together",
       "pos": {
-        "x": 1600,
-        "y": 3159.876708984375
+        "x": 306,
+        "y": 3199
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "reading",
-      "unitId": "b9",
+      "id": "local-promise-responsibility",
+      "unitId": "b17",
+      "category": "Propositional",
+      "name": "Conjunction",
+      "template": "Both of the following hold: (). ().",
       "slots": [
-        "the reader’s relation to a book",
-        "the pages coexist as a material object while the reader encounters their contents successively; this reading interprets the alternating strands of the novel as a formal instance of the same tension"
-      ],
-      "pos": {
-        "x": 1920,
-        "y": 3089.626708984375
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "determinism",
-      "unitId": "b9",
-      "slots": [
-        "the ethical problem posed by simultaneity",
         {
           "refs": [
             "promise"
           ],
-          "join": "semicolon",
-          "text": "Dearri asks how responsibility can exist if events already coexist; Shevek also identifies a difficulty in a strictly successive account of time, leaving the relation of freedom and temporal order open",
-          "textAt": 0
-        }
-      ],
-      "pos": {
-        "x": 1920,
-        "y": 3256.626708984375
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "promise",
-      "unitId": "b9",
-      "slots": [
-        "a promise understood through Shevek’s chronosophy",
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
         {
           "refs": [
             "responsibility"
           ],
-          "join": "semicolon",
-          "text": "a commitment made in the past acquires reality through a later action; the temporal difference between them makes responsibility possible",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
-      "recurrence": "the promise awaits its fulfillment",
       "pos": {
-        "x": 2240,
-        "y": 3256.626708984375
+        "x": 3992,
+        "y": 3922.75
       }
     },
     {
-      "name": "Predicate",
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "id": "promise",
+      "unitId": "b25",
+      "slots": [
+        "a promise in Shevek’s chronosophy",
+        "a past commitment acquiring reality through a later action, with the temporal difference making responsibility possible"
+      ],
+      "pos": {
+        "x": 4312,
+        "y": 3725
+      }
+    },
+    {
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "responsibility",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "the relationship between means and ends",
-        {
-          "refs": [
-            "time"
-          ],
-          "join": "semicolon",
-          "text": "Shevek treats the capacity to connect an act with its consequences as a condition of moral responsibility; the character of the means affects the possibility of the end",
-          "textAt": 0
-        }
+        "the possibility of moral responsibility in Shevek's account",
+        "dependence",
+        "the capacity to connect an act with its consequences and recognize how the means affect the end"
       ],
       "pos": {
-        "x": 2560,
-        "y": 3256.626708984375
+        "x": 4312,
+        "y": 4090
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Conjunction",
+      "category": "Propositional",
+      "template": "Both of the following hold: (). ().",
       "id": "intellectual-exchange",
-      "unitId": "b9",
+      "unitId": "b17",
       "slots": [
-        "the possibility of doing physics on Urras",
         {
           "refs": [
-            "seminars",
-            "atro",
-            "engineers",
-            "fort",
-            "enclosure",
-            "distance",
-            "bedap"
+            "intellectual-exchange-observation"
           ],
-          "join": "semicolon",
-          "text": "access to interlocutors in several disciplines releases Shevek from intellectual isolation and recalls his conversations with his friends as a boy",
-          "textAt": 0
-        }
-      ],
-      "pos": {
-        "x": 1280,
-        "y": 4896.349365234375
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "seminars",
-      "unitId": "b9",
-      "slots": [
-        "the new term at Ieu Eun University",
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
         {
           "refs": [
             "ideas"
           ],
-          "join": "semicolon",
-          "text": "Shevek elects to teach and exchange ideas with other physicists; his access to a rich intellectual milieu coexists with being a politically useful guest",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 1600,
-        "y": 3372.876708984375
+        "x": 3742,
+        "y": 1904
+      }
+    },
+    {
+      "id": "intellectual-exchange-observation",
+      "name": "Proposition",
+      "unitId": "b15",
+      "category": "Propositional",
+      "template": "It is asserted that ().",
+      "slots": [
+        "at Ieu Eun University, conversation with other physicists offers Shevek the intellectual collaboration he has long lacked, even amid social inequality"
+      ],
+      "pos": {
+        "x": 4062,
+        "y": 1942
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "It is asserted that ().",
+      "id": "seminars",
+      "unitId": "b15",
+      "slots": [
+        "Shevek chooses to teach and exchange ideas with other physicists at Ieu Eun University while his participation in that rich intellectual milieu coexists with being a politically useful guest"
+      ],
+      "pos": {
+        "x": 4618,
+        "y": 3725
       }
     },
     {
@@ -1262,19 +1595,23 @@
       "id": "atro",
       "unitId": "b9",
       "slots": [
-        "Atro’s friendship with Shevek",
         {
           "refs": [
-            "ideas"
+            "phrase-9"
           ],
-          "join": "semicolon",
-          "text": "his support for a heterodox physics coexists with inherited aristocratic loyalties and a pleasure in intellectual contest",
-          "textAt": 0
-        }
+          "segments": [
+            "",
+            "’s friendship with Shevek"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "his support for a heterodox physics coexists with inherited aristocratic loyalties and a pleasure in intellectual contest"
       ],
       "pos": {
-        "x": 1600,
-        "y": 3578.876708984375
+        "x": 4312,
+        "y": 3199
       }
     },
     {
@@ -1285,82 +1622,65 @@
       "unitId": "b9",
       "slots": [
         "the visit to the Space Research Foundation",
-        {
-          "refs": [
-            "transilience"
-          ],
-          "join": "semicolon",
-          "text": "engineers envisage a radically shortened journey between worlds; Shevek’s theoretical work is anticipated as a condition of their technical projects",
-          "textAt": 0
-        }
+        "engineers envisage a radically shortened journey between worlds; Shevek’s theoretical work is anticipated as a condition of their technical projects"
       ],
       "pos": {
-        "x": 1600,
-        "y": 3784.876708984375
+        "x": 4924,
+        "y": 3725
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
       "id": "transilience",
-      "unitId": "b9",
+      "unitId": "b26",
       "slots": [
-        "the anticipated engineering applications of temporal physics",
-        "Urrasti engineers hope to eliminate travel time and approach Shevek as a source of the unifying theory; he distinguishes theoretical work from engineering design"
+        "a unified temporal theory might allow engineers to eliminate travel time, as Urrasti engineers anticipate; Shevek distinguishes theoretical work from engineering design"
       ],
       "pos": {
-        "x": 1920,
-        "y": 3804.376708984375
+        "x": 5230,
+        "y": 3725
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Term",
+      "category": "Ontological",
+      "template": "() is an instance of ().",
       "id": "fort",
-      "unitId": "b9",
+      "unitId": "b1",
       "slots": [
-        "the ruined Fort at Drio",
-        {
-          "refs": [
-            "boundary",
-            "odo-history"
-          ],
-          "join": "semicolon",
-          "text": "the surviving structure where Odo was imprisoned interrupts the appearance of an entirely new and prosperous research town",
-          "textAt": 0
-        }
+        "the surviving structure at Drio where Odo was imprisoned",
+        "an interruption of the appearance of an entirely new and prosperous research town"
       ],
       "pos": {
-        "x": 1600,
-        "y": 4027.376708984375
+        "x": 5536,
+        "y": 3725
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "It is asserted that ().",
       "id": "enclosure",
-      "unitId": "b9",
+      "unitId": "b15",
       "slots": [
-        "the conditions of Shevek’s hospitality on Urras",
         {
           "refs": [
-            "chifoilisk",
-            "surveillance",
-            "thu",
-            "urras-inequality",
-            "appropriation"
+            "phrase-19"
           ],
-          "join": "semicolon",
-          "text": "material comfort and scientific collaboration coexist with restriction of his access to the lives of the poor and an interest in acquiring his theory",
-          "textAt": 0
+          "segments": [
+            "Shevek receives material comfort and access to scientific collaboration on ",
+            " while his access to poor people’s lives is restricted and his hosts seek to acquire his theory"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 1600,
-        "y": 4276.876708984375
+        "x": 2170,
+        "y": 1031
       }
     },
     {
@@ -1373,16 +1693,22 @@
         "Chifoilisk’s warning",
         {
           "refs": [
-            "appropriation"
+            "phrase-33",
+            "phrase-17"
           ],
-          "join": "semicolon",
-          "text": "he reveals the political interests behind the university’s hospitality and urges Shevek to come to Thu; his own relation to a state complicates the offer",
-          "textAt": 0
+          "segments": [
+            "he reveals the political interests behind the university’s ",
+            " and urges Shevek to come to ",
+            "; his own relation to a state complicates the offer"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 1920,
-        "y": 3971.376708984375
+        "x": 5606,
+        "y": 1904
       }
     },
     {
@@ -1392,136 +1718,132 @@
       "id": "surveillance",
       "unitId": "b9",
       "slots": [
-        "Chifoilisk’s account of Pae and the university rooms",
         {
           "refs": [
-            "visibility"
+            "phrase-10"
           ],
-          "join": "semicolon",
-          "text": "the physicists’ personal relations are mediated by surveillance and obligations to their governments",
-          "textAt": 0
-        }
+          "segments": [
+            "Chifoilisk’s account of ",
+            " and the university rooms"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the physicists’ personal relations are mediated by surveillance and obligations to their governments"
       ],
       "pos": {
-        "x": 1920,
-        "y": 4177.376708984375
+        "x": 932,
+        "y": 3725
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
       "id": "thu",
-      "unitId": "b9",
+      "unitId": "b26",
       "slots": [
-        "the alternative Chifoilisk offers",
         {
           "refs": [
-            "use"
+            "phrase-35"
           ],
-          "join": "semicolon",
-          "text": "state ownership and remuneration according to labor are presented as socialism; Shevek questions who determines the value of the worker’s labor",
-          "textAt": 0
+          "segments": [
+            "state ",
+            " and remuneration according to labor constitute socialism, in the alternative Chifoilisk presents, while Shevek questions who determines labor's value"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 1920,
-        "y": 4383.376708984375
+        "x": 4354,
+        "y": 2624
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
       "id": "urras-inequality",
-      "unitId": "b9",
+      "unitId": "b16",
       "slots": [
-        "the prosperous society that Shevek encounters",
-        {
-          "refs": [
-            "visibility"
-          ],
-          "join": "semicolon",
-          "text": "the abundance he sees from his privileged position is compatible with concentrated wealth and poverty elsewhere; the visibility of one does not establish the absence of the other",
-          "textAt": 0
-        }
+        "the visible abundance of privileged Urrasti life establishes the absence of concentrated wealth and poverty elsewhere"
       ],
       "pos": {
-        "x": 1920,
-        "y": 4589.376708984375
+        "x": 5842,
+        "y": 3725
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "distance",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "the experience of exile",
+        "Shevek sees his home world from the other world",
+        "moonrise as a familiar occurrence",
         {
           "refs": [
-            "return-relation"
+            "phrase-19",
+            "phrase-18"
           ],
-          "join": "semicolon",
-          "text": "Shevek’s longing for Urras and his attachment to Anarres do not allow either world to exhaust his sense of belonging; seeing his home world from the other one changes the meaning of moonrise",
-          "textAt": 0
+          "segments": [
+            "a situation in which longing for ",
+            " and attachment to ",
+            " make belonging to either world insufficient"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 1600,
-        "y": 5359.849365234375
+        "x": 932,
+        "y": 1031
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that (). Bedap insists that people must renew their capacity to question established practice.",
       "id": "bedap",
-      "unitId": "b9",
+      "unitId": "b16",
       "slots": [
-        "Bedap’s criticism of Odonian orthodoxy",
-        {
-          "refs": [
-            "blocked-letters",
-            "memorial-gvarab",
-            "bedap-care",
-            "tirin",
-            "education",
-            "partnership",
-            "letter"
-          ],
-          "join": "semicolon",
-          "text": "he insists that the disappearance of formal state authority has not abolished the impulse to dominate; the ability to question established practice must be renewed",
-          "textAt": 0
-        }
+        "abolishing the state abolishes the impulse to dominate"
       ],
       "pos": {
-        "x": 1600,
-        "y": 6435.822021484375
+        "x": 6148,
+        "y": 3725
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "blocked-letters",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "the administration of scientific correspondence",
+        "Shevek's possibility of writing to a critical interlocutor across the border",
+        "dependence",
         {
           "refs": [
-            "institution",
-            "ideas"
+            "phrase-7"
           ],
-          "join": "semicolon",
-          "text": "letters deemed unsuitable by Sabul or Port managers may be refused export; the possibility of writing for a critical interlocutor is itself a condition of Shevek’s thinking",
-          "textAt": 0
+          "segments": [
+            "whether ",
+            " or Port managers permit the scientific letters to be exported"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 1920,
-        "y": 4795.376708984375
+        "x": 0,
+        "y": 4516
       }
     },
     {
@@ -1532,62 +1854,65 @@
       "unitId": "b9",
       "slots": [
         "the memorial at the Physics Institute",
-        {
-          "refs": [
-            "ideas"
-          ],
-          "join": "semicolon",
-          "text": "Shevek speaks about Gvarab’s contribution to the science of time to a small audience; the social recognition of important work is distinct from its capacity to transform a discipline",
-          "textAt": 0
-        }
+        "Shevek speaks about Gvarab’s contribution to the science of time to a small audience; the social recognition of important work is distinct from its capacity to transform a discipline"
       ],
       "pos": {
-        "x": 1920,
-        "y": 5008.376708984375
+        "x": 612,
+        "y": 4516
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "bedap-care",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "Bedap’s visit during Shevek’s isolation",
         {
           "refs": [
-            "mutual-aid"
+            "phrase-5"
           ],
-          "join": "semicolon",
-          "text": "the possibility of candid criticism rests on a relationship in which both speakers can risk disagreement",
-          "textAt": 0
-        }
+          "segments": [
+            "the possibility of candid criticism during ",
+            "'s visit"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "dependence",
+        "a relationship in which both speakers can risk disagreement"
       ],
       "pos": {
-        "x": 1920,
-        "y": 5214.376708984375
+        "x": 918,
+        "y": 4516
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "tirin",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "the history of Tirin’s play",
         {
           "refs": [
-            "tirin-reprimand"
+            "phrase-4"
           ],
-          "join": "semicolon",
-          "text": "a satirical treatment of an Urrasti visitor provokes public reprimand; his subsequent postings and institutionalization expose the cost of departing from accepted opinion",
-          "textAt": 0
-        }
+          "segments": [
+            "",
+            "'s satirical play about an Urrasti visitor provokes public reprimand"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "artistic inquiry",
+        "a situation in which unwanted postings and institutionalization expose the cost of departing from accepted opinion"
       ],
       "pos": {
-        "x": 1920,
-        "y": 5420.376708984375
+        "x": 2156,
+        "y": 4516
       }
     },
     {
@@ -1597,246 +1922,315 @@
       "id": "tirin-reprimand",
       "unitId": "b9",
       "slots": [
-        "Bedap’s account of Tirin’s fate",
         {
           "refs": [
-            "public-opinion"
+            "phrase-5",
+            "phrase-4"
           ],
-          "join": "semicolon",
-          "text": "a play becomes the occasion for collective disapproval and a succession of unwanted work arrangements; institutional care cannot be separated from the history of the person’s ostracism",
-          "textAt": 0
-        }
+          "segments": [
+            "",
+            "’s account of ",
+            "’s fate"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "a play becomes the occasion for collective disapproval and a succession of unwanted work arrangements; institutional care cannot be separated from the history of the person’s ostracism"
       ],
       "pos": {
-        "x": 2240,
-        "y": 5420.376708984375
+        "x": 1544,
+        "y": 4516
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "education",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "the reproduction of anarchism",
         {
           "refs": [
-            "mutual-aid"
+            "phrase-5"
           ],
-          "join": "semicolon",
-          "text": "Bedap argues that children must acquire the capacity for freedom rather than learn Odo’s formulations as inviolable rules",
-          "textAt": 0
+          "segments": [
+            "the continued reproduction of anarchism, according to ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "dependence",
+        {
+          "refs": [
+            "phrase-34"
+          ],
+          "segments": [
+            "children acquiring the capacity for ",
+            " rather than repeating Odo's words as inviolable rules"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 1920,
-        "y": 5824.376708984375
+        "x": 612,
+        "y": 3199
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in the relation () to ().",
       "id": "partnership",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "the bond between Shevek and Takver",
+        "Shevek",
+        "of commitment sustained through differences and separations across time",
         {
           "refs": [
-            "choice-bond",
-            "housing",
-            "round-valley",
-            "fish-genetics",
-            "ocean-web",
-            "isolated-species",
-            "mobiles",
-            "promise"
+            "phrase-6"
           ],
-          "join": "semicolon",
-          "text": "their differences and separations give practical content to the decision to sustain a relationship across time",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 1920,
-        "y": 6228.376708984375
+        "x": 5536,
+        "y": 3199
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
       "id": "choice-bond",
-      "unitId": "b9",
+      "unitId": "b16",
       "slots": [
-        "Takver’s account of her desire for partnership",
         {
           "refs": [
-            "loyalty"
+            "phrase-6"
           ],
-          "join": "semicolon",
-          "text": "she recognizes that her own wish cannot produce a reciprocal commitment without Shevek’s independent participation",
-          "textAt": 0
+          "segments": [
+            "",
+            "'s own desire for partnership can produce a reciprocal commitment without Shevek's independent participation"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2240,
-        "y": 5626.376708984375
+        "x": 6162,
+        "y": 3199
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "housing",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "the establishment of the shared domicile",
+        "a local manager registers the vacant room as occupied and shared depots and repair shops provide furnishings",
+        "a vacant room",
         {
           "refs": [
-            "use"
+            "phrase-6"
           ],
-          "join": "semicolon",
-          "text": "a local manager registers the vacant room as occupied; depots and repair shops make furnishing the room a relatively ordinary act of collective provision",
-          "textAt": 0
+          "segments": [
+            "a situation in which Shevek and ",
+            " establish a shared domicile"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2240,
-        "y": 5832.376708984375
+        "x": 0,
+        "y": 3725
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "round-valley",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "Takver’s childhood in Round Valley",
         {
           "refs": [
-            "coordination"
+            "phrase-6"
           ],
-          "join": "semicolon",
-          "text": "a small farming community with insufficient labor must rely on its own inhabitants; her early work in grain processing and scheduling shapes her understanding of cooperation",
-          "textAt": 0
-        }
+          "segments": [
+            "the cooperation ",
+            " learns as a child through grain processing and scheduling in Round Valley"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "dependence",
+        "the needs of a small farming community with insufficient labor"
       ],
       "pos": {
-        "x": 2240,
-        "y": 6038.376708984375
+        "x": 2768,
+        "y": 4516
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "fish-genetics",
-      "unitId": "b9",
+      "id": "local-fish-genetics-cellular-function",
+      "unitId": "b17",
+      "category": "Propositional",
+      "name": "Conjunction",
+      "template": "Both of the following hold: (). ().",
       "slots": [
-        "Takver’s research syndicate",
+        {
+          "refs": [
+            "fish-genetics"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
         {
           "refs": [
             "cellular-function"
           ],
-          "join": "semicolon",
-          "text": "the study of edible marine populations gives her scientific curiosity a specific collective purpose; she pursues her own projects under the demands of living organisms",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2240,
-        "y": 6244.376708984375
+        "x": 3074,
+        "y": 4756.25
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stand in the relation () to ().",
+      "id": "fish-genetics",
+      "unitId": "b10",
+      "slots": [
+        {
+          "refs": [
+            "phrase-6"
+          ],
+          "segments": [
+            "",
+            "'s particular scientific curiosity and projects"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of collective purpose and material constraint",
+        "the study of edible marine populations and their needs"
+      ],
+      "pos": {
+        "x": 3394,
+        "y": 4516
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
       "id": "cellular-function",
-      "unitId": "b9",
+      "unitId": "b25",
       "slots": [
-        "the individual’s work within Odo’s social analogy",
-        {
-          "refs": [
-            "mutual-aid"
-          ],
-          "join": "semicolon",
-          "text": "the freely exercised distinctive capacity of a person can strengthen a society through coordination with the capacities of others; Shevek treats the society’s failures as a reason to take responsibility for changing it",
-          "textAt": 0
-        }
+        "the individual's cellular function in Odo's social analogy",
+        "freely exercising a distinctive capacity coordinated with those of others, a responsibility that includes changing a society which fails to support it"
       ],
       "pos": {
-        "x": 2560,
-        "y": 6244.376708984375
+        "x": 3394,
+        "y": 4942
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "ocean-web",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "the separated oceans of Anarres",
         {
           "refs": [
-            "ecology"
+            "phrase-18"
           ],
-          "join": "semicolon",
-          "text": "their long isolation has produced diverse marine forms and complex feeding relations; Takver’s work makes this richness available to Shevek’s attention",
-          "textAt": 0
+          "segments": [
+            "the oceans of ",
+            " remain separated over long periods"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "earlier marine populations",
+        {
+          "refs": [
+            "phrase-6"
+          ],
+          "segments": [
+            "a situation in which diverse forms and feeding relations emerge, a richness ",
+            " brings to Shevek's attention"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2240,
-        "y": 6450.376708984375
+        "x": 3700,
+        "y": 4516
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that (). The relative absence of other land animals makes humans unusually isolated on Anarres.",
       "id": "isolated-species",
-      "unitId": "b9",
+      "unitId": "b16",
       "slots": [
-        "Takver’s comparison with Urras",
-        {
-          "refs": [
-            "ecology"
-          ],
-          "join": "semicolon",
-          "text": "the relative absence of other land animals makes human beings unusually isolated on Anarres; the network of life could have been otherwise",
-          "textAt": 0
-        }
+        "the human relation to the network of life must take the same form everywhere"
       ],
       "pos": {
-        "x": 2240,
-        "y": 6656.376708984375
+        "x": 4006,
+        "y": 4516
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "mobiles",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "Takver’s Occupations of Uninhabited Space",
         {
           "refs": [
-            "time"
+            "phrase-6"
           ],
-          "join": "semicolon",
-          "text": "wire structures made from shared craft supplies slowly change their relations within the space of the room; the object gives a perceptible form to continuous motion",
-          "textAt": 0
-        }
+          "segments": [
+            "",
+            " fashions shared craft supplies into wire structures whose relations shift in the room"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "craft material",
+        "a situation in which the Occupations of Uninhabited Space make continuous motion perceptible"
       ],
       "pos": {
-        "x": 2240,
-        "y": 6862.376708984375
+        "x": 4312,
+        "y": 4516
       }
     },
     {
@@ -1847,46 +2241,38 @@
       "unitId": "b9",
       "slots": [
         "the anonymous letter calling for solidarity",
-        {
-          "refs": [
-            "servant-barrier",
-            "benbili",
-            "natural-law",
-            "vea",
-            "party",
-            "consent",
-            "drought"
-          ],
-          "join": "semicolon",
-          "text": "the appeal from Urrasti anarchists exposes the political cost of Shevek’s protection by the university; he becomes aware of a population from whom he has been insulated",
-          "textAt": 0
-        }
+        "the appeal from Urrasti anarchists exposes the political cost of Shevek’s protection by the university; he becomes aware of a population from whom he has been insulated"
       ],
       "pos": {
-        "x": 1920,
-        "y": 8088.767333984375
+        "x": 1878,
+        "y": 5393
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "servant-barrier",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "Shevek’s initial attempt to talk with Efor",
         {
           "refs": [
-            "institution"
+            "phrase-15"
           ],
-          "join": "semicolon",
-          "text": "the conventions of paid service prevent a desired reciprocal conversation; the servant shifts into a dialect that marks the distance between their positions",
-          "textAt": 0
-        }
+          "segments": [
+            "the kind of conversation available to Shevek with ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "dependence",
+        "the conventions of paid service and the dialect marking their unequal positions"
       ],
       "pos": {
-        "x": 2240,
-        "y": 7068.376708984375
+        "x": 2184,
+        "y": 5393
       }
     },
     {
@@ -1899,31 +2285,37 @@
         "the revolution in Benbili",
         {
           "refs": [
-            "appropriation"
+            "phrase-16",
+            "phrase-17"
           ],
-          "join": "semicolon",
-          "text": "the struggle of the Benbilis becomes entangled in the competition of A-Io and Thu; Oiie treats the struggle of the great powers as the decisive reality",
-          "textAt": 0
+          "segments": [
+            "the struggle of the Benbilis becomes entangled in the competition of ",
+            " and ",
+            "; Oiie treats the struggle of the great powers as the decisive reality"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2240,
-        "y": 7274.376708984375
+        "x": 0,
+        "y": 2624
       }
     },
     {
       "name": "Counterexample",
       "category": "Epistemological",
-      "template": "There exists a () for which the assertion () fails.",
+      "template": "The following case is a counterexample to the assertion that (): ().",
       "id": "natural-law",
       "unitId": "b29",
       "slots": [
-        "political arrangement challenged by collective action",
-        "political laws protecting existing wealth have the same necessity as physical laws"
+        "political laws protecting existing wealth have the same necessity as physical laws",
+        "political arrangement challenged by collective action"
       ],
       "pos": {
-        "x": 2240,
-        "y": 7480.376708984375
+        "x": 3728,
+        "y": 5393
       }
     },
     {
@@ -1933,20 +2325,36 @@
       "id": "vea",
       "unitId": "b9",
       "slots": [
-        "Shevek’s discussion of freedom with Vea",
         {
           "refs": [
-            "vea-expense",
-            "mutual-aid"
+            "phrase-34",
+            "phrase-14"
           ],
-          "join": "semicolon",
-          "text": "her wish for freedom and his account of social solidarity proceed from different understandings of the relation between one person and another",
-          "textAt": 0
+          "segments": [
+            "Shevek’s discussion of ",
+            " with ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-34"
+          ],
+          "segments": [
+            "her wish for ",
+            " and his account of social solidarity proceed from different understandings of the relation between one person and another"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2240,
-        "y": 7688.376708984375
+        "x": 918,
+        "y": 3199
       }
     },
     {
@@ -1956,19 +2364,23 @@
       "id": "vea-expense",
       "unitId": "b9",
       "slots": [
-        "Shevek’s excursion with Vea",
         {
           "refs": [
-            "use"
+            "phrase-14"
           ],
-          "join": "semicolon",
-          "text": "the costs and conventions of entertainment introduce him to relations that he struggles to interpret through Anarresti understandings of sexuality and property",
-          "textAt": 0
-        }
+          "segments": [
+            "Shevek’s excursion with ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the costs and conventions of entertainment introduce him to relations that he struggles to interpret through Anarresti understandings of sexuality and property"
       ],
       "pos": {
-        "x": 2560,
-        "y": 7691.876708984375
+        "x": 4034,
+        "y": 5393
       }
     },
     {
@@ -1978,69 +2390,86 @@
       "id": "party",
       "unitId": "b9",
       "slots": [
-        "the party at Vea’s apartment",
         {
           "refs": [
-            "responsibility"
+            "phrase-14"
           ],
-          "join": "semicolon",
-          "text": "a discussion of time and ethics takes place amid luxury and social display; a capacity for abstract argument does not ensure an understanding of the people present",
-          "textAt": 0
-        }
+          "segments": [
+            "the party at ",
+            "’s apartment"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "a discussion of time and ethics takes place amid luxury and social display; a capacity for abstract argument does not ensure an understanding of the people present"
       ],
       "pos": {
-        "x": 2240,
-        "y": 8171.970458984375
+        "x": 4340,
+        "y": 5393
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that (). Shevek’s conduct toward Vea violates the reciprocity he claims to value.",
       "id": "consent",
-      "unitId": "b9",
+      "unitId": "b16",
       "slots": [
-        "the limits of Shevek’s conduct toward Vea",
         {
           "refs": [
-            "choice-bond"
+            "phrase-34"
           ],
-          "join": "semicolon",
-          "text": "his conduct at the party violates the reciprocity he claims to value; the freedom of another person cannot be deduced from his own desire",
-          "textAt": 0
+          "segments": [
+            "another person’s ",
+            " can be deduced from one’s own desire"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2240,
-        "y": 8648.564208984375
+        "x": 1544,
+        "y": 3199
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "drought",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "the ecological crisis on Anarres",
         {
           "refs": [
-            "insurrection-day",
-            "holum",
-            "water-mains",
-            "care",
-            "red-springs",
-            "transport",
-            "wartime"
+            "phrase-25"
           ],
-          "join": "semicolon",
-          "text": "water scarcity threatens holum crops and reserves; the limits of available resources call forth exceptional coordination and new burdens on everyday life",
-          "textAt": 0
-        }
+          "segments": [
+            "water scarcity threatens ",
+            " crops and reserves"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-18"
+          ],
+          "segments": [
+            "ordinary material reproduction on ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "a situation in which exceptional coordination and new burdens on daily life become necessary"
       ],
       "pos": {
-        "x": 2240,
-        "y": 9125.157958984375
+        "x": 4646,
+        "y": 5393
       }
     },
     {
@@ -2050,235 +2479,398 @@
       "id": "insurrection-day",
       "unitId": "b9",
       "slots": [
-        "the festival before the drought",
         {
           "refs": [
-            "mutual-aid"
+            "phrase-26"
           ],
-          "join": "semicolon",
-          "text": "refectory workers are honored in recollection of the strike that helped begin an earlier uprising; collective subsistence and political agency have a shared history",
-          "textAt": 0
-        }
+          "segments": [
+            "the festival before the ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "refectory workers are honored in recollection of the strike that helped begin an earlier uprising; collective subsistence and political agency have a shared history"
       ],
       "pos": {
-        "x": 2560,
-        "y": 7897.876708984375
+        "x": 0,
+        "y": 5393
       }
     },
     {
-      "name": "Predicate",
+      "name": "Structure",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "A () consists of the following elements: ().",
       "id": "holum",
-      "unitId": "b9",
+      "unitId": "b13",
       "slots": [
-        "the material basis of Anarresti food and clothing",
         {
           "refs": [
-            "ecology"
+            "phrase-27"
           ],
-          "join": "semicolon",
-          "text": "holum crops supply food and textile fiber; scarce water must sustain those crops before it can sustain many other uses",
-          "textAt": 0
+          "segments": [
+            "material basis of Anarresti ",
+            " and cloth"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-25"
+          ],
+          "segments": [
+            "the ",
+            " plant's edible and fibrous parts, and the water and labor required for their production"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2560,
-        "y": 8103.876708984375
+        "x": 1252,
+        "y": 5393
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "water-mains",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "the response to failed suburban wells",
+        "volunteers of different skills lay temporary connections to other districts after suburban wells fail",
+        "interrupted water supply",
         {
           "refs": [
-            "coordination"
+            "phrase-22"
           ],
-          "join": "semicolon",
-          "text": "volunteers with different skills construct temporary connections to other districts; mutual aid takes the form of a material infrastructure",
-          "textAt": 0
+          "segments": [
+            "a situation in which ",
+            " takes the form of material infrastructure"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2560,
-        "y": 8309.876708984375
+        "x": 4368,
+        "y": 1904
       }
     },
     {
-      "name": "Predicate",
+      "name": "Structure",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "A () consists of the following elements: ().",
       "id": "care",
-      "unitId": "b9",
+      "unitId": "b13",
       "slots": [
-        "parenthood during the drought",
         {
           "refs": [
-            "nursing",
-            "sadik-care"
+            "phrase-26"
           ],
-          "join": "semicolon",
-          "text": "Takver’s laboratory work, nursing and additional rations coexist with Shevek’s childcare and his emergency labor posting; ordinary reproduction is reorganized by material scarcity",
-          "textAt": 0
+          "segments": [
+            "parental arrangement during the ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-6",
+            "phrase-28"
+          ],
+          "segments": [
+            "",
+            "'s laboratory work, nursing and supplementary rations, Shevek's childcare and his emergency ",
+            "; scarcity reorganizes reproduction"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2560,
-        "y": 8515.876708984375
+        "x": 4618,
+        "y": 4516
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "nursing",
-      "unitId": "b9",
+      "id": "local-nursing-care-work",
+      "unitId": "b17",
+      "category": "Propositional",
+      "name": "Conjunction",
+      "template": "Both of the following hold: (). ().",
       "slots": [
-        "the nutritional support of pregnancy and nursing",
+        {
+          "refs": [
+            "nursing"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
         {
           "refs": [
             "care-work"
           ],
-          "join": "semicolon",
-          "text": "Takver’s supplementary rations and limited laboratory hours are socially organized around the demands of her body and the child’s survival",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2880,
-        "y": 8414.626708984375
+        "x": 5550,
+        "y": 4720.25
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stand in a relation of () to ().",
+      "id": "nursing",
+      "unitId": "b10",
+      "slots": [
+        {
+          "refs": [
+            "phrase-27",
+            "phrase-6"
+          ],
+          "segments": [
+            "the supplementary ",
+            " and limited laboratory hours available to ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "dependence",
+        "the demands of nursing and pregnancy and the child's survival"
+      ],
+      "pos": {
+        "x": 5870,
+        "y": 4516
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in a relation of () to ().",
       "id": "care-work",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "the relation between child care and socially recognized production",
-        "the capacity to undertake research or a labor posting depends on arrangements that maintain bodies and children; those arrangements impose their own demands"
+        {
+          "refs": [
+            "phrase-28"
+          ],
+          "segments": [
+            "the capacity to undertake research or a labor ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "dependence",
+        "arrangements maintaining bodies and children, which impose demands of their own"
       ],
       "pos": {
-        "x": 3200,
-        "y": 8434.126708984375
+        "x": 5870,
+        "y": 4925
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "It is asserted that ().",
       "id": "sadik-care",
-      "unitId": "b9",
+      "unitId": "b15",
       "slots": [
-        "Shevek’s mornings with Sadik",
         {
           "refs": [
-            "care-work",
-            "loyalty"
+            "phrase-13"
           ],
-          "join": "semicolon",
-          "text": "he experiences his responsibility for the child as necessary work and a source of pleasure before being sent away on an emergency assignment",
-          "textAt": 0
+          "segments": [
+            "Shevek's mornings caring for ",
+            " give him necessary work and pleasure before his emergency assignment takes him away"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2880,
-        "y": 8620.626708984375
+        "x": 4618,
+        "y": 3199
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "red-springs",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "Shevek’s emergency farm posting",
         {
           "refs": [
-            "coordination"
+            "phrase-26"
           ],
-          "join": "semicolon",
-          "text": "a brief opportunity for rain makes the redistribution of workers urgent; he leaves his family to help produce a crop before the drought resumes",
-          "textAt": 0
+          "segments": [
+            "a brief opportunity for rain makes a crop possible before ",
+            " resumes"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "life with his family",
+        {
+          "refs": [
+            "phrase-28"
+          ],
+          "segments": [
+            "a situation in which Shevek leaves to help produce it in an emergency farm ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2560,
-        "y": 8728.876708984375
+        "x": 5244,
+        "y": 4516
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "transport",
-      "unitId": "b9",
+      "id": "local-transport-logistic-limit",
+      "unitId": "b17",
+      "category": "Propositional",
+      "name": "Conjunction",
+      "template": "Both of the following hold: (). ().",
       "slots": [
-        "the network sustaining the distribution of provisions",
         {
           "refs": [
-            "logistic-limit",
+            "transport"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "logistic-limit"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 626,
+        "y": 5489.25
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "id": "transport",
+      "unitId": "b16",
+      "slots": [
+        {
+          "refs": [
+            "phrase-26"
+          ],
+          "segments": [
+            "the adaptive capacity of the self-organized transport federative suffices to distribute provisions under all the demands imposed by ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 946,
+        "y": 5393
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "id": "logistic-limit",
+      "unitId": "b16",
+      "slots": [
+        "exceptional effort and regional self-organization can immediately supply enough vehicles, workers and grain to meet all emergency demands"
+      ],
+      "pos": {
+        "x": 946,
+        "y": 5677
+      }
+    },
+    {
+      "id": "local-hunger-mill-town",
+      "unitId": "b17",
+      "category": "Propositional",
+      "name": "Conjunction",
+      "template": "Both of the following hold: (). ().",
+      "slots": [
+        {
+          "refs": [
             "hunger"
           ],
-          "join": "semicolon",
-          "text": "the emergency makes demands that exceed even the adaptive capacities of a self-organized transport federative",
-          "textAt": 0
-        }
-      ],
-      "pos": {
-        "x": 2560,
-        "y": 8934.876708984375
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "logistic-limit",
-      "unitId": "b9",
-      "slots": [
-        "the overloaded transport system",
-        {
-          "refs": [
-            "ecology"
-          ],
-          "join": "semicolon",
-          "text": "regional self-organization and exceptional effort cannot immediately supply enough vehicles, workers and grain to meet all the new demands",
-          "textAt": 0
-        }
-      ],
-      "pos": {
-        "x": 2880,
-        "y": 8835.376708984375
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "hunger",
-      "unitId": "b9",
-      "slots": [
-        "the stalled train in a food-dependent mill town",
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
         {
           "refs": [
             "mill-town"
           ],
-          "join": "semicolon",
-          "text": "the inhabitants withhold scarce provisions from stranded travelers because their own next delivery is uncertain; Shevek experiences hunger as a material limit of the social arrangements he had taken for granted",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2880,
-        "y": 9041.376708984375
+        "x": 2198,
+        "y": 337.75
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
+      "id": "hunger",
+      "unitId": "b37",
+      "slots": [
+        {
+          "refs": [
+            "phrase-27"
+          ],
+          "segments": [
+            "a train stalls in a food-dependent mill town with uncertain next delivery and inhabitants withhold scarce ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "a situation in which Shevek has always taken regular meals for granted",
+        "a situation in which hunger becomes a material limit of the social arrangements"
+      ],
+      "pos": {
+        "x": 2518,
+        "y": 0
       }
     },
     {
@@ -2291,127 +2883,131 @@
         "the decision facing the mill town",
         {
           "refs": [
-            "boundary",
-            "mutual-aid"
+            "phrase-27",
+            "phrase-32"
           ],
-          "join": "semicolon",
-          "text": "sharing the little food available would expose local inhabitants to a severe shortage if the next delivery failed; hunger makes the boundary of mutual obligation contestable",
-          "textAt": 0
+          "segments": [
+            "sharing the little ",
+            " available would expose local inhabitants to a severe shortage if the next delivery failed; hunger makes the ",
+            " of mutual obligation contestable"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3200,
-        "y": 9037.876708984375
+        "x": 2518,
+        "y": 525
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "wartime",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "wartime classification at the College of Noble Science",
         {
           "refs": [
-            "ainsetain",
-            "breakthrough",
-            "efor-care",
-            "efor-speech",
-            "maedda",
-            "protest",
-            "separation"
+            "phrase-21"
           ],
-          "join": "semicolon",
-          "text": "restrictions on publication and movement turn the university’s implicit enclosure into an explicit administrative condition",
-          "textAt": 0
+          "segments": [
+            "wartime restrictions on movement and ",
+            " are imposed"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "implicit university enclosure",
+        {
+          "refs": [
+            "phrase-24"
+          ],
+          "segments": [
+            "explicit ",
+            " confinement at the College of Noble Science"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2560,
-        "y": 10368.439208984375
+        "x": 1878,
+        "y": 1904
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
       "id": "ainsetain",
-      "unitId": "b9",
+      "unitId": "b26",
       "slots": [
-        "Shevek’s encounter with Terran relativity",
-        {
-          "refs": [
-            "sequency"
-          ],
-          "join": "semicolon",
-          "text": "the historical limits and continuing explanatory power of earlier physics suggest a route toward a more general theory in the novel’s speculative science",
-          "textAt": 0
-        }
+        "the historical limitations and continuing explanatory power of Terran relativity may provide a route toward a more general theory within the novel's speculative science"
       ],
       "pos": {
-        "x": 2880,
-        "y": 9247.376708984375
+        "x": 1558,
+        "y": 5978
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "breakthrough",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "the completion of the temporal theory",
-        {
-          "refs": [
-            "unprovable",
-            "time"
-          ],
-          "join": "semicolon",
-          "text": "intensive work under conditions of political enclosure brings his investigation to a point where its circulation becomes urgent",
-          "textAt": 0
-        }
+        "intensive work under political enclosure brings Shevek's temporal theory to completion",
+        "unresolved investigation",
+        "a situation in which its circulation becomes urgent"
       ],
       "pos": {
-        "x": 2880,
-        "y": 9453.376708984375
+        "x": 1864,
+        "y": 5978
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
       "id": "unprovable",
-      "unitId": "b9",
+      "unitId": "b26",
       "slots": [
-        "the possibility of theoretical novelty",
-        "Shevek considers whether a completely secured set of propositions would merely reiterate what was already given; the uncertain region of inquiry is indispensable to change"
+        "a completely secured set of propositions might merely reiterate what was already given, as Shevek wonders; uncertain inquiry permits theoretical novelty"
       ],
       "pos": {
-        "x": 3200,
-        "y": 9476.376708984375
+        "x": 2170,
+        "y": 5978
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in the relation () to ().",
       "id": "efor-care",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "Efor’s care for the exhausted Shevek",
         {
           "refs": [
-            "care-work"
+            "phrase-15"
           ],
-          "join": "semicolon",
-          "text": "he protects the physicist’s solitude and nurses him through illness; the relation exceeds the paid service that initially brought them together",
-          "textAt": 0
-        }
+          "segments": [
+            "",
+            ", who protects Shevek's solitude and nurses him through illness"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of care exceeding the paid service that initially brought them together",
+        "the exhausted physicist"
       ],
       "pos": {
-        "x": 2880,
-        "y": 9666.376708984375
+        "x": 2810,
+        "y": 5393
       }
     },
     {
@@ -2421,85 +3017,124 @@
       "id": "efor-speech",
       "unitId": "b9",
       "slots": [
-        "Efor’s conversation after the illness",
         {
           "refs": [
-            "hospital-class"
+            "phrase-15"
           ],
-          "join": "semicolon",
-          "text": "Shevek learns about the death of Efor’s children and the institutions available to poor people; speech previously blocked by social rank becomes a source of knowledge",
-          "textAt": 0
+          "segments": [
+            "",
+            "’s conversation after the illness"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-15"
+          ],
+          "segments": [
+            "Shevek learns about the death of ",
+            "’s children and the institutions available to poor people; speech previously blocked by social rank becomes a source of knowledge"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2880,
-        "y": 9872.376708984375
+        "x": 3116,
+        "y": 5393
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "hospital-class",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "Efor’s description of his daughter’s hospital",
         {
           "refs": [
-            "visibility"
+            "phrase-15"
           ],
-          "join": "semicolon",
-          "text": "conditions of treatment differ according to class; the elegant services available to Shevek are insufficient evidence of the quality of care available to others",
-          "textAt": 0
-        }
+          "segments": [
+            "the treatment available in a hospital such as the one ",
+            " describes"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "dependence",
+        "class; the elegant services available to Shevek do not establish the quality of care available to others"
       ],
       "pos": {
-        "x": 3200,
-        "y": 9872.376708984375
+        "x": 3422,
+        "y": 5393
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that (). The significance of Shevek’s presence exceeds that of his equations.",
       "id": "maedda",
-      "unitId": "b9",
+      "unitId": "b16",
       "slots": [
-        "the encounter with the workers’ opposition",
         {
           "refs": [
-            "boundary"
+            "phrase-18"
           ],
-          "join": "semicolon",
-          "text": "Maedda treats Anarres as evidence that exploitation and government are not inevitable; the historical significance of Shevek’s presence exceeds that of his equations",
-          "textAt": 0
+          "segments": [
+            "exploitation and government are inevitable, as Maedda’s invocation of ",
+            " suggests"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 2880,
-        "y": 10078.376708984375
+        "x": 5272,
+        "y": 5393
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "protest",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "the political crisis in A-Io",
         {
           "refs": [
-            "strike"
+            "phrase-16"
           ],
-          "join": "semicolon",
-          "text": "his protected situation becomes untenable when he joins the workers’ opposition",
-          "textAt": 0
-        }
+          "segments": [
+            "Shevek joins the workers' opposition during ",
+            "'s political crisis"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-33"
+          ],
+          "segments": [
+            "protected university ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "a situation in which his position becomes untenable"
       ],
       "pos": {
-        "x": 2880,
-        "y": 10284.376708984375
+        "x": 626,
+        "y": 2624
       }
     },
     {
@@ -2509,47 +3144,50 @@
       "id": "strike",
       "unitId": "b9",
       "slots": [
-        "collective action against the government of A-Io",
         {
           "refs": [
-            "mutual-aid"
+            "phrase-16"
           ],
-          "join": "semicolon",
-          "text": "unemployment, price increases and war form the conditions of the opposition’s demands; the uprising is defeated by state violence",
-          "textAt": 0
-        }
+          "segments": [
+            "collective action against the government of ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "unemployment, price increases and war form the conditions of the opposition’s demands; the uprising is defeated by state violence"
       ],
       "pos": {
-        "x": 3200,
-        "y": 10284.376708984375
+        "x": 932,
+        "y": 2624
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "separation",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "the long interruption of their shared life",
         {
           "refs": [
-            "chakar",
-            "takver-posting",
-            "difference",
-            "tirin-again",
-            "emergency",
-            "initiative",
-            "asylum"
+            "phrase-6"
           ],
-          "join": "semicolon",
-          "text": "the distribution of labor sends Takver and Shevek into separate circumstances for years; the possibility of a shared life has to be realized again",
-          "textAt": 0
-        }
+          "segments": [
+            "the distribution of labor sends ",
+            " and Shevek to separate circumstances for years"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "sustained shared life",
+        "a situation in which the possibility of living together must be realized again"
       ],
       "pos": {
-        "x": 2880,
-        "y": 11505.501708984375
+        "x": 2476,
+        "y": 5978
       }
     },
     {
@@ -2559,19 +3197,34 @@
       "id": "chakar",
       "unitId": "b9",
       "slots": [
-        "Shevek’s reunion with Takver in Chakar",
         {
           "refs": [
-            "care-work"
+            "phrase-6"
           ],
-          "join": "semicolon",
-          "text": "the end of prolonged separation restores conversation and care; recovery from malnutrition and dust exposure takes time after the drought itself has broken",
-          "textAt": 0
+          "segments": [
+            "Shevek’s reunion with ",
+            " in Chakar"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-26"
+          ],
+          "segments": [
+            "the end of prolonged separation restores conversation and care; recovery from malnutrition and dust exposure takes time after the ",
+            " itself has broken"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3200,
-        "y": 10490.376708984375
+        "x": 6176,
+        "y": 4516
       }
     },
     {
@@ -2581,43 +3234,59 @@
       "id": "takver-posting",
       "unitId": "b9",
       "slots": [
-        "Takver’s experiences at Rolny",
         {
           "refs": [
-            "obedience",
-            "care-work"
+            "phrase-6"
           ],
-          "join": "semicolon",
-          "text": "pressure to place Sadik in full-time nursery care treats her continued nursing as a deviation from the emergency labor demands; her account challenges the adequacy of the collective judgment",
-          "textAt": 0
+          "segments": [
+            "",
+            "’s experiences at Rolny"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-13"
+          ],
+          "segments": [
+            "pressure to place ",
+            " in full-time nursery care treats her continued nursing as a deviation from the emergency labor demands; her account challenges the adequacy of the collective judgment"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3200,
-        "y": 10696.376708984375
+        "x": 4924,
+        "y": 3199
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that (). Separation is constitutive of the relation they renew.",
       "id": "difference",
-      "unitId": "b9",
+      "unitId": "b16",
       "slots": [
-        "Takver’s reflection on the distance between herself and Shevek",
         {
           "refs": [
-            "loyalty",
-            "return-relation"
+            "phrase-6"
           ],
-          "join": "semicolon",
-          "text": "their renewed intimacy does not abolish their difference or the elapsed years; separation is constitutive of the relation they keep renewing",
-          "textAt": 0
+          "segments": [
+            "",
+            " and Shevek's renewed intimacy abolishes their difference or the elapsed years"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3200,
-        "y": 10909.376708984375
+        "x": 2782,
+        "y": 5978
       }
     },
     {
@@ -2627,201 +3296,290 @@
       "id": "tirin-again",
       "unitId": "b9",
       "slots": [
-        "Shevek and Takver’s later conversation about Tirin",
         {
           "refs": [
-            "public-opinion"
+            "phrase-6",
+            "phrase-4"
           ],
-          "join": "semicolon",
-          "text": "remembering the play and its reception together leads them to reconsider their own submission to conventions that they could have challenged",
-          "textAt": 0
-        }
+          "segments": [
+            "Shevek and ",
+            "’s later conversation about ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "remembering the play and its reception together leads them to reconsider their own submission to conventions that they could have challenged"
       ],
       "pos": {
-        "x": 3200,
-        "y": 11122.376708984375
+        "x": 2462,
+        "y": 4516
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
       "id": "emergency",
-      "unitId": "b9",
+      "unitId": "b26",
       "slots": [
-        "the accumulation of administrative machinery",
         {
           "refs": [
-            "after-emergency"
+            "phrase-6"
           ],
-          "join": "semicolon",
-          "text": "exceptional labor postings during scarcity may leave durable conventions after the emergency has passed; Shevek and Takver disagree about the extent to which earlier freedoms can be recovered",
-          "textAt": 0
+          "segments": [
+            "exceptional labor postings during scarcity may leave durable conventions after the emergency, a possibility about which Shevek and ",
+            " disagree"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3200,
-        "y": 11328.376708984375
+        "x": 3088,
+        "y": 5978
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
       "id": "after-emergency",
-      "unitId": "b9",
+      "unitId": "b26",
       "slots": [
-        "the divergence of Shevek and Takver’s expectations",
         {
           "refs": [
-            "institution",
-            "obedience"
+            "phrase-6"
           ],
-          "join": "semicolon",
-          "text": "she expects exceptional postings to decline after the famine; he fears that the organizational means of emergency have acquired a durable authority",
-          "textAt": 0
+          "segments": [
+            "the end of famine may not restore the earlier flexibility of postings, as Shevek fears that emergency machinery has acquired durable authority while ",
+            " expects the postings to decline"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3520,
-        "y": 11324.876708984375
+        "x": 3394,
+        "y": 5978
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "initiative",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "the decision to act on Anarres",
         {
           "refs": [
-            "internal-sabul",
-            "printing",
-            "cellular-function"
+            "phrase-6",
+            "phrase-7"
           ],
-          "join": "semicolon",
-          "text": "Shevek and Takver recognize their own accommodation to Sabul and decide to make independent publication possible",
-          "textAt": 0
+          "segments": [
+            "Shevek and ",
+            " recognize their own accommodation to ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-21"
+          ],
+          "segments": [
+            "dependence on established ",
+            " channels"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-21"
+          ],
+          "segments": [
+            "a situation in which they decide to organize independent ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3200,
-        "y": 11639.126708984375
+        "x": 2184,
+        "y": 1904
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that (). Their earlier compromise was shaped by their own anticipation of censure and insecurity.",
       "id": "internal-sabul",
-      "unitId": "b9",
+      "unitId": "b16",
       "slots": [
-        "their reconsideration of the earlier compromise over publication",
         {
           "refs": [
-            "institution"
+            "phrase-7"
           ],
-          "join": "semicolon",
-          "text": "the decision was shaped by their own anticipation of censure and insecurity; simply removing Sabul would not remove the relation that enabled him",
-          "textAt": 0
+          "segments": [
+            "simply removing ",
+            " removes the relation enabling him"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3520,
-        "y": 11537.876708984375
+        "x": 306,
+        "y": 4516
       }
     },
     {
-      "name": "Predicate",
+      "name": "Function",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "Given (), produce ().",
       "id": "printing",
-      "unitId": "b9",
+      "unitId": "b8",
       "slots": [
-        "the proposed printing syndicate",
+        "an independently organized printing apparatus",
         {
           "refs": [
-            "ideas",
-            "printing-program"
+            "phrase-5",
+            "phrase-4"
           ],
-          "join": "semicolon",
-          "text": "uncensored physics, Bedap’s educational proposal and Tirin’s play can be circulated through an independently organized apparatus",
-          "textAt": 0
+          "segments": [
+            "uncensored physics, ",
+            "'s educational proposal and ",
+            "'s play made available for circulation"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3520,
-        "y": 11743.876708984375
+        "x": 1850,
+        "y": 4516
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Term",
+      "category": "Ontological",
+      "template": "() is an instance of ().",
       "id": "printing-program",
-      "unitId": "b9",
+      "unitId": "b1",
       "slots": [
-        "the Syndicate’s independent publications",
         {
           "refs": [
-            "institution"
+            "phrase-21",
+            "phrase-4"
           ],
-          "join": "semicolon",
-          "text": "the independent publication of physics, educational proposals and Tirin’s play offers an alternative to institutional gatekeeping",
-          "textAt": 0
-        }
+          "segments": [
+            "the Syndicate's independent ",
+            " of physics, educational proposals and ",
+            "'s play"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "an alternative to institutional gatekeeping"
       ],
       "pos": {
-        "x": 3840,
-        "y": 11747.376708984375
+        "x": 2490,
+        "y": 1904
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "id": "local-asylum-jurisdiction",
+      "unitId": "b17",
+      "category": "Propositional",
+      "name": "Conjunction",
+      "template": "Both of the following hold: (). ().",
+      "slots": [
+        {
+          "refs": [
+            "asylum"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "jurisdiction"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 4702,
+        "y": 258.75
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "asylum",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "the Terran embassy",
+        "the exhausted Shevek is offered refuge at the Terran embassy after the violence",
         {
           "refs": [
-            "jurisdiction",
-            "keng",
-            "radio"
+            "phrase-16"
           ],
-          "join": "semicolon",
-          "text": "Shevek arrives exhausted after the violence and is offered refuge; the jurisdiction of the embassy gives him a provisional route beyond A-Io’s control",
-          "textAt": 0
-        }
+          "segments": [
+            "exposure to ",
+            "'s authority"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "a situation in which another diplomatic jurisdiction provides a provisional route beyond that control"
       ],
       "pos": {
-        "x": 3200,
-        "y": 12549.126708984375
+        "x": 5022,
+        "y": 0
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "jurisdiction",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "the embassy’s capacity to offer refuge",
+        "the protection a diplomatic institution can temporarily offer a dissident",
+        "dependence",
         {
           "refs": [
-            "boundary"
+            "phrase-31"
           ],
-          "join": "semicolon",
-          "text": "the jurisdiction of a diplomatic institution can temporarily protect a dissident from a government; the wall can therefore operate differently according to the relations on either side",
-          "textAt": 0
+          "segments": [
+            "its jurisdiction and the relations on either side of the ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3520,
-        "y": 12003.126708984375
+        "x": 5022,
+        "y": 469
       }
     },
     {
@@ -2831,21 +3589,34 @@
       "id": "keng",
       "unitId": "b9",
       "slots": [
-        "Shevek’s conversations with Ambassador Keng",
         {
           "refs": [
-            "terrans",
-            "gift",
-            "ansible"
+            "phrase-11"
           ],
-          "join": "semicolon",
-          "text": "the possibility of Anarres has a different significance for someone whose society has a different history; Shevek’s presence unsettles her sense of what is imaginable",
-          "textAt": 0
+          "segments": [
+            "Shevek’s conversations with Ambassador ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-18"
+          ],
+          "segments": [
+            "the possibility of ",
+            " has a different significance for someone whose society has a different history; Shevek’s presence unsettles her sense of what is imaginable"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3520,
-        "y": 12209.126708984375
+        "x": 5578,
+        "y": 5393
       }
     },
     {
@@ -2855,203 +3626,355 @@
       "id": "terrans",
       "unitId": "b9",
       "slots": [
-        "Keng’s account of her own historical position",
         {
           "refs": [
-            "ecology"
+            "phrase-11"
           ],
-          "join": "semicolon",
-          "text": "her understanding of the value of Anarres arises from a different world and history; the encounter prevents either Cetian society from being the sole measure of the other",
-          "textAt": 0
+          "segments": [
+            "",
+            "’s account of her own historical position"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-18"
+          ],
+          "segments": [
+            "her understanding of the value of ",
+            " arises from a different world and history; the encounter prevents either Cetian society from being the sole measure of the other"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3840,
-        "y": 11953.376708984375
+        "x": 0,
+        "y": 5978
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Conjunction",
+      "category": "Propositional",
+      "template": "Both of the following hold: (). ().",
       "id": "gift",
-      "unitId": "b9",
+      "unitId": "b17",
       "slots": [
-        "the disposition of Shevek’s equations",
         {
           "refs": [
-            "broadcast",
-            "exclusive",
-            "appropriation"
+            "gift-observation"
           ],
-          "join": "semicolon",
-          "text": "he asks Keng to make the theory available to physicists throughout the worlds so that others can elaborate its proofs and implications instead of a single state claiming it",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "exclusive"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3840,
-        "y": 12159.376708984375
+        "x": 1238,
+        "y": 2732.25
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "id": "gift-observation",
+      "name": "Proposition",
+      "unitId": "b15",
+      "category": "Propositional",
+      "template": "It is asserted that ().",
+      "slots": [
+        {
+          "refs": [
+            "phrase-11",
+            "phrase-30",
+            "phrase-16"
+          ],
+          "segments": [
+            "through ",
+            ", Shevek makes the ",
+            " available to physicists across worlds, preventing exclusive appropriation by ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 1558,
+        "y": 2624
+      }
+    },
+    {
+      "name": "Conjunction",
+      "category": "Propositional",
+      "template": "Both of the following hold: (). ().",
       "id": "broadcast",
-      "unitId": "b9",
+      "unitId": "b17",
       "slots": [
-        "the proposed publication of the equations",
         {
           "refs": [
-            "ideas"
+            "broadcast-observation"
           ],
-          "join": "semicolon",
-          "text": "their circulation across worlds would allow other scientists to elaborate proofs and implications; the initial act of giving does not require the theory to be finished in all its particulars",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "exclusive"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 4160,
-        "y": 12162.876708984375
+        "x": 2184,
+        "y": 2624
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "id": "broadcast-observation",
+      "name": "Proposition",
+      "unitId": "b15",
+      "category": "Propositional",
+      "template": "It is asserted that ().",
+      "slots": [
+        {
+          "refs": [
+            "phrase-30"
+          ],
+          "segments": [
+            "Shevek can distribute the ",
+            " before their proofs and implications are finished; scientists across the worlds can elaborate them"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 2504,
+        "y": 2654
+      }
+    },
+    {
+      "id": "local-ansible-message-delay",
+      "unitId": "b17",
+      "category": "Propositional",
+      "name": "Conjunction",
+      "template": "Both of the following hold: (). ().",
+      "slots": [
+        {
+          "refs": [
+            "ansible"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "message-delay"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 306,
+        "y": 6218.5
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
       "id": "ansible",
-      "unitId": "b9",
+      "unitId": "b25",
       "slots": [
-        "the proposed device in Shevek’s fictional physics",
         {
           "refs": [
-            "message-delay",
-            "federation"
+            "phrase-29"
           ],
-          "join": "semicolon",
-          "text": "communication between distant worlds could become effectively simultaneous without transporting a body across the intervening space",
-          "textAt": 0
-        }
+          "segments": [
+            "an ",
+            " in Shevek's fictional physics"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "a proposed device for effectively simultaneous communication between worlds without transporting bodies across the intervening space"
       ],
       "pos": {
-        "x": 3840,
-        "y": 12468.376708984375
+        "x": 626,
+        "y": 5978
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "message-delay",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "the material delay in interstellar communication",
         {
           "refs": [
-            "promise"
+            "phrase-11"
           ],
-          "join": "semicolon",
-          "text": "Keng’s separation from her family exemplifies the way distance and travel time interrupt knowledge of other lives; the ansible is imagined as a transformation of that condition",
-          "textAt": 0
+          "segments": [
+            "the knowledge ",
+            " can have of the lives of her distant family"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "dependence",
+        {
+          "refs": [
+            "phrase-29"
+          ],
+          "segments": [
+            "the travel time and distance interrupting interstellar communication, a condition the ",
+            " is imagined to transform"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 4160,
-        "y": 12368.876708984375
+        "x": 626,
+        "y": 6375
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
       "id": "federation",
-      "unitId": "b9",
+      "unitId": "b26",
       "slots": [
-        "Keng’s anticipation of interworld communication",
-        {
-          "refs": [
-            "return-relation"
-          ],
-          "join": "semicolon",
-          "text": "a common temporal medium could enable reciprocal discussion and political coordination between people previously separated by long delays; the device cannot itself establish the social relations it makes possible",
-          "textAt": 0
-        }
+        "a common temporal medium could enable reciprocal discussion and political coordination across worlds separated by long delays, although the device cannot establish those relations by itself"
       ],
       "pos": {
-        "x": 4160,
-        "y": 12574.876708984375
+        "x": 4006,
+        "y": 5978
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "radio",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "the Syndicate of Initiative",
         {
           "refs": [
-            "transmitter",
-            "debate",
-            "sadik-ostracism",
-            "family-risk",
-            "reentry"
+            "phrase-19"
           ],
-          "join": "semicolon",
-          "text": "its transmitter, publications and conversations with Urras make a previously prohibited relation practicable; it encounters growing objections from the PDC and other Anarresti",
-          "textAt": 0
+          "segments": [
+            "the Syndicate of Initiative constructs a transmitter, publishes and converses with ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "previously prohibited contact",
+        {
+          "refs": [
+            "phrase-3"
+          ],
+          "segments": [
+            "a situation in which exchange is practicable despite growing opposition from the ",
+            " and other Anarresti"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3520,
-        "y": 13098.626708984375
+        "x": 3102,
+        "y": 1031
       }
     },
     {
-      "name": "Predicate",
+      "name": "Function",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "Given (), produce ().",
       "id": "transmitter",
-      "unitId": "b9",
+      "unitId": "b8",
       "slots": [
-        "the Syndicate’s construction of a radio link",
         {
           "refs": [
-            "ideas"
+            "phrase-19"
           ],
-          "join": "semicolon",
-          "text": "it makes conversations with Urras possible despite a majority’s disapproval; the published exchanges create new public questions on Anarres",
-          "textAt": 0
+          "segments": [
+            "radio contact with ",
+            " established despite a majority's disapproval"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-18"
+          ],
+          "segments": [
+            "published exchanges generating new public questions on ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3840,
-        "y": 12681.376708984375
+        "x": 3408,
+        "y": 1031
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
       "id": "debate",
-      "unitId": "b9",
+      "unitId": "b26",
       "slots": [
-        "Rulag’s opposition to the Syndicate",
         {
           "refs": [
-            "opposition",
-            "departure-risk"
+            "phrase-18",
+            "phrase-8"
           ],
-          "join": "semicolon",
-          "text": "she argues that an opening to a materially more powerful world could threaten Anarres; the group’s insistence on its initiative tests the ability of a society to accommodate dissent",
-          "textAt": 0
+          "segments": [
+            "opening to a materially more powerful world could threaten ",
+            ", as ",
+            " argues, while the Syndicate's insistence on initiative tests the society's ability to accommodate dissent"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3840,
-        "y": 12887.376708984375
+        "x": 5898,
+        "y": 2624
       }
     },
     {
@@ -3064,38 +3987,36 @@
         "the debate over inviting Urrasti visitors",
         {
           "refs": [
-            "fear"
+            "phrase-8",
+            "phrase-34"
           ],
-          "join": "semicolon",
-          "text": "the Syndicate’s proposal makes inherited closure a concrete problem of collective decision; Rulag’s warning concerns real asymmetries of power, even where her proposed response limits freedom",
-          "textAt": 0
+          "segments": [
+            "the Syndicate’s proposal makes inherited closure a concrete problem of collective decision; ",
+            "’s warning concerns real asymmetries of power, even where her proposed response limits ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 4160,
-        "y": 12787.876708984375
+        "x": 0,
+        "y": 3199
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that (). Uncertainty remains when he sets out.",
       "id": "departure-risk",
-      "unitId": "b9",
+      "unitId": "b16",
       "slots": [
-        "the price of opening communication",
-        {
-          "refs": [
-            "boundary"
-          ],
-          "join": "semicolon",
-          "text": "Shevek cannot depend upon the approval of either world to establish a legitimate relation with the other; the uncertainties of his decision remain when he sets out",
-          "textAt": 0
-        }
+        "approval from either world is a necessary or sufficient basis for Shevek to establish a legitimate relation with the other"
       ],
       "pos": {
-        "x": 4160,
-        "y": 12993.876708984375
+        "x": 4312,
+        "y": 5978
       }
     },
     {
@@ -3105,67 +4026,99 @@
       "id": "sadik-ostracism",
       "unitId": "b9",
       "slots": [
-        "the treatment of Sadik by other children",
         {
           "refs": [
-            "public-opinion",
-            "care-work"
+            "phrase-13"
           ],
-          "join": "semicolon",
-          "text": "hostility toward her father becomes a condition of her life in the dormitory; collective disapproval is reproduced through the everyday relations of children",
-          "textAt": 0
-        }
+          "segments": [
+            "the treatment of ",
+            " by other children"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "hostility toward her father becomes a condition of her life in the dormitory; collective disapproval is reproduced through the everyday relations of children"
       ],
       "pos": {
-        "x": 3840,
-        "y": 13100.376708984375
+        "x": 5230,
+        "y": 3199
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in a relation of () to ().",
       "id": "family-risk",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "the consequences of Shevek’s initiative for Takver and the children",
         {
           "refs": [
-            "promise"
+            "phrase-34"
           ],
-          "join": "semicolon",
-          "text": "the freedom to pursue a political and scientific project is exercised amid commitments that other people also bear; the decision to leave cannot be isolated from those relations",
-          "textAt": 0
+          "segments": [
+            "Shevek's exercise of ",
+            " to pursue a scientific and political project"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "dependence",
+        {
+          "refs": [
+            "phrase-6"
+          ],
+          "segments": [
+            "commitments whose consequences ",
+            " and the children also bear"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 3840,
-        "y": 13313.376708984375
+        "x": 3700,
+        "y": 5978
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition that (), the state changes from () to ().",
       "id": "reentry",
-      "unitId": "b9",
+      "unitId": "b37",
       "slots": [
-        "Shevek’s return aboard the Davenant",
         {
           "refs": [
-            "davenant",
-            "ketho",
-            "night-flower",
-            "open-ending"
+            "phrase-19"
           ],
-          "join": "semicolon",
-          "text": "the voyage from Urras brings news that the Syndicate’s activities have changed the situation on Anarres",
-          "textAt": 0
-        }
+          "segments": [
+            "Shevek travels from ",
+            " aboard the Davenant"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-18"
+          ],
+          "segments": [
+            "separation from ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "a situation in which news reaches him of changes brought about by the Syndicate"
       ],
       "pos": {
-        "x": 3840,
-        "y": 13519.376708984375
+        "x": 3714,
+        "y": 1031
       }
     },
     {
@@ -3178,122 +4131,712 @@
         "the return journey on an interworld vessel",
         {
           "refs": [
-            "return-relation"
+            "phrase-18"
           ],
-          "join": "semicolon",
-          "text": "the passage differs from the original freight voyage; communication with the Syndicate brings news of a changing Anarres",
-          "textAt": 0
+          "segments": [
+            "the passage differs from the original freight voyage; communication with the Syndicate brings news of a changing ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 4160,
-        "y": 13216.626708984375
+        "x": 1252,
+        "y": 5978
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Conjunction",
+      "category": "Propositional",
+      "template": "Both of the following hold: (). ().",
       "id": "ketho",
-      "unitId": "b9",
+      "unitId": "b17",
       "slots": [
-        "the proposed arrival of a Hainish visitor",
         {
           "refs": [
-            "ketho-wish",
-            "visitor",
-            "return-relation"
+            "ketho-observation"
           ],
-          "join": "semicolon",
-          "text": "Shevek understands the inherited closure as open to reconsideration; Ketho wishes to come in his own capacity, with responsibilities and uncertain possibilities shared by those already there",
-          "textAt": 0
-        }
-      ],
-      "pos": {
-        "x": 4160,
-        "y": 13422.626708984375
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "ketho-wish",
-      "unitId": "b9",
-      "slots": [
-        "Ketho’s desire to land on Anarres",
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
         {
           "refs": [
             "boundary"
           ],
-          "join": "semicolon",
-          "text": "he wishes to experience a possibility he has encountered through reading Odo; a person’s own initiative differs from the diplomatic function of an official representative",
-          "textAt": 0
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 4480,
-        "y": 13323.126708984375
+        "x": 2824,
+        "y": 0
       }
     },
     {
-      "name": "Predicate",
+      "id": "ketho-observation",
+      "name": "Proposition",
+      "unitId": "b15",
+      "category": "Propositional",
+      "template": "It is asserted that ().",
+      "slots": [
+        {
+          "refs": [
+            "phrase-12",
+            "phrase-18"
+          ],
+          "segments": [
+            "",
+            "’s wish to enter ",
+            " raises the possibility of reconsidering the inherited closure. He would share responsibilities and uncertain possibilities with those already there"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 3144,
+        "y": 5
+      }
+    },
+    {
+      "id": "local-ketho-wish-visitor",
+      "unitId": "b17",
+      "category": "Propositional",
+      "name": "Conjunction",
+      "template": "Both of the following hold: (). ().",
+      "slots": [
+        {
+          "refs": [
+            "ketho-wish"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "visitor"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 3770,
+        "y": 244.75
+      }
+    },
+    {
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in the relation () to ().",
+      "id": "ketho-wish",
+      "unitId": "b10",
+      "slots": [
+        {
+          "refs": [
+            "phrase-12"
+          ],
+          "segments": [
+            "",
+            "'s wish to experience anarchy after reading Odo"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of personal initiative rather than official representation",
+        {
+          "refs": [
+            "phrase-18"
+          ],
+          "segments": [
+            "the proposed arrival on ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 4090,
+        "y": 0
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
       "id": "visitor",
-      "unitId": "b9",
+      "unitId": "b25",
       "slots": [
-        "the status Shevek imagines for Ketho",
         {
           "refs": [
-            "mutual-aid"
+            "phrase-12"
           ],
-          "join": "semicolon",
-          "text": "crossing the wall would make the newcomer a participant in reciprocal obligations and uncertainties rather than a privileged observer",
-          "textAt": 0
+          "segments": [
+            "the newcomer as Shevek imagines ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "phrase-31"
+          ],
+          "segments": [
+            "a participant sharing reciprocal obligations and uncertainties upon crossing the ",
+            ", without the privilege of an external observer"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
         }
       ],
       "pos": {
-        "x": 4480,
-        "y": 13529.126708984375
+        "x": 4090,
+        "y": 417
       }
     },
     {
-      "name": "Predicate",
+      "name": "Relation",
       "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "template": "() stands in the relation () to ().",
       "id": "night-flower",
-      "unitId": "b9",
+      "unitId": "b10",
       "slots": [
-        "the night-blooming plant aboard the Davenant",
-        {
-          "refs": [
-            "ecology",
-            "ideas"
-          ],
-          "join": "semicolon",
-          "text": "a flower from another world releases its scent far from the organism that might respond; the spatial separation of living beings gives another material instance of the desire for communication",
-          "textAt": 0
-        }
+        "the night-blooming plant aboard the Davenant releasing its scent",
+        "of spatial separation from a possible respondent",
+        "the organism on another world that might answer it, another instance of the desire for communication"
       ],
       "pos": {
-        "x": 4160,
-        "y": 13635.626708984375
+        "x": 4618,
+        "y": 5978
       }
     },
     {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
+      "name": "Conjunction",
+      "category": "Propositional",
+      "template": "Both of the following hold: (). ().",
       "id": "open-ending",
-      "unitId": "b9",
+      "unitId": "b17",
       "slots": [
-        "the approach to Anarres",
-        "Shevek prepares to return without possessions and Ketho prepares to leave his familiar world; the prospect of reunion and of a new arrival remains open"
+        "Shevek prepares to return without possessions",
+        {
+          "refs": [
+            "phrase-12"
+          ],
+          "segments": [
+            "",
+            " prepares to leave his familiar world, and the prospect of reunion and of a new arrival remains open"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
       ],
       "pos": {
-        "x": 4160,
-        "y": 13848.626708984375
+        "x": 4924,
+        "y": 5978
+      }
+    },
+    {
+      "id": "phrase-1",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "collective hostility"
+      ],
+      "pos": {
+        "x": 1586,
+        "y": 150.5
+      }
+    },
+    {
+      "id": "phrase-2",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Odonian"
+      ],
+      "pos": {
+        "x": 5648,
+        "y": 146.5
+      }
+    },
+    {
+      "id": "phrase-3",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "PDC"
+      ],
+      "pos": {
+        "x": 2796,
+        "y": 1145
+      }
+    },
+    {
+      "id": "phrase-4",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Tirin"
+      ],
+      "pos": {
+        "x": 1558,
+        "y": 1150.5
+      }
+    },
+    {
+      "id": "phrase-5",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Bedap"
+      ],
+      "pos": {
+        "x": 1238,
+        "y": 4651
+      }
+    },
+    {
+      "id": "phrase-6",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Takver"
+      ],
+      "pos": {
+        "x": 5856,
+        "y": 3281
+      }
+    },
+    {
+      "id": "phrase-7",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Sabul"
+      ],
+      "pos": {
+        "x": 5898,
+        "y": 1261
+      }
+    },
+    {
+      "id": "phrase-8",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Rulag"
+      ],
+      "pos": {
+        "x": 5286,
+        "y": 2811.5
+      }
+    },
+    {
+      "id": "phrase-9",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Atro"
+      ],
+      "pos": {
+        "x": 4006,
+        "y": 3244.5
+      }
+    },
+    {
+      "id": "phrase-10",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Pae"
+      ],
+      "pos": {
+        "x": 626,
+        "y": 3820.5
+      }
+    },
+    {
+      "id": "phrase-11",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Keng"
+      ],
+      "pos": {
+        "x": 5898,
+        "y": 5555
+      }
+    },
+    {
+      "id": "phrase-12",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Ketho"
+      ],
+      "pos": {
+        "x": 3464,
+        "y": 125.5
+      }
+    },
+    {
+      "id": "phrase-13",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Sadik"
+      ],
+      "pos": {
+        "x": 4006,
+        "y": 3364.5
+      }
+    },
+    {
+      "id": "phrase-14",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Vea"
+      ],
+      "pos": {
+        "x": 1238,
+        "y": 3361
+      }
+    },
+    {
+      "id": "phrase-15",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Efor"
+      ],
+      "pos": {
+        "x": 2504,
+        "y": 5527.5
+      }
+    },
+    {
+      "id": "phrase-16",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "A-Io"
+      ],
+      "pos": {
+        "x": 320,
+        "y": 2776
+      }
+    },
+    {
+      "id": "phrase-17",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Thu"
+      ],
+      "pos": {
+        "x": 5926,
+        "y": 2065
+      }
+    },
+    {
+      "id": "phrase-18",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Anarres"
+      ],
+      "pos": {
+        "x": 960,
+        "y": 161
+      }
+    },
+    {
+      "id": "phrase-19",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "Urras"
+      ],
+      "pos": {
+        "x": 5648,
+        "y": 26.5
+      }
+    },
+    {
+      "id": "phrase-20",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "scientific work"
+      ],
+      "pos": {
+        "x": 4966,
+        "y": 1584.5
+      }
+    },
+    {
+      "id": "phrase-21",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "publication"
+      ],
+      "pos": {
+        "x": 4966,
+        "y": 1161
+      }
+    },
+    {
+      "id": "phrase-22",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "mutual aid"
+      ],
+      "pos": {
+        "x": 3436,
+        "y": 2033.5
+      }
+    },
+    {
+      "id": "phrase-23",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "individual initiative"
+      ],
+      "pos": {
+        "x": 946,
+        "y": 1978
+      }
+    },
+    {
+      "id": "phrase-24",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "administrative"
+      ],
+      "pos": {
+        "x": 946,
+        "y": 2343
+      }
+    },
+    {
+      "id": "phrase-25",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "holum"
+      ],
+      "pos": {
+        "x": 4966,
+        "y": 5590.5
+      }
+    },
+    {
+      "id": "phrase-26",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "drought"
+      ],
+      "pos": {
+        "x": 320,
+        "y": 5531
+      }
+    },
+    {
+      "id": "phrase-27",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "food"
+      ],
+      "pos": {
+        "x": 1572,
+        "y": 5521.5
+      }
+    },
+    {
+      "id": "phrase-28",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "posting"
+      ],
+      "pos": {
+        "x": 4938,
+        "y": 4691.5
+      }
+    },
+    {
+      "id": "phrase-29",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "ansible"
+      ],
+      "pos": {
+        "x": 946,
+        "y": 6116.5
+      }
+    },
+    {
+      "id": "phrase-30",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "equations"
+      ],
+      "pos": {
+        "x": 1878,
+        "y": 2720.5
+      }
+    },
+    {
+      "id": "phrase-31",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "wall"
+      ],
+      "pos": {
+        "x": 960,
+        "y": 41
+      }
+    },
+    {
+      "id": "phrase-32",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "boundary"
+      ],
+      "pos": {
+        "x": 960,
+        "y": 399
+      }
+    },
+    {
+      "id": "phrase-33",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "hospitality"
+      ],
+      "pos": {
+        "x": 4994,
+        "y": 2049.5
+      }
+    },
+    {
+      "id": "phrase-34",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "freedom"
+      ],
+      "pos": {
+        "x": 5648,
+        "y": 266.5
+      }
+    },
+    {
+      "id": "phrase-35",
+      "unitId": "b39",
+      "name": "Expression",
+      "category": "Custom",
+      "template": "()",
+      "slots": [
+        "ownership"
+      ],
+      "pos": {
+        "x": 3742,
+        "y": 2676.5
       }
     }
   ],
