@@ -1,0 +1,3067 @@
+{
+  "version": 3,
+  "title": "The Ministry for the Future",
+  "custom": [],
+  "roots": [
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "heat",
+      "unitId": "b9",
+      "slots": [
+        "the heat wave in India",
+        {
+          "refs": [
+            "wetbulb",
+            "outage",
+            "witness",
+            "sun",
+            "mandate"
+          ],
+          "join": "semicolon",
+          "text": "Frank May experiences a catastrophe in which human bodies and the infrastructure required to sustain them cease to be able to cope with their environment",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 0,
+        "y": -84.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "wetbulb",
+      "unitId": "b9",
+      "slots": [
+        "the ability of a sweating body to dissipate heat",
+        "evaporative cooling becomes less effective as the temperature and humidity of the surrounding air rise"
+      ],
+      "pos": {
+        "x": 320,
+        "y": -1535.16455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "outage",
+      "unitId": "b9",
+      "slots": [
+        "the failure of electricity",
+        {
+          "refs": [
+            "infrastructure"
+          ],
+          "join": "semicolon",
+          "text": "access to cooling and pumped water disappears as the need for them becomes acute; a lake that offers temporary refuge cannot keep its occupants alive",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": -1368.16455078125
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "The proposition that ().",
+      "id": "infrastructure",
+      "unitId": "b15",
+      "slots": [
+        "the capacity to survive an environmental hazard depends on collectively maintained material arrangements"
+      ],
+      "pos": {
+        "x": 640,
+        "y": -1333.16455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "witness",
+      "unitId": "b9",
+      "slots": [
+        "the first-person testimony of the relief worker",
+        {
+          "refs": [
+            "trauma"
+          ],
+          "join": "semicolon",
+          "text": "the scale of death exceeds the capacity of an individual witness to absorb it; one survivor remains and is taken into care",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": -1162.16455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "sun",
+      "unitId": "b9",
+      "slots": [
+        "the voice of the Sun",
+        {
+          "refs": [
+            "photon"
+          ],
+          "join": "semicolon",
+          "text": "the energy that sustains life also places material limits on its survival; the relation to that energy is neither wholly benevolent nor wholly hostile",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": -956.16455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "photon",
+      "unitId": "b9",
+      "slots": [
+        "the imagined voice of a photon",
+        "the narrative follows energy from its origin in the Sun through its interaction with Earth; the warming atmosphere is a condition of those interactions"
+      ],
+      "pos": {
+        "x": 640,
+        "y": -936.66455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "mandate",
+      "unitId": "b9",
+      "slots": [
+        "the establishment of the Ministry for the Future",
+        {
+          "refs": [
+            "stocktake",
+            "india",
+            "response",
+            "budget"
+          ],
+          "join": "semicolon",
+          "text": "the Paris Agreement acquires a subsidiary institution charged with representing future generations and other living beings who cannot speak in its proceedings",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": 1389.16455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "stocktake",
+      "unitId": "b9",
+      "slots": [
+        "the periodic global assessment under the Paris Agreement",
+        {
+          "refs": [
+            "accountability"
+          ],
+          "join": "semicolon",
+          "text": "national promises are placed in relation to measured aggregate emissions; the gap between declared intentions and physical outcomes becomes politically consequential",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 640,
+        "y": -769.66455078125
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "id": "accountability",
+      "unitId": "b16",
+      "slots": [
+        "a promise to reduce emissions establishes that the promised physical reduction has occurred"
+      ],
+      "pos": {
+        "x": 960,
+        "y": -734.66455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "india",
+      "unitId": "b9",
+      "slots": [
+        "the response of the Indian delegation",
+        {
+          "refs": [
+            "intervention",
+            "sovereignty",
+            "indian-democracy"
+          ],
+          "join": "semicolon",
+          "text": "the heat wave makes previous diplomatic compromises intolerable; the delegation refuses the premise that others may indefinitely delay action",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 640,
+        "y": -396.16455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "intervention",
+      "unitId": "b9",
+      "slots": [
+        "India’s unilateral atmospheric intervention",
+        {
+          "refs": [
+            "externality"
+          ],
+          "join": "semicolon",
+          "text": "the state seeks temporary relief from warming through solar radiation modification; an immediate reduction in heat does not remove accumulated greenhouse gases",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": -598.66455078125
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "The proposition that ().",
+      "id": "externality",
+      "unitId": "b15",
+      "slots": [
+        "an intervention undertaken within one jurisdiction may change the conditions of existence outside it"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": -563.66455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "sovereignty",
+      "unitId": "b9",
+      "slots": [
+        "the international dispute over intervention",
+        {
+          "refs": [
+            "future-standing"
+          ],
+          "join": "semicolon",
+          "text": "states contest who has the authority to change shared atmospheric conditions; India grounds its decision in the unequal exposure of its population to disaster",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": -392.66455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "future-standing",
+      "unitId": "b9",
+      "slots": [
+        "the representation of beings unable to participate in present decisions",
+        {
+          "refs": [
+            "legal-standing"
+          ],
+          "join": "semicolon",
+          "text": "the interests of future humans and other species must enter the institutions that decide their conditions of existence",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": -392.66455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "indian-democracy",
+      "unitId": "b9",
+      "slots": [
+        "the later account of India’s political reorientation",
+        {
+          "refs": [
+            "sikkim"
+          ],
+          "join": "semicolon",
+          "text": "the disaster catalyzes a broad electoral and social coalition; regional experiments in agriculture and administration become resources for a new national project",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": -186.66455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "sikkim",
+      "unitId": "b9",
+      "slots": [
+        "the account of Sikkim and other Indian states",
+        {
+          "refs": [
+            "plurality"
+          ],
+          "join": "semicolon",
+          "text": "organic farming, public administration and technical expertise are situated in different regions; the narrator proposes combining locally developed practices rather than assuming one exemplary region is sufficient",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": -186.66455078125
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "The proposition that ().",
+      "id": "plurality",
+      "unitId": "b15",
+      "slots": [
+        "a transformation at planetary scale can depend on coordinated changes that remain materially different in different places"
+      ],
+      "pos": {
+        "x": 1600,
+        "y": -151.66455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "response",
+      "unitId": "b9",
+      "slots": [
+        "the Ministry’s early deliberations",
+        {
+          "refs": [
+            "team",
+            "law",
+            "budget",
+            "pressure"
+          ],
+          "join": "semicolon",
+          "text": "Mary Murphy and Badim Bahadur confront the limitations of an agency that must work through existing international institutions while the emergencies intensify",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 640,
+        "y": 3551.49365234375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "team",
+      "unitId": "b9",
+      "slots": [
+        "the Ministry’s division of labor",
+        "legal advocacy, economics, ecology, digital infrastructure, agriculture and refugee support require distinct expertise; the meeting notes expose the work of coordination and its interpersonal tensions"
+      ],
+      "pos": {
+        "x": 960,
+        "y": 1066.87060546875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "law",
+      "unitId": "b9",
+      "slots": [
+        "the early attempt to pursue climate responsibility through courts",
+        {
+          "refs": [
+            "legal-standing",
+            "accountability"
+          ],
+          "join": "semicolon",
+          "text": "the agency encounters jurisdictional limits and the refusal of institutions to take up its cases",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": 1233.87060546875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "legal-standing",
+      "unitId": "b9",
+      "slots": [
+        "the legal program for nonhuman and future life",
+        "the legal team seeks forms of standing that allow interests otherwise excluded from proceedings to become actionable"
+      ],
+      "pos": {
+        "x": 1600,
+        "y": -373.16455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "budget",
+      "unitId": "b9",
+      "slots": [
+        "the carbon budget as a constraint",
+        {
+          "refs": [
+            "reserves",
+            "ideology",
+            "scarcity",
+            "displacement",
+            "finance"
+          ],
+          "join": "semicolon",
+          "text": "continued fossil carbon combustion uses a finite remaining allowance under a stipulated temperature target; corporate reserves exceed the amount compatible with that target",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": 1446.87060546875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "reserves",
+      "unitId": "b9",
+      "slots": [
+        "the accounting of fossil assets",
+        {
+          "refs": [
+            "stranding"
+          ],
+          "join": "semicolon",
+          "text": "the market valuation of unburned reserves presupposes future extraction; restricting combustion threatens the valuations on which companies and their creditors depend",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 19.33544921875
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "The proposition that ().",
+      "id": "stranding",
+      "unitId": "b15",
+      "slots": [
+        "a financial claim to a future revenue stream can conflict with the physical conditions of a habitable future"
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 54.33544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "ideology",
+      "unitId": "b9",
+      "slots": [
+        "the essayistic definition of ideology",
+        {
+          "refs": [
+            "bias",
+            "extinction"
+          ],
+          "join": "semicolon",
+          "text": "the narrator argues that cognition requires a constructed relation to a situation; an account must be judged by its explanatory capacity rather than an imagined absence of presuppositions",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 289.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "bias",
+      "unitId": "b9",
+      "slots": [
+        "the discussion of cognitive errors",
+        {
+          "refs": [
+            "accountability"
+          ],
+          "join": "semicolon",
+          "text": "perception and judgment are susceptible to patterned errors; confidence in a familiar explanation does not establish its validity",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 190.33544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "extinction",
+      "unitId": "b9",
+      "slots": [
+        "the catalogue of lost species",
+        {
+          "refs": [
+            "future-standing"
+          ],
+          "join": "semicolon",
+          "text": "the recovery of diversity over geological time cannot restore extinct forms of life to the human timescale of political decisions",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 396.33544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "scarcity",
+      "unitId": "b9",
+      "slots": [
+        "the distribution of wealth and the argument about prosperity",
+        {
+          "refs": [
+            "gini",
+            "enough"
+          ],
+          "join": "semicolon",
+          "text": "a world of finite material throughput cannot guarantee unlimited accumulation for everyone; inequality determines who can acquire security",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 672.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "gini",
+      "unitId": "b9",
+      "slots": [
+        "the discussion of inequality metrics",
+        "an aggregate measure of wealth distribution makes disparities comparable but does not determine what distribution should be considered just"
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 602.33544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "enough",
+      "unitId": "b9",
+      "slots": [
+        "the proposed lower and upper limits on material wealth",
+        {
+          "refs": [
+            "distribution"
+          ],
+          "join": "semicolon",
+          "text": "a floor of security and a ceiling on accumulation are presented as political choices about the distribution of resources",
+          "textAt": 0
+        }
+      ],
+      "recurrence": "the distribution of material security remains a political question",
+      "pos": {
+        "x": 1600,
+        "y": 769.33544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "distribution",
+      "unitId": "b9",
+      "slots": [
+        "the allocation of material security",
+        {
+          "refs": [
+            "enough"
+          ],
+          "join": "semicolon",
+          "text": "institutions determine who has access to necessities and who can command surplus resources",
+          "textAt": 0
+        }
+      ],
+      "recurrence": "the question of sufficient provision returns",
+      "pos": {
+        "x": 1920,
+        "y": 769.33544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "trauma",
+      "unitId": "b9",
+      "slots": [
+        "Frank’s continuing experience of the heat wave",
+        {
+          "refs": [
+            "panic",
+            "return-india",
+            "treatment"
+          ],
+          "join": "semicolon",
+          "text": "sweating can initiate panic, which increases his sensation of heat; understanding the original cause does not by itself interrupt the bodily response",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 640,
+        "y": -1165.66455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "panic",
+      "unitId": "b9",
+      "slots": [
+        "the feedback between panic and bodily heat",
+        {
+          "refs": [
+            "trauma-signal"
+          ],
+          "join": "semicolon",
+          "text": "the sensation of heat evokes fear, and the bodily effects of fear can intensify that sensation",
+          "textAt": 0
+        }
+      ],
+      "recurrence": "the bodily response to heat recurs",
+      "pos": {
+        "x": 960,
+        "y": -1368.16455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "trauma-signal",
+      "unitId": "b9",
+      "slots": [
+        "a remembered threat",
+        {
+          "refs": [
+            "panic"
+          ],
+          "join": "semicolon",
+          "text": "an earlier danger is reactivated by present sensations even in surroundings that are relatively safe",
+          "textAt": 0
+        }
+      ],
+      "recurrence": "the remembered danger returns",
+      "pos": {
+        "x": 1280,
+        "y": -1368.16455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "return-india",
+      "unitId": "b9",
+      "slots": [
+        "Frank’s return to the place of the disaster",
+        {
+          "refs": [
+            "witness-gap"
+          ],
+          "join": "semicolon",
+          "text": "the resumed ordinary life of the town does not correspond to the world retained in his memory; the lack of visible recognition of loss deepens his isolation",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": -1162.16455078125
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "The proposition that ().",
+      "id": "witness-gap",
+      "unitId": "b15",
+      "slots": [
+        "a survivor’s knowledge of disaster cannot be transferred in full through a statistic or a report"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": -1127.16455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "treatment",
+      "unitId": "b9",
+      "slots": [
+        "Frank’s efforts to resume work and undergo treatment",
+        {
+          "refs": [
+            "frank-anger"
+          ],
+          "join": "semicolon",
+          "text": "therapeutic assistance and an attempted return to field work do not remove his distress; his search for a way to act becomes increasingly desperate",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": -956.16455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "frank-anger",
+      "unitId": "b9",
+      "slots": [
+        "Frank’s response to the apparent impunity of climate profiteers",
+        {
+          "refs": [
+            "violence-ethics"
+          ],
+          "join": "semicolon",
+          "text": "he considers violent retaliation, recoils from it and remains unable to reconcile his experience of death with the continuation of ordinary business",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": -956.16455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "violence-ethics",
+      "unitId": "b9",
+      "slots": [
+        "the ethical tension between stopping harm and inflicting harm",
+        "the novel makes the relation between violent coercion and social transformation a matter of contested judgment; its narrators do not supply a single shared ethical position"
+      ],
+      "pos": {
+        "x": 1600,
+        "y": -936.66455078125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "pressure",
+      "unitId": "b9",
+      "slots": [
+        "the encounters between Frank and Mary",
+        {
+          "refs": [
+            "witness-gap",
+            "coercion",
+            "security",
+            "cryosphere",
+            "prison"
+          ],
+          "join": "semicolon",
+          "text": "Frank demands an account of why an institution with responsibility for the future has so little effect on the disaster; Mary must confront a witness whose grief cannot be answered through procedure alone",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": 6059.11669921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "coercion",
+      "unitId": "b9",
+      "slots": [
+        "Frank’s abduction of Mary",
+        {
+          "refs": [
+            "violence-ethics"
+          ],
+          "join": "semicolon",
+          "text": "the encounter turns the discrepancy between institutional action and experienced catastrophe into an immediate personal threat; Mary remains responsible for the work of her agency",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 5750.11669921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "security",
+      "unitId": "b9",
+      "slots": [
+        "Mary’s loss of ordinary freedom of movement",
+        {
+          "refs": [
+            "badim-secret"
+          ],
+          "join": "semicolon",
+          "text": "official protection limits the ability to inhabit Zurich in the ways previously available to her; public responsibility changes the conditions of her private life",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 4910.08544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "badim-secret",
+      "unitId": "b9",
+      "slots": [
+        "Badim’s disclosure of activities concealed from Mary",
+        {
+          "refs": [
+            "violence-ethics",
+            "hidden"
+          ],
+          "join": "semicolon",
+          "text": "the boundary of her institution becomes uncertain when she learns of a covert capacity for action; she objects to being denied knowledge of decisions made within her own agency",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 4906.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "hidden",
+      "unitId": "b9",
+      "slots": [
+        "the essay on hidden agents",
+        {
+          "refs": [
+            "history",
+            "periodization"
+          ],
+          "join": "semicolon",
+          "text": "the existence of outcomes does not establish a complete account of the actors that produced them; conjectures about secret responsibility can become historical explanations",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 4906.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "history",
+      "unitId": "b9",
+      "slots": [
+        "History personified",
+        {
+          "refs": [
+            "contingency"
+          ],
+          "join": "semicolon",
+          "text": "collective events become intelligible through later accounts, but the accounts are themselves situated in subsequent historical circumstances",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 4807.08544921875
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "The proposition that ().",
+      "id": "contingency",
+      "unitId": "b15",
+      "slots": [
+        "a retrospectively coherent outcome does not establish that its arrival was inevitable"
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 3093.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "cryosphere",
+      "unitId": "b9",
+      "slots": [
+        "the effort to slow ice loss",
+        {
+          "refs": [
+            "glacier",
+            "fieldwork",
+            "arctic",
+            "funding",
+            "discount"
+          ],
+          "join": "semicolon",
+          "text": "the Ministry’s concern with rising seas brings it into relation with glaciologists and engineering teams; changes to the rate of ice movement are treated as a possible intervention",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 5956.11669921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "glacier",
+      "unitId": "b9",
+      "slots": [
+        "the novel’s hypothesis about grounded ice",
+        {
+          "refs": [
+            "ice-limits"
+          ],
+          "join": "semicolon",
+          "text": "water at the ice-bed interface can facilitate sliding; removing some of that water is investigated as a way to reduce the rate of ice flow",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 7342.08544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "ice-limits",
+      "unitId": "b9",
+      "slots": [
+        "the difference between delaying ice discharge and eliminating warming",
+        {
+          "refs": [
+            "plurality"
+          ],
+          "join": "semicolon",
+          "text": "slowing glacier movement can buy time against sea-level rise, while the accumulated heat and greenhouse gases remain problems requiring other action",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3840,
+        "y": 7342.08544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "fieldwork",
+      "unitId": "b9",
+      "slots": [
+        "the first Antarctic trials",
+        {
+          "refs": [
+            "workforce"
+          ],
+          "join": "semicolon",
+          "text": "glaciologists must establish whether proposed techniques can operate in a difficult field environment; initial failures expose the difference between physical reasoning and reliable machinery",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 5753.61669921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "workforce",
+      "unitId": "b9",
+      "slots": [
+        "the material labor of planetary engineering",
+        "the proposed intervention exists only through equipment, energy, supplies and the sustained work of crews; field testimony makes those conditions visible"
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 3896.08544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "arctic",
+      "unitId": "b9",
+      "slots": [
+        "the attempted preservation of Arctic sea ice",
+        {
+          "refs": [
+            "ice-limits"
+          ],
+          "join": "semicolon",
+          "text": "the loss of ice raises concerns about reflectivity and feedbacks; experiments to thicken seasonal ice prove awkward and are no easy substitute for emissions reductions",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 5959.61669921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "funding",
+      "unitId": "b9",
+      "slots": [
+        "the dependence of climate experiments on continued financial support",
+        {
+          "refs": [
+            "discount"
+          ],
+          "join": "semicolon",
+          "text": "an inconclusive trial can jeopardize a project before the physical question has been settled; the possibility of further investigation becomes a political-economic matter",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 6165.61669921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "discount",
+      "unitId": "b9",
+      "slots": [
+        "the Ministry’s discussion of discount rates",
+        {
+          "refs": [
+            "future-standing",
+            "temporal-value"
+          ],
+          "join": "semicolon",
+          "text": "a financial calculation assigns different present values to consequences occurring at different times; applying a high rate can make preventing future harm appear uneconomic",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 6162.11669921875
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "id": "temporal-value",
+      "unitId": "b16",
+      "slots": [
+        "being born later makes a person’s interest in a livable environment intrinsically less valuable"
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 1161.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "finance",
+      "unitId": "b9",
+      "slots": [
+        "the search for leverage over global investment",
+        {
+          "refs": [
+            "bretton",
+            "carboncoin",
+            "resistance",
+            "market",
+            "efficiency",
+            "water",
+            "collective-action",
+            "alternatives"
+          ],
+          "join": "semicolon",
+          "text": "the Ministry’s own budget is insufficient to redirect the world economy; its members seek changes in the monetary rules that shape the allocation of capital",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 2865.40576171875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "bretton",
+      "unitId": "b9",
+      "slots": [
+        "the account of Bretton Woods",
+        {
+          "refs": [
+            "money"
+          ],
+          "join": "semicolon",
+          "text": "the choice of an international monetary arrangement has enduring consequences; the rejected clearing-union proposal exemplifies the possibility of other arrangements",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 1464.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "money",
+      "unitId": "b9",
+      "slots": [
+        "the monetary system",
+        {
+          "refs": [
+            "distribution"
+          ],
+          "join": "semicolon",
+          "text": "the value of money depends on an institutional structure that sustains exchange and on the continued availability of goods and services; financial claims do not create a habitable world by themselves",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 1464.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "carboncoin",
+      "unitId": "b9",
+      "slots": [
+        "the proposal developed by Janus Athena and the Ministry’s economic team",
+        {
+          "refs": [
+            "verification",
+            "century",
+            "floor",
+            "tax-coupling"
+          ],
+          "join": "semicolon",
+          "text": "a currency backed by central banks would reward verified carbon sequestration and avoided emissions, making decarbonization an object of investment",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 1935.08544921875
+      }
+    },
+    {
+      "name": "Decidability",
+      "category": "Epistemological",
+      "template": "There is a procedure for determining whether () holds.",
+      "id": "verification",
+      "unitId": "b31",
+      "slots": [
+        "a claimed carbon reduction meets the agreed requirements for payment"
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 1670.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "century",
+      "unitId": "b9",
+      "slots": [
+        "the stipulated duration of carbon storage",
+        {
+          "refs": [
+            "accountability"
+          ],
+          "join": "semicolon",
+          "text": "the proposed payment depends on a commitment to retain the carbon over a long period; future verification and responsibility are necessary for the meaning of the reward",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 1847.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "floor",
+      "unitId": "b9",
+      "slots": [
+        "the guarantee proposed for the carbon coin",
+        "central banks would sustain a minimum exchange value; the coin could be exchanged for established currencies and might gain additional value"
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 2053.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "tax-coupling",
+      "unitId": "b9",
+      "slots": [
+        "the proposed relation between a carbon reward and a carbon tax",
+        {
+          "refs": [
+            "stranding"
+          ],
+          "join": "semicolon",
+          "text": "a cost on carbon release and a payment for verified avoidance or storage are intended to change different sides of the investment decision",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 2220.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "resistance",
+      "unitId": "b9",
+      "slots": [
+        "Mary’s first negotiations with central bankers",
+        {
+          "refs": [
+            "money",
+            "conversion"
+          ],
+          "join": "semicolon",
+          "text": "bankers initially resist expanding the remit of monetary policy; she argues that the preservation of money’s value depends on the persistence of civilization",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 2426.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "conversion",
+      "unitId": "b9",
+      "slots": [
+        "the proposal to redirect fossil fuel firms",
+        {
+          "refs": [
+            "stranding",
+            "verification"
+          ],
+          "join": "semicolon",
+          "text": "existing expertise and capital could be directed toward sequestration and other decarbonizing work; compensation for leaving reserves unused also risks protecting the owners of those reserves",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 2426.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "displacement",
+      "unitId": "b9",
+      "slots": [
+        "the testimonies of people forced to leave their homes",
+        {
+          "refs": [
+            "border",
+            "camp",
+            "family"
+          ],
+          "join": "semicolon",
+          "text": "the doctor who once maintained a clinic and other displaced narrators describe losing work, security and ordinary social relations; movement alone does not establish freedom",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 1085.46044921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "border",
+      "unitId": "b9",
+      "slots": [
+        "the crossing of national boundaries",
+        {
+          "refs": [
+            "legal-person"
+          ],
+          "join": "semicolon",
+          "text": "the procedures governing admission can reduce a person to a file, an eligibility question or an unwanted traveler",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 975.33544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "legal-person",
+      "unitId": "b9",
+      "slots": [
+        "the relation between mobility and political recognition",
+        "an administratively recognized status can determine access to a place of residence, paid work and public services"
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 994.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "camp",
+      "unitId": "b9",
+      "slots": [
+        "the prolonged residence in a refugee camp",
+        {
+          "refs": [
+            "temporal-value",
+            "family"
+          ],
+          "join": "semicolon",
+          "text": "the passage of years is registered through waiting, heat and repetitive daily activity; survival does not restore the ability to decide the future",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 1199.08544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "family",
+      "unitId": "b9",
+      "slots": [
+        "the consequences of displacement for family life",
+        "successive losses and separations transform the conditions in which family members can care for each other"
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 1297.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "collective-action",
+      "unitId": "b9",
+      "slots": [
+        "the period of intensifying social conflict",
+        {
+          "refs": [
+            "kali",
+            "davos",
+            "paris",
+            "debt",
+            "digital",
+            "adaptation",
+            "fishing",
+            "brissago",
+            "plan-b"
+          ],
+          "join": "semicolon",
+          "text": "different groups act on the perceived failure of existing institutions, sometimes without a common plan or shared means; later history risks subsuming their disagreement under one account of change",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 4281.97607421875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "kali",
+      "unitId": "b9",
+      "slots": [
+        "the Children of Kali’s account of their emergence",
+        {
+          "refs": [
+            "violence-ethics",
+            "witness-gap"
+          ],
+          "join": "semicolon",
+          "text": "survivors and those involved in the aftermath of the heat wave assign responsibility to those they see as perpetuating climate harm; the novel presents their campaign as a contested form of violent reprisal",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 2639.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "davos",
+      "unitId": "b9",
+      "slots": [
+        "the testimony of an attendee at the disrupted World Economic Forum",
+        {
+          "refs": [
+            "ideology"
+          ],
+          "join": "semicolon",
+          "text": "the wealthy are compelled to encounter accusations against their way of life; the narrator’s dismissive response exposes the limits of an enforced encounter",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 2852.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "paris",
+      "unitId": "b9",
+      "slots": [
+        "the recollection of the Paris movement",
+        {
+          "refs": [
+            "contingency"
+          ],
+          "join": "semicolon",
+          "text": "a participant describes an interval in which familiar political arrangements ceased to seem inevitable; the movement changes their sense of their own capacities even after its end",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 3058.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "debt",
+      "unitId": "b9",
+      "slots": [
+        "the collective refusal and renegotiation of debt",
+        {
+          "refs": [
+            "money"
+          ],
+          "join": "semicolon",
+          "text": "the dependence of creditors on continuing payments becomes a source of collective leverage for debtors; the capacity to act together changes the relation of obligation",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 3264.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "digital",
+      "unitId": "b9",
+      "slots": [
+        "the proposal for a publicly useful digital platform",
+        {
+          "refs": [
+            "encryption",
+            "privacy",
+            "platforms"
+          ],
+          "join": "semicolon",
+          "text": "the software team seeks to give people control over their data and to connect economic activity to accountable records; the project eventually takes the name YourLock",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 3470.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "encryption",
+      "unitId": "b9",
+      "slots": [
+        "the personification of encryption and blockchain",
+        "an informational system can make a record available to an authorized participant while limiting how others access it; the narrator connects this capacity to accountability"
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 3297.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "privacy",
+      "unitId": "b9",
+      "slots": [
+        "the unresolved relation between transparency and privacy",
+        {
+          "refs": [
+            "legal-person"
+          ],
+          "join": "semicolon",
+          "text": "the pursuit of financial accountability creates a risk of pervasive observation; deciding which records should be public remains a question of power",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 3464.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "platforms",
+      "unitId": "b9",
+      "slots": [
+        "the emergence of YourLock",
+        {
+          "refs": [
+            "plurality"
+          ],
+          "join": "semicolon",
+          "text": "the Ministry supports an alternative digital infrastructure through which participants can share information and coordinate activity; the platform becomes useful in conjunction with other institutions",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 3670.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "market",
+      "unitId": "b9",
+      "slots": [
+        "the market speaking as a personified entity",
+        {
+          "refs": [
+            "money"
+          ],
+          "join": "semicolon",
+          "text": "exchange becomes a social system experienced from within, increasingly extended by money and finance; its apparent autonomy obscures the human activity that sustains it",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 2895.87060546875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "efficiency",
+      "unitId": "b9",
+      "slots": [
+        "the essay on the Jevons paradox",
+        {
+          "refs": [
+            "accountability"
+          ],
+          "join": "semicolon",
+          "text": "a reduction in resource use per operation can coexist with an increase in aggregate consumption when the number of operations grows",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 3357.90576171875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "water",
+      "unitId": "b9",
+      "slots": [
+        "the testimony from a city that loses its water supply",
+        {
+          "refs": [
+            "infrastructure"
+          ],
+          "join": "semicolon",
+          "text": "water scarcity reorganizes everyday life; collective collection of rainfall offers immediate relief without establishing a permanent solution",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 3819.94091796875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "prison",
+      "unitId": "b9",
+      "slots": [
+        "Frank’s arrest and imprisonment",
+        {
+          "refs": [
+            "legal-person",
+            "visits"
+          ],
+          "join": "semicolon",
+          "text": "after an altercation associated with a refugee meal he is identified and detained; Mary later visits him, and the relation between them gradually ceases to be exhausted by the original coercion",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 6371.61669921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "visits",
+      "unitId": "b9",
+      "slots": [
+        "the prison visits",
+        {
+          "refs": [
+            "witness-gap",
+            "care"
+          ],
+          "join": "semicolon",
+          "text": "Mary and Frank begin to talk through their different experiences of the crisis; the repetition of visits establishes a relation that cannot be reduced to the encounter that initiated it",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 6371.61669921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "care",
+      "unitId": "b9",
+      "slots": [
+        "the maintenance of another person’s life through attention and practical assistance",
+        "this activity depends on particular needs and sustained relationships; its value cannot be exhausted by the measure of monetary output"
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 6421.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "adaptation",
+      "unitId": "b9",
+      "slots": [
+        "the multiplication of experiments as the crisis deepens",
+        {
+          "refs": [
+            "seawater",
+            "flood",
+            "mondragon",
+            "mine",
+            "land-carbon",
+            "risk"
+          ],
+          "join": "semicolon",
+          "text": "local disaster accounts, the engineering of ice, economic reform and cooperative production reveal uneven conditions for change",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 4795.60107421875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "seawater",
+      "unitId": "b9",
+      "slots": [
+        "the Antarctic experiment in lifting seawater onto the ice sheet",
+        {
+          "refs": [
+            "workforce"
+          ],
+          "join": "semicolon",
+          "text": "the scale of energy and infrastructure required makes the proposal doubtful; a fatal field accident brings the human cost of experimentation into view",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 3876.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "flood",
+      "unitId": "b9",
+      "slots": [
+        "the Los Angeles flood account",
+        {
+          "refs": [
+            "infrastructure"
+          ],
+          "join": "semicolon",
+          "text": "a destructive flood exposes the vulnerability of the built environment; rebuilding presents an opportunity to alter the organization of the city rather than restore every previous arrangement",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 4082.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "mondragon",
+      "unitId": "b9",
+      "slots": [
+        "the presentation of Mondragón",
+        {
+          "refs": [
+            "worker-ownership"
+          ],
+          "join": "semicolon",
+          "text": "the narrator traces worker cooperatives to a particular historical practice of mutual support and describes federated institutions that can support cooperative production across firms",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 4288.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "worker-ownership",
+      "unitId": "b9",
+      "slots": [
+        "the redistribution of authority over productive assets",
+        "workers’ ownership can alter who decides the use of surplus and the conditions of work; the existence of a formal cooperative still requires its members to sustain it"
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 4308.08544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "mine",
+      "unitId": "b9",
+      "slots": [
+        "the testimony of a worker in Namibia",
+        {
+          "refs": [
+            "worker-ownership"
+          ],
+          "join": "semicolon",
+          "text": "nominal permission to leave a mine does not establish effective freedom where leaving is physically dangerous; nationalization and worker ownership create a different possibility for remaining",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 4494.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "land-carbon",
+      "unitId": "b9",
+      "slots": [
+        "the account of a farm changing its practices",
+        {
+          "refs": [
+            "verification",
+            "carbon-atom"
+          ],
+          "join": "semicolon",
+          "text": "a woman persuades her reluctant partner to build soil fertility; the resulting carbon measurements make prolonged ecological work eligible for payments",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 4700.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "carbon-atom",
+      "unitId": "b9",
+      "slots": [
+        "the imagined history of a carbon atom",
+        {
+          "refs": [
+            "century"
+          ],
+          "join": "semicolon",
+          "text": "the same element travels through stellar matter, atmosphere, living bodies and minerals; the narrator’s movement is brought to a halt by mineral sequestration",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 4704.08544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "risk",
+      "unitId": "b9",
+      "slots": [
+        "Mary’s work under the threat of attack",
+        {
+          "refs": [
+            "security",
+            "rentier",
+            "taxes",
+            "transition"
+          ],
+          "join": "semicolon",
+          "text": "the destruction of her office and the necessity of hiding expose the material vulnerability of the Ministry; her encounter with Swiss authorities becomes a further opportunity to argue for action",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 5736.11669921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "rentier",
+      "unitId": "b9",
+      "slots": [
+        "the discussion of Keynes and the rentier",
+        {
+          "refs": [
+            "distribution",
+            "violence-ethics"
+          ],
+          "join": "semicolon",
+          "text": "the essay distinguishes changing the institutional basis of unearned income from killing those who presently receive it, while leaving its rhetoric deliberately unsettling",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 5454.27294921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "taxes",
+      "unitId": "b9",
+      "slots": [
+        "the essay on taxation",
+        {
+          "refs": [
+            "distribution"
+          ],
+          "join": "semicolon",
+          "text": "tax law changes the incentives and distribution of economic activity; institutions already use this power, making proposed redistribution a matter of political choice",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 6005.46044921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "transition",
+      "unitId": "b9",
+      "slots": [
+        "the financial crisis and the possibility of monetary reform",
+        {
+          "refs": [
+            "stranding",
+            "crash",
+            "implementation",
+            "transport",
+            "new-rights",
+            "badim-india",
+            "release",
+            "relocation",
+            "diagnosis",
+            "tatiana",
+            "evaluation"
+          ],
+          "join": "semicolon",
+          "text": "the declining prospects of fossil extraction coincide with debt instability and a liquidity crisis; monetary institutions confront the inadequacy of maintaining the previous allocation of financial claims",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 6549.64794921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "crash",
+      "unitId": "b9",
+      "slots": [
+        "the account of the financial crash",
+        {
+          "refs": [
+            "money",
+            "infrastructure"
+          ],
+          "join": "semicolon",
+          "text": "interdependent financial institutions become unwilling to honor or extend credit as the reliability of counterparties becomes uncertain; a crisis of accounting becomes a crisis of material coordination",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 5119.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "implementation",
+      "unitId": "b9",
+      "slots": [
+        "the adoption and testing of the carbon coin",
+        {
+          "refs": [
+            "carboncoin",
+            "monitoring",
+            "macro",
+            "shorting"
+          ],
+          "join": "semicolon",
+          "text": "the central banks commit to the new arrangement amid financial and political pressure; its consequences emerge through its actual circulation and the actions rewarded by it",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 5332.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "monitoring",
+      "unitId": "b9",
+      "slots": [
+        "the evaluation of sequestration claims",
+        {
+          "refs": [
+            "verification"
+          ],
+          "join": "semicolon",
+          "text": "the credit depends on the ability to verify outcomes over time; a new monetary instrument can still be appropriated by those able to make large claims on it",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 5124.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "macro",
+      "unitId": "b9",
+      "slots": [
+        "the discussion of modern monetary theory",
+        {
+          "refs": [
+            "money",
+            "enough"
+          ],
+          "join": "semicolon",
+          "text": "the narrator emphasizes the capacity of public monetary institutions to mobilize real resources; nominal financial availability does not eliminate the material limits of those resources",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 5330.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "transport",
+      "unitId": "b9",
+      "slots": [
+        "the transformation of transport",
+        {
+          "refs": [
+            "violence-ethics",
+            "airship"
+          ],
+          "join": "semicolon",
+          "text": "the dangers and changing economic conditions of fossil-powered shipping and aviation contribute to the spread of lower-carbon modes; the resulting modes change how journeys are experienced",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 5753.33544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "airship",
+      "unitId": "b9",
+      "slots": [
+        "the renewed use of airships",
+        {
+          "refs": [
+            "habitat"
+          ],
+          "join": "semicolon",
+          "text": "the slower journey permits a view of the landscapes through which it passes and becomes an alternative to the practices of earlier aviation",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 5756.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "habitat",
+      "unitId": "b9",
+      "slots": [
+        "the project to restore habitat and reconnect fragmented landscapes",
+        {
+          "refs": [
+            "herd",
+            "projects"
+          ],
+          "join": "semicolon",
+          "text": "corridors enable animal movement across boundaries created by human land use; the broader Half Earth proposal confronts the question of what land humans may continue to occupy",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 5753.33544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "herd",
+      "unitId": "b9",
+      "slots": [
+        "the collective voice of migrating animals",
+        {
+          "refs": [
+            "legal-standing"
+          ],
+          "join": "semicolon",
+          "text": "movement is necessary to the reproduction of many animal populations; the demand for passage is addressed to humans whose own infrastructures interrupt it",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3840,
+        "y": 5653.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "projects",
+      "unitId": "b9",
+      "slots": [
+        "the assembly of accounts from restoration projects",
+        {
+          "refs": [
+            "plurality"
+          ],
+          "join": "semicolon",
+          "text": "participants describe situated practices already underway in many regions; the conference form makes their activities mutually visible without reducing them to a single standardized intervention",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3840,
+        "y": 5859.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "relocation",
+      "unitId": "b9",
+      "slots": [
+        "the meeting of a town that must relocate",
+        {
+          "refs": [
+            "family",
+            "legal-person"
+          ],
+          "join": "semicolon",
+          "text": "economic guarantees may make departure materially possible, yet they do not erase the loss of a place made through collective history",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 6706.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "new-rights",
+      "unitId": "b9",
+      "slots": [
+        "the extension of legal and financial reform",
+        {
+          "refs": [
+            "legal-standing",
+            "taxes",
+            "equity",
+            "wage-ratio"
+          ],
+          "join": "semicolon",
+          "text": "Mary and Tatiana consider the possibility of curtailing concentrated wealth while establishing legal standing for animals; the reform program still depends on political struggle",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 6067.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "tatiana",
+      "unitId": "b9",
+      "slots": [
+        "the murder of Tatiana",
+        {
+          "refs": [
+            "violence-ethics",
+            "care"
+          ],
+          "join": "semicolon",
+          "text": "the loss of her colleague turns the continued work of the Ministry into an act of persistence under conditions of grief and uncertainty; the attribution of responsibility remains unresolved",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 7459.39794921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "badim-india",
+      "unitId": "b9",
+      "slots": [
+        "Badim’s return to India",
+        {
+          "refs": [
+            "violence-ethics",
+            "hidden"
+          ],
+          "join": "semicolon",
+          "text": "the encounter with people associated with the long conflict forces him to reckon with the violence in which he has been implicated; his position within the Ministry does not make that history disappear",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 6280.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "release",
+      "unitId": "b9",
+      "slots": [
+        "Frank’s release from prison",
+        {
+          "refs": [
+            "care",
+            "co-op"
+          ],
+          "join": "semicolon",
+          "text": "years have passed unevenly in his experience; he seeks a place in ordinary life again and encourages Mary to take time away from her work",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 6493.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "co-op",
+      "unitId": "b9",
+      "slots": [
+        "Frank’s life in cooperative housing",
+        {
+          "refs": [
+            "worker-ownership",
+            "airship"
+          ],
+          "join": "semicolon",
+          "text": "a collective dwelling provides a setting in which ordinary companionship and assistance become possible after confinement; Mary encounters the airship pilot Arthur there",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 6588.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "diagnosis",
+      "unitId": "b9",
+      "slots": [
+        "Frank’s deteriorating health",
+        {
+          "refs": [
+            "care",
+            "illness"
+          ],
+          "join": "semicolon",
+          "text": "the discovery of a brain tumor introduces another timescale of need into his relationship with Mary; the future of his body differs from the future of the institutions they discuss",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 6919.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "illness",
+      "unitId": "b9",
+      "slots": [
+        "Mary’s accompaniment of Frank during palliative care",
+        {
+          "refs": [
+            "witness-gap",
+            "mourning"
+          ],
+          "join": "semicolon",
+          "text": "the effort to alleviate suffering takes place beside the continuing work of the Ministry; his eventual death cannot be compensated by evidence of progress elsewhere",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 6919.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "mourning",
+      "unitId": "b9",
+      "slots": [
+        "Mary’s life after the deaths of Frank and Tatiana",
+        {
+          "refs": [
+            "contingency"
+          ],
+          "join": "semicolon",
+          "text": "particular absences remain perceptible in the spaces and routines of Zurich; a collective improvement in conditions cannot substitute for the lost people",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 6923.08544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "evaluation",
+      "unitId": "b9",
+      "slots": [
+        "the later global stocktake",
+        {
+          "refs": [
+            "index",
+            "slowdown",
+            "birds",
+            "refugees",
+            "retirement",
+            "technical-history",
+            "totality"
+          ],
+          "join": "semicolon",
+          "text": "declines in some pressures on the biosphere become perceptible through a range of indicators; the narrative treats the apparent improvement as uneven and incomplete",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 7999.21044921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "index",
+      "unitId": "b9",
+      "slots": [
+        "the composite assessment of biospheric and civilizational health",
+        {
+          "refs": [
+            "accountability"
+          ],
+          "join": "semicolon",
+          "text": "aggregate indicators bring many different measurements into comparison; improvement in the index does not settle every local ecological or political problem",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 7132.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "slowdown",
+      "unitId": "b9",
+      "slots": [
+        "the retrospective report on Project Slowdown",
+        {
+          "refs": [
+            "glacier",
+            "workforce"
+          ],
+          "join": "semicolon",
+          "text": "years of work at major glaciers produce reductions in their movement in the novel’s scenario; the report also remembers the labor and loss that accompanied the project",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 7338.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "birds",
+      "unitId": "b9",
+      "slots": [
+        "the account of animals occupying restored land",
+        {
+          "refs": [
+            "habitat",
+            "joy"
+          ],
+          "join": "semicolon",
+          "text": "the reported increase of bird populations offers evidence of ecological recovery; seeing living animals at play supplies a quality of experience that an aggregate population estimate cannot supply",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 7551.58544921875
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "The proposition that ().",
+      "id": "joy",
+      "unitId": "b15",
+      "slots": [
+        "the significance of living forms of life is encountered through experiences irreducible to a quantitative measure"
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 7590.08544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "refugees",
+      "unitId": "b9",
+      "slots": [
+        "the program to close refugee camps through the recognition of mobile people",
+        {
+          "refs": [
+            "legal-person",
+            "arrival"
+          ],
+          "join": "semicolon",
+          "text": "the Ministry works toward a passport scheme and resettlement; admission to a community creates material possibilities still dependent on institutions and neighbors",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 7764.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "arrival",
+      "unitId": "b9",
+      "slots": [
+        "the account of a family resettled in Switzerland",
+        {
+          "refs": [
+            "family",
+            "care"
+          ],
+          "join": "semicolon",
+          "text": "after years of waiting, language learning, housing and everyday encounters gradually furnish a new ordinary life; memories of flight remain part of that life",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 7764.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "planet",
+      "unitId": "b9",
+      "slots": [
+        "the enigmatic voice of the multiplicity that sustains life",
+        {
+          "refs": [
+            "sun",
+            "herd"
+          ],
+          "join": "semicolon",
+          "text": "an entity composed of living and nonliving processes addresses human beings as participants in its existence; its voice cannot be identified with the intentions of any one individual",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3840,
+        "y": 8602.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "retirement",
+      "unitId": "b9",
+      "slots": [
+        "Mary’s departure from the Ministry",
+        {
+          "refs": [
+            "plurality",
+            "chan",
+            "voyage",
+            "hong-kong",
+            "festival",
+            "housing",
+            "ending"
+          ],
+          "join": "semicolon",
+          "text": "the institution continues without her; its achievements and limitations can no longer be identical with the life of its founding director",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 8488.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "chan",
+      "unitId": "b9",
+      "slots": [
+        "the appearance of Madame Chan as an advocate for further reforms",
+        {
+          "refs": [
+            "distribution"
+          ],
+          "join": "semicolon",
+          "text": "Mary acknowledges another political actor’s capacity to advance proposals for commons and economic redistribution; the future of institutional work passes beyond her personal authority",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 7977.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "voyage",
+      "unitId": "b9",
+      "slots": [
+        "Mary’s journey around the world with Arthur",
+        {
+          "refs": [
+            "airship",
+            "ice-limits"
+          ],
+          "join": "semicolon",
+          "text": "the airship makes changes in land use and ecosystems visible while also revealing the surviving damage; observation from above cannot exhaust the conditions of life below",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 8183.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "hong-kong",
+      "unitId": "b9",
+      "slots": [
+        "the recollection of Hong Kong’s resistance",
+        {
+          "refs": [
+            "contingency"
+          ],
+          "join": "semicolon",
+          "text": "the narrator credits collective pressure with changes in the practices of the Chinese state; the local struggle does not end simply because official language redescribes its outcome",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 8396.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "festival",
+      "unitId": "b9",
+      "slots": [
+        "the worldwide collective celebration of Earth",
+        {
+          "refs": [
+            "planet",
+            "joy"
+          ],
+          "join": "semicolon",
+          "text": "participants attempt to give an experiential form to the planetary interdependence that scientific accounts describe; no single organizer is established as the author of the event",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 8602.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "housing",
+      "unitId": "b9",
+      "slots": [
+        "Mary’s return to ordinary housing and work in Zurich",
+        {
+          "refs": [
+            "co-op",
+            "refugees"
+          ],
+          "join": "semicolon",
+          "text": "retirement involves new cooperative living arrangements and assisting the refugee agency; her contribution changes form while continuing to depend on others",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 8815.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "ending",
+      "unitId": "b9",
+      "slots": [
+        "the final Fasnacht and the prospect of continued life",
+        {
+          "refs": [
+            "mourning",
+            "contingency",
+            "future-standing"
+          ],
+          "join": "semicolon",
+          "text": "Mary’s memories of Frank and the possibility of further companionship coexist with a future still requiring action; the narrative ends without claiming a completed transformation of Earth",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 9028.58544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "fishing",
+      "unitId": "b9",
+      "slots": [
+        "the testimony of an enslaved fishing worker",
+        {
+          "refs": [
+            "worker-ownership",
+            "violence-ethics"
+          ],
+          "join": "semicolon",
+          "text": "years of coerced labor at sea end through an intervention by people whose authority the workers cannot establish; the end of their captivity does not settle the legitimacy of the intervention",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 5192.106282552084
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "brissago",
+      "unitId": "b9",
+      "slots": [
+        "the account of a lakeside party in Brissago",
+        {
+          "refs": [
+            "violence-ethics",
+            "scarcity"
+          ],
+          "join": "semicolon",
+          "text": "a wealthy participant recounts a fatal confrontation as an interruption of ordinary enjoyment; the scene gives a different perspective on the antagonism between conspicuous consumption and climate harm",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 5570.611490885416
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "periodization",
+      "unitId": "b9",
+      "slots": [
+        "the retrospective account of the Trembling Twenties",
+        {
+          "refs": [
+            "contingency"
+          ],
+          "join": "semicolon",
+          "text": "the boundary of an historical period becomes perceptible through later interpretation; the essay connects historically specific feelings to the language through which bodily emotions are understood",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 5013.08544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "alternatives",
+      "unitId": "b9",
+      "slots": [
+        "the dialogue on alternatives to neoliberalism",
+        {
+          "refs": [
+            "taxes",
+            "worker-ownership"
+          ],
+          "join": "semicolon",
+          "text": "existing institutions already combine public direction and markets in different ways; changing ownership and monetary rules requires political organization and legal enactment",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 5949.11669921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "equity",
+      "unitId": "b9",
+      "slots": [
+        "the repeated negotiations of the climate treaty",
+        {
+          "refs": [
+            "future-standing",
+            "sovereignty"
+          ],
+          "join": "semicolon",
+          "text": "countries with fewer resources face disproportionately severe impacts; appeals to equity persist despite the weakness of international enforcement",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 5962.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "shorting",
+      "unitId": "b9",
+      "slots": [
+        "the Ministry’s discussion of speculative positions against the carbon coin",
+        {
+          "refs": [
+            "monitoring",
+            "stranding"
+          ],
+          "join": "semicolon",
+          "text": "a financial participant can profit from a falling coin price even when that movement signals weak incentives for decarbonization; the instrument can become an object of speculation on the failure of its stated purpose",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 5543.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "wage-ratio",
+      "unitId": "b9",
+      "slots": [
+        "the testimony of a former naval worker",
+        {
+          "refs": [
+            "enough"
+          ],
+          "join": "semicolon",
+          "text": "a familiar institution’s limited range of pay becomes an analogy for a wider maximum wage ratio, with an adequate minimum as the condition for the proposed limit",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 6175.83544921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "plan-b",
+      "unitId": "b9",
+      "slots": [
+        "the argument for a political program after a breakdown",
+        {
+          "refs": [
+            "infrastructure",
+            "alternatives"
+          ],
+          "join": "semicolon",
+          "text": "disruption can make existing institutions vulnerable without supplying institutions able to provide necessities; the proposed alternative must be translated into enforceable arrangements",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 5949.11669921875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "technical-history",
+      "unitId": "b9",
+      "slots": [
+        "the dialogue about technology and history",
+        {
+          "refs": [
+            "plurality"
+          ],
+          "join": "semicolon",
+          "text": "the discussants resist the assumption that an invention alone determines social outcomes; they consider technical possibilities in relation to ownership and institutional arrangements",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 8726.83544921875
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "id": "totality",
+      "unitId": "b16",
+      "slots": [
+        "a single totalizing solution is sufficient to explain or accomplish the planetary transformation described in the novel"
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 8932.83544921875
+      }
+    }
+  ],
+  "source": {
+    "title": "The Ministry for the Future",
+    "author": "Kim Stanley Robinson",
+    "publisher": "Orbit (source EPUB)",
+    "publication": "2020 (first publication and copyright)",
+    "relationship": "Interpretative synthesis in response to the original work",
+    "rights": "Publication permission for this reading has not been established."
+  }
+}
