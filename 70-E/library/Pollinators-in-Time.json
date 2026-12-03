@@ -18,7 +18,7 @@
           "segments": [
             "the ",
             " door of ",
-            "’s communal dwelling has a lock but is left open. From above, the city’s patches of vegetation look like a polyester carpet woven from very few shades of green"
+            "’s communal dwelling has a lock, but it was left open. The patches of vegetation vary in size and shape but come in a conspicuously limited set of colors, reminding them of a polyester carpet woven with several shades of green thread, at most five"
           ],
           "text": "",
           "textAt": 0,
@@ -37,14 +37,14 @@
       "id": "buds",
       "unitId": "b1",
       "slots": [
-        "the pink-tinged buds shining through glaucous outer layers on a slender stem",
+        "a cluster of buds with a quaint pinkish undertone showing through their somewhat translucent and glaucous outer layers",
         {
           "refs": [
             "phrase-19"
           ],
           "segments": [
             "botanical forms unprecedented in ",
-            "’s experience, provoking both caution and interest"
+            "’s experience; every step toward them is a different phase in the oscillation between caution and interest"
           ],
           "text": "",
           "textAt": 0,
@@ -98,8 +98,8 @@
             "phrase-1"
           ],
           "segments": [
-            "a living specimen being absent from ",
-            " and physically verified"
+            "a living botanical specimen being absent from ",
+            " and eligible for remuneration after verification"
           ],
           "text": "",
           "textAt": 0,
@@ -145,14 +145,14 @@
       "id": "encyclopedia",
       "unitId": "b13",
       "slots": [
-        "the folded leaflet titled The Encyclopedia of All Observed Plants",
+        "one large sheet of paper folded into five parts and titled “The Encyclopedia of All Observed Plants”",
         {
           "refs": [
             "phrase-1"
           ],
           "segments": [
             "all the names on ",
-            " and illustrations, none resembling the buds"
+            " and illustrations, none of which were even remotely similar to the bizarre buds"
           ],
           "text": "",
           "textAt": 0,
@@ -206,7 +206,7 @@
             "phrase-19"
           ],
           "segments": [
-            "photographic proof, location and a name ",
+            "photographic or other proof, location, and the name of the specimen which ",
             " cannot yet supply"
           ],
           "text": "",
@@ -241,7 +241,7 @@
           "join": "and"
         },
         "dependence",
-        "the nouns and adjectives available to describe its appearance"
+        "the nouns to describe the buds and adjectives for that unprecedented color"
       ],
       "pos": {
         "x": 320,
@@ -263,9 +263,9 @@
           ],
           "segments": [
             "",
-            " promises she will not register ",
-            "’s find herself. She offers ways to identify it and urges them to treat the ",
-            " with care"
+            " promises not to register ",
+            "’s find herself. She offers ways to identify it and tells them they may need to treat the ",
+            " with a lot of care"
           ],
           "text": "",
           "textAt": 0,
@@ -285,7 +285,7 @@
       "unitId": "b7",
       "slots": [
         "the investigation of unfamiliar plants",
-        "access to the cooperative and possibly a scanner license, or access to a mostly private spectral library and spectrometer"
+        "a genetic scanner from the research cooperative, possibly requiring a license, or spectral reference libraries mostly in the private sector and a spectrometer"
       ],
       "pos": {
         "x": 946,
@@ -300,7 +300,7 @@
       "unitId": "b13",
       "slots": [
         "the free, open-source identification app",
-        "a distributed archive of observations held on users’ devices, accessible without proprietary tools though of uncertain precision"
+        "photographs matched to observations collected by its users, with the archive scattered across their devices and precision that cannot be guaranteed"
       ],
       "pos": {
         "x": 1252,
@@ -522,7 +522,7 @@
             "phrase-7"
           ],
           "segments": [
-            "an image, a timestamp, a location and a recorded ",
+            "an image, a timestamp, a location, and a recorded ",
             " statement"
           ],
           "text": "",
@@ -555,7 +555,7 @@
           "join": "and"
         },
         "dependence",
-        "an additional contribution from its user"
+        "an additional contribution to it"
       ],
       "pos": {
         "x": 2504,
@@ -597,14 +597,14 @@
       "id": "first-flower",
       "unitId": "b1",
       "slots": [
-        "the flower opening from the lowest bud",
+        "the lowest bud opening",
         {
           "refs": [
             "phrase-19"
           ],
           "segments": [
             "the first actual flower ",
-            " has seen, beyond ornamental motifs"
+            " has seen, rather than an ornamental motif"
           ],
           "text": "",
           "textAt": 0,
@@ -678,7 +678,7 @@
           "textAt": 0,
           "join": "and"
         },
-        "a confident match to a different taxon"
+        "a sufficiently confident match to a different taxon"
       ],
       "pos": {
         "x": 3784,
@@ -692,7 +692,7 @@
       "id": "bee",
       "unitId": "b3",
       "slots": [
-        "a genus of solitary long-horned bees, formerly distributed across temperate and Mediterranean regions",
+        "a genus of solitary bees, formerly distributed across temperate and Mediterranean regions",
         {
           "refs": [
             "phrase-10"
@@ -756,7 +756,7 @@
           "join": "and"
         },
         "close resemblance",
-        "the body of a bee, without its parts precisely corresponding to insect anatomy"
+        "the general silhouette, coloration, and texture of a bee, although none of its parts correspond exactly to the anatomy of an insect"
       ],
       "pos": {
         "x": 2838,
@@ -844,7 +844,7 @@
           ],
           "segments": [
             "users appropriate mandatory weather ",
-            " designed to filter bots through meteorological comparison"
+            " devised to filter out malicious bots by comparing spoken weather reports with meteorological data"
           ],
           "text": "",
           "textAt": 0,
@@ -903,7 +903,7 @@
       "slots": [
         "the intelligibility of the increasingly numerous older observations",
         "dependence",
-        "the historically changing language and the listener's ability to recover familiar syntax through repetition"
+        "whether familiar patterns of syntax arise after several attempts"
       ],
       "pos": {
         "x": 4006,
@@ -990,7 +990,7 @@
           "join": "and"
         },
         "dependence",
-        "discovering on average roughly one unidentified or forgotten species each quarter to earn enough credits"
+        "discovering roughly one unidentified or forgotten species every quarter to earn enough credits to stay exempt"
       ],
       "pos": {
         "x": 2184,
@@ -1005,7 +1005,7 @@
       "unitId": "b29",
       "slots": [
         "morphology alone provides reliable identification",
-        "some nearly identical-looking species can be distinguished by their DNA sequences"
+        "even species that look almost identical can sometimes be distinguished by their DNA sequences"
       ],
       "pos": {
         "x": 2184,
@@ -1254,7 +1254,7 @@
           ],
           "segments": [
             "the transfer of ",
-            " to the female part of a flower; ",
+            " to the female part before the plant can make seeds; ",
             " explains that bees used to carry pollen from flower to flower"
           ],
           "text": "",
@@ -1428,8 +1428,8 @@
             "phrase-13"
           ],
           "segments": [
-            "generations of accumulated dust and debris made ",
-            " a protected habitat and environmental procedures impeded the owner's renovation; the inherited account remains unverified, as does responsibility for the leaking ceiling"
+            "dust and mineral debris accumulated on ",
+            " over generations, until verdure took hold and the place became a protected habitat; the inherited account remains unverified, as does responsibility for the leaking ceiling"
           ],
           "text": "",
           "textAt": 0,
@@ -1505,7 +1505,7 @@
             "phrase-10"
           ],
           "segments": [
-            "the swelling beneath the first withering flower is a seed capsule, as ",
+            "something that has begun to swell beneath the first flower is a seed capsule, as ",
             " records after the rain without having seen ",
             ""
           ],
@@ -1526,7 +1526,7 @@
       "id": "translation",
       "unitId": "b37",
       "slots": [
-        "ancient speech becomes incomprehensible even to both listeners",
+        "the speech sounds absurdly archaic to both listeners",
         "mutual intelligibility across time",
         {
           "refs": [
@@ -1563,7 +1563,7 @@
           "segments": [
             "",
             " continues daily photographic reports at ",
-            "’s encouragement while the portal repeats its promise of a foreseeable inspection without giving a date"
+            "’s encouragement while the portal still promises an inspection but offers no date"
           ],
           "text": "",
           "textAt": 0,
@@ -1637,8 +1637,8 @@
             "phrase-20"
           ],
           "segments": [
-            "the linguistic distance from the present; ",
-            "'s greeting requires zero and the first ancient recording thirteen, with more as they move backward"
+            "how far back they move; ",
+            "’s greeting requires zero and the first ancient recording thirteen"
           ],
           "text": "",
           "textAt": 0,
@@ -1664,7 +1664,7 @@
           ],
           "segments": [
             "the translated eyebrows mean ",
-            ", whose name once meant eyebrow, and pruning might mean counting; ",
+            ", whose name used to mean eyebrow, and pruning might mean counting; ",
             " warns against trusting every word"
           ],
           "text": "",
@@ -1719,7 +1719,7 @@
           "segments": [
             "the seventeen-relay ",
             " is sufficient to determine the meaning of the voice referring to bee-like ",
-            ", a goddess, a group that cannot touch the flowers because it has nothing they need, and beasts carved out in grass"
+            ", a goddess, a group that could not touch the flowers since they had nothing the flowers needed from them, and beasts carved out in grass"
           ],
           "text": "",
           "textAt": 0,
@@ -1745,7 +1745,7 @@
           ],
           "segments": [
             "the ",
-            " reach a point beyond the translator’s capability, less than halfway to the bottom of ",
+            " reach a point where the device remains silent, not even halfway to the bottom of ",
             ""
           ],
           "text": "",
@@ -1786,7 +1786,7 @@
           ],
           "segments": [
             "",
-            " scrolls back to the newest entries"
+            " begins listening from the newest entries"
           ],
           "text": "",
           "textAt": 0,
@@ -1798,7 +1798,7 @@
             "phrase-20"
           ],
           "segments": [
-            "encountering their own voice, skipping some entries in embarrassment, and resuming the first recording heard with ",
+            "listening to the first handful of recordings in their own voice, a few of which they skip out of embarrassment, and returning to the first recording heard with ",
             ""
           ],
           "text": "",
@@ -1824,7 +1824,7 @@
           ],
           "segments": [
             "after the more enigmatic translations, the relatively recent ",
-            " sounds plain. They do not know whether an agreement will last another year, and describe indifference among those in charge"
+            " sounds plain. They don’t know whether the agreement will last another year, and the ones in charge are somehow indifferent"
           ],
           "text": "",
           "textAt": 0,
@@ -1879,8 +1879,8 @@
           ],
           "segments": [
             "a ",
-            " who has found six flowering stems wonders whether these are among the last ",
-            ". Years of searching have not settled the question"
+            " who counted six flowering stems wonders whether these might be among the last ",
+            ". They haven’t seen any growing elsewhere for years, though that doesn’t mean there aren’t any"
           ],
           "text": "",
           "textAt": 0,
@@ -1906,8 +1906,8 @@
           ],
           "segments": [
             "the disappearance of the ",
-            " might at first pass unnoticed, with grass still growing and people still passing; the ",
-            " intends to return next week"
+            " would go unnoticed at first; the grass would still grow, and people would still come this way. The ",
+            " intends to come back next week"
           ],
           "text": "",
           "textAt": 0,
@@ -1967,8 +1967,8 @@
           "textAt": 0,
           "join": "and"
         },
-        "the dry brown capsule",
-        "the capsule opened and a cloud of reddish-brown dust released along its splitting seams released"
+        "the slender, dry, brown capsule, ridged along its length",
+        "a capsule split along its seams, from which a pinch of reddish-brown dust rises"
       ],
       "pos": {
         "x": 3394,
@@ -1982,9 +1982,9 @@
       "id": "seeds",
       "unitId": "b37",
       "slots": [
-        "wind carries the dust from the capsule",
+        "a pinch of reddish-brown dust rises from the capsule and is carried away by the wind",
         "seeds concentrated within it",
-        "seeds dispersed among other airborne debris"
+        "dust dissipating, mingling with other debris in the air"
       ],
       "pos": {
         "x": 3394,
@@ -2009,7 +2009,7 @@
       "id": "phrase-1",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "the negative list"
@@ -2023,7 +2023,7 @@
       "id": "phrase-2",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "restoration work"
@@ -2037,7 +2037,7 @@
       "id": "phrase-3",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "community archive"
@@ -2051,7 +2051,7 @@
       "id": "phrase-4",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "weather report"
@@ -2065,7 +2065,7 @@
       "id": "phrase-5",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "the archive"
@@ -2079,7 +2079,7 @@
       "id": "phrase-7",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "verification"
@@ -2093,7 +2093,7 @@
       "id": "phrase-9",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Ophrys"
@@ -2107,7 +2107,7 @@
       "id": "phrase-10",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Eucera"
@@ -2121,7 +2121,7 @@
       "id": "phrase-11",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "pollen"
@@ -2135,7 +2135,7 @@
       "id": "phrase-12",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "flowers"
@@ -2149,7 +2149,7 @@
       "id": "phrase-13",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "the rooftop"
@@ -2163,7 +2163,7 @@
       "id": "phrase-14",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "rooftop"
@@ -2177,7 +2177,7 @@
       "id": "phrase-15",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "heatwave"
@@ -2191,7 +2191,7 @@
       "id": "phrase-16",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "recordings"
@@ -2205,7 +2205,7 @@
       "id": "phrase-17",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "translation"
@@ -2219,7 +2219,7 @@
       "id": "phrase-18",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "speaker"
@@ -2233,7 +2233,7 @@
       "id": "phrase-19",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Dijiang"
@@ -2247,7 +2247,7 @@
       "id": "phrase-20",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Shennong"
@@ -2261,7 +2261,7 @@
       "id": "phrase-21",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "plant"
@@ -2275,7 +2275,7 @@
       "id": "phrase-22",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "photograph"

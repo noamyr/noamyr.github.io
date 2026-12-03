@@ -77,7 +77,7 @@
           "segments": [
             "the ",
             " at the Port of ",
-            " encloses the foreign port from one side and isolates the whole settlement from the other"
+            " encloses the barren field from one side and the whole world of Anarres from the other"
           ],
           "text": "",
           "textAt": 0,
@@ -101,8 +101,8 @@
             "phrase-32"
           ],
           "segments": [
-            "the distinction between inside and outside depends on the position from which a ",
-            " is approached"
+            "what is inside and what is outside depends upon which side of a ",
+            " one is on"
           ],
           "text": "",
           "textAt": 0,
@@ -233,7 +233,7 @@
             "phrase-18"
           ],
           "segments": [
-            "the coordinating network linking syndicates, federatives and individual producers on ",
+            "the coordinating system for all syndicates, federatives, and individuals who do productive work on ",
             ""
           ],
           "text": "",
@@ -333,8 +333,8 @@
           "textAt": 0,
           "join": "and"
         },
-        "voluntary cooperation",
-        "practical obedience"
+        "cooperation",
+        "obedience"
       ],
       "pos": {
         "x": 626,
@@ -846,9 +846,9 @@
             "phrase-4"
           ],
           "segments": [
-            "people might wish to visit ",
-            " if they knew more about it, as ",
-            " suggests to his disturbed friends, whose shared convictions discourage inquiry"
+            "if people knew what ",
+            " was really like, maybe some would want to go there, as ",
+            " suggests to his disturbed friends"
           ],
           "text": "",
           "textAt": 0,
@@ -960,7 +960,7 @@
           "textAt": 0,
           "join": "and"
         },
-        "sparse land fauna, cultivation and fishing under material constraints, and imported fruit trees requiring human pollination"
+        "sparse land fauna, cultivation and fishing under material constraints, and imported fruit trees that are all hand-fertilized"
       ],
       "pos": {
         "x": 4020,
@@ -1120,7 +1120,7 @@
       "id": "ideas",
       "unitId": "b15",
       "slots": [
-        "scientific ideas develop through communication among differently situated thinkers"
+        "ideas need to be communicated: written, spoken, done"
       ],
       "pos": {
         "x": 3116,
@@ -1275,7 +1275,7 @@
           ],
           "segments": [
             "a situation in which ",
-            " inserts his own name into the ",
+            " adds his name to the ",
             " and Shevek accepts an exploitative bargain"
           ],
           "text": "",
@@ -1508,7 +1508,7 @@
       "unitId": "b25",
       "slots": [
         "a promise in Shevek’s chronosophy",
-        "a past commitment acquiring reality through a later action, with the temporal difference making responsibility possible"
+        "a commitment whose breach denies the reality of the past and therefore the hope of a real future"
       ],
       "pos": {
         "x": 4312,
@@ -1524,7 +1524,7 @@
       "slots": [
         "the possibility of moral responsibility in Shevek's account",
         "dependence",
-        "the capacity to connect an act with its consequences and recognize how the means affect the end"
+        "the ability to separate cause and effect, means and end, and to make the connection between now and not now"
       ],
       "pos": {
         "x": 4312,
@@ -2790,7 +2790,7 @@
             "phrase-26"
           ],
           "segments": [
-            "the adaptive capacity of the self-organized transport federative suffices to distribute provisions under all the demands imposed by ",
+            "the network maintained by the transport federative, flexible and adaptable to circumstance, can meet all the demands imposed by the ",
             ""
           ],
           "text": "",
@@ -3457,9 +3457,9 @@
             "phrase-4"
           ],
           "segments": [
-            "uncensored physics, ",
-            "'s educational proposal and ",
-            "'s play made available for circulation"
+            "an uncut edition of the Principles, ",
+            "’s Sketch of Open Education in Science and ",
+            "’s play"
           ],
           "text": "",
           "textAt": 0,
@@ -3700,8 +3700,8 @@
           ],
           "segments": [
             "through ",
-            ", Shevek makes the ",
-            " available to physicists across worlds, preventing exclusive appropriation by ",
+            ", Shevek offers to broadcast the ",
+            ", to give them to physicists all over this world and the other worlds, saving them from becoming the property of ",
             ""
           ],
           "text": "",
@@ -3816,7 +3816,7 @@
           "textAt": 0,
           "join": "and"
         },
-        "a proposed device for effectively simultaneous communication between worlds without transporting bodies across the intervening space"
+        "a device that permits communication without any time interval between two points in space"
       ],
       "pos": {
         "x": 626,
@@ -4294,8 +4294,8 @@
             "phrase-31"
           ],
           "segments": [
-            "a participant sharing reciprocal obligations and uncertainties upon crossing the ",
-            ", without the privilege of an external observer"
+            "a participant who is one of us upon crossing the ",
+            ", responsible to others and they to him, with the same options as all the others"
           ],
           "text": "",
           "textAt": 0,
@@ -4330,7 +4330,7 @@
       "id": "open-ending",
       "unitId": "b17",
       "slots": [
-        "Shevek prepares to return without possessions",
+        "Shevek has nothing to pack",
         {
           "refs": [
             "phrase-12"
@@ -4353,7 +4353,7 @@
       "id": "phrase-1",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "collective hostility"
@@ -4367,7 +4367,7 @@
       "id": "phrase-2",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Odonian"
@@ -4381,7 +4381,7 @@
       "id": "phrase-3",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "PDC"
@@ -4395,7 +4395,7 @@
       "id": "phrase-4",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Tirin"
@@ -4409,7 +4409,7 @@
       "id": "phrase-5",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Bedap"
@@ -4423,7 +4423,7 @@
       "id": "phrase-6",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Takver"
@@ -4437,7 +4437,7 @@
       "id": "phrase-7",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Sabul"
@@ -4451,7 +4451,7 @@
       "id": "phrase-8",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Rulag"
@@ -4465,7 +4465,7 @@
       "id": "phrase-9",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Atro"
@@ -4479,7 +4479,7 @@
       "id": "phrase-10",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Pae"
@@ -4493,7 +4493,7 @@
       "id": "phrase-11",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Keng"
@@ -4507,7 +4507,7 @@
       "id": "phrase-12",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Ketho"
@@ -4521,7 +4521,7 @@
       "id": "phrase-13",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Sadik"
@@ -4535,7 +4535,7 @@
       "id": "phrase-14",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Vea"
@@ -4549,7 +4549,7 @@
       "id": "phrase-15",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Efor"
@@ -4563,7 +4563,7 @@
       "id": "phrase-16",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "A-Io"
@@ -4577,7 +4577,7 @@
       "id": "phrase-17",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Thu"
@@ -4591,7 +4591,7 @@
       "id": "phrase-18",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Anarres"
@@ -4605,7 +4605,7 @@
       "id": "phrase-19",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Urras"
@@ -4619,7 +4619,7 @@
       "id": "phrase-20",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "scientific work"
@@ -4633,7 +4633,7 @@
       "id": "phrase-21",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "publication"
@@ -4647,7 +4647,7 @@
       "id": "phrase-22",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "mutual aid"
@@ -4661,7 +4661,7 @@
       "id": "phrase-23",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "individual initiative"
@@ -4675,7 +4675,7 @@
       "id": "phrase-24",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "administrative"
@@ -4689,7 +4689,7 @@
       "id": "phrase-25",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "holum"
@@ -4703,7 +4703,7 @@
       "id": "phrase-26",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "drought"
@@ -4717,7 +4717,7 @@
       "id": "phrase-27",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "food"
@@ -4731,7 +4731,7 @@
       "id": "phrase-28",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "posting"
@@ -4745,7 +4745,7 @@
       "id": "phrase-29",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "ansible"
@@ -4759,7 +4759,7 @@
       "id": "phrase-30",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "equations"
@@ -4773,7 +4773,7 @@
       "id": "phrase-31",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "wall"
@@ -4787,7 +4787,7 @@
       "id": "phrase-32",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "boundary"
@@ -4801,7 +4801,7 @@
       "id": "phrase-33",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "hospitality"
@@ -4815,7 +4815,7 @@
       "id": "phrase-34",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "freedom"
@@ -4829,7 +4829,7 @@
       "id": "phrase-35",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "ownership"

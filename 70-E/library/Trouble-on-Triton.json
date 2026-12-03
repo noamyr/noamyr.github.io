@@ -10,7 +10,7 @@
       "id": "self",
       "unitId": "b26",
       "slots": [
-        "Bron Helstrom regards himself as a reasonably happy man"
+        "Bron thinks of himself as a reasonably happy man"
       ],
       "pos": {
         "x": 0,
@@ -122,7 +122,7 @@
       "unitId": "b13",
       "slots": [
         "government information system",
-        "automatic retention of vast quantities of recordings and public booths later providing access to one's own record"
+        "a Government Information Retention Program and public booths offering access to three minutes’ videotape of the individual and three minutes of their recorded voice"
       ],
       "pos": {
         "x": 4674,
@@ -207,7 +207,7 @@
       "unitId": "b25",
       "slots": [
         "the unlicensed sector",
-        "a reserved urban area where law does not formally apply, unofficial conventions develop and relative safety does not imply safety everywhere"
+        "a city sector set aside at founding where no law officially held, fulfilling a complex range of functions in the cities’ psychological, political, and economic ecology"
       ],
       "pos": {
         "x": 4688,
@@ -264,7 +264,7 @@
       "unitId": "b29",
       "slots": [
         "abolishing ordinary communication abolishes all conventions",
-        "a sect such as the Rampant Order of Dumb Beasts"
+        "the Rampant Order of Dumb Beasts"
       ],
       "pos": {
         "x": 3408,
@@ -279,7 +279,7 @@
       "unitId": "b25",
       "slots": [
         "micro-theater in the novel",
-        "communal publicly supported performance for very small audiences, whose boundaries may initially be inaccessible to spectators"
+        "performance for unique audiences produced by a commune operating on a Government Arts Endowment"
       ],
       "pos": {
         "x": 3714,
@@ -666,7 +666,7 @@
       "unitId": "b25",
       "slots": [
         "the practical task of metalogics according to Bron",
-        "delimiting a relevant domain of a problem and mapping relations among its elements"
+        "the delimitation of the problem and an exploration of the interpenetration among the problem elements in significance space"
       ],
       "pos": {
         "x": 3408,
@@ -736,7 +736,7 @@
           "textAt": 0,
           "join": "and"
         },
-        "a visualization of meanings as overlapping ranges, with syntax pulling words into particular regions"
+        "areas of significance space intermeshing and fading like color-clouds, with words tugged to specific areas by syntax vectors"
       ],
       "pos": {
         "x": 946,
@@ -819,8 +819,8 @@
       "id": "pipeline",
       "unitId": "b8",
       "slots": [
-        "a complicated problem surveyed for the elements and operations composing it",
-        "a proposed topology and a custom metalogic that 70-E and Howie's Studio subsequently transform before computation"
+        "the programs for very complicated problems, their verbal synopses and the specifications for answers",
+        "a survey of their topology and a custom metalogic that 70-E and Howie’s Studio subsequently transform before computation"
       ],
       "pos": {
         "x": 4020,
@@ -942,7 +942,7 @@
           "textAt": 0,
           "join": "and"
         },
-        "he presents personal and economic grievances as problems with the voluntaristic order; she challenges the direction of his inferences"
+        "he presents personal and economic grievances as problems with the voluntaristic order; she challenges what in the Universe he is actually referring to"
       ],
       "pos": {
         "x": 932,
@@ -973,8 +973,8 @@
             "phrase-1"
           ],
           "segments": [
-            "of provision and protection, distinguished by ",
-            " from the creation of collective power"
+            "of protection, which ",
+            " distinguishes from the creation of a group of people"
           ],
           "text": "",
           "textAt": 0,
@@ -1028,7 +1028,7 @@
             "phrase-1"
           ],
           "segments": [
-            "making a family is a difficult economic undertaking, as ",
+            "making a family is an admirable but difficult economic undertaking, as ",
             " argues"
           ],
           "text": "",
@@ -1053,7 +1053,7 @@
             "phrase-1"
           ],
           "segments": [
-            "basic food and shelter cannot be denied on the basis of credit position, according to ",
+            "credit for basic food and shelter cannot be denied at any co-op, according to ",
             ""
           ],
           "text": "",
@@ -1994,7 +1994,7 @@
       "unitId": "b38",
       "slots": [
         "the medically enabled transformations described at the clinic",
-        "the proposition that the person’s actual past experiences cannot be erased"
+        "the proposition that the actual experiences cannot be expunged without breaking the law"
       ],
       "pos": {
         "x": 2796,
@@ -2562,8 +2562,8 @@
             "phrase-16"
           ],
           "segments": [
-            "how one relational system receives and organizes something from another so that a third can recognize a ",
-            ""
+            "what must pass from one relational system to another for a third to recognize some ",
+            " of the former system in the latter"
           ],
           "text": "",
           "textAt": 0,
@@ -2655,13 +2655,13 @@
           ],
           "segments": [
             "modular analysis of the ",
-            " about a hammer striking a nail"
+            " “The hammer hit a nail”"
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "articles, nouns, verb and ordering, modeling different aspects of the situation including the direction of the relation itself"
+        "articles, nouns, verb and ordering, including the direction of the binary relationship"
       ],
       "pos": {
         "x": 306,
@@ -2756,7 +2756,7 @@
       "unitId": "b25",
       "slots": [
         "modular description",
-        "a description preserving routes back to at least some elements and relations of the modeled situation"
+        "a description allowing reference routes back to the elements in the situation being modeled"
       ],
       "pos": {
         "x": 1252,
@@ -2792,7 +2792,7 @@
       "id": "phrase-1",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "the Spike"
@@ -2806,7 +2806,7 @@
       "id": "phrase-2",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Sam"
@@ -2820,7 +2820,7 @@
       "id": "phrase-3",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Lawrence"
@@ -2834,7 +2834,7 @@
       "id": "phrase-4",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Alfred"
@@ -2848,7 +2848,7 @@
       "id": "phrase-5",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Freddie"
@@ -2862,7 +2862,7 @@
       "id": "phrase-6",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Flossie"
@@ -2876,7 +2876,7 @@
       "id": "phrase-7",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Tethys"
@@ -2890,7 +2890,7 @@
       "id": "phrase-8",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Triton"
@@ -2904,7 +2904,7 @@
       "id": "phrase-9",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "vlet"
@@ -2918,7 +2918,7 @@
       "id": "phrase-10",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "sexual preference"
@@ -2932,7 +2932,7 @@
       "id": "phrase-12",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "modular calculus"
@@ -2946,7 +2946,7 @@
       "id": "phrase-13",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Slade"
@@ -2960,7 +2960,7 @@
       "id": "phrase-14",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "representation"
@@ -2974,7 +2974,7 @@
       "id": "phrase-15",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "referent"
@@ -2988,7 +2988,7 @@
       "id": "phrase-16",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "model"
@@ -3002,7 +3002,7 @@
       "id": "phrase-17",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "sentence"
@@ -3016,7 +3016,7 @@
       "id": "phrase-18",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "sensory shield"
@@ -3030,7 +3030,7 @@
       "id": "phrase-19",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "war"
@@ -3044,7 +3044,7 @@
       "id": "phrase-20",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "commune"
@@ -3058,7 +3058,7 @@
       "id": "phrase-21",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "cooperative"

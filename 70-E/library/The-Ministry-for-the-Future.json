@@ -293,8 +293,8 @@
             "phrase-6"
           ],
           "segments": [
-            "an institution subsidiary to the ",
-            " charged with representing future generations and other living beings unable to speak in its proceedings"
+            "a Subsidiary Body created by the signatories to the ",
+            " to advocate for the world’s future generations of citizens and to defend living creatures present and future who cannot speak for themselves"
           ],
           "text": "",
           "textAt": 0,
@@ -1716,11 +1716,11 @@
             "phrase-28"
           ],
           "segments": [
-            "a central-bank-backed currency intended to reward verified ",
+            "a digital currency disbursed on proof of ",
             " ",
-            " and avoided ",
-            ", making ",
-            " an object of investment"
+            ", with rewards for avoided ",
+            ", so that loose global capital is enticed into ",
+            ""
           ],
           "text": "",
           "textAt": 0,
@@ -2531,7 +2531,7 @@
       "slots": [
         "a destructive flood exposes the vulnerability of the built environment of Los Angeles",
         "prior urban arrangements",
-        "a situation in which rebuilding presents a possibility of altering the organization of the city"
+        "a situation in which the entire city is going to have to be replaced, and perhaps it could be done right this time"
       ],
       "pos": {
         "x": 2448,
@@ -2919,7 +2919,7 @@
           ],
           "segments": [
             "a ",
-            " credit has meaning only through ",
+            " credit requires a whole monitoring and certification industry for ",
             " over time. Those who can make large claims may still appropriate the instrument"
           ],
           "text": "",
@@ -3268,8 +3268,8 @@
             "phrase-2"
           ],
           "segments": [
-            "a brain tumor is discovered as ",
-            "'s health deteriorates"
+            "the doctors determine that ",
+            " has a brain tumor, identified as a glioblastoma"
           ],
           "text": "",
           "textAt": 0,
@@ -3673,9 +3673,9 @@
       "id": "periodization",
       "unitId": "b10",
       "slots": [
-        "the boundary of the historical period retrospectively called the Trembling Twenties",
+        "the historical boundaries of the suspended years before the Great Turn, what some have called the Trembling Twenties",
         "dependence",
-        "later interpretation, connecting historically specific feelings to language for bodily emotions"
+        "whether historians consider the period part of the Great Turn itself, the last exhausted moments of the modern period, or a poorly theorized interregnum"
       ],
       "pos": {
         "x": 5828,
@@ -3812,7 +3812,7 @@
       "id": "phrase-1",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "the Ministry"
@@ -3826,7 +3826,7 @@
       "id": "phrase-2",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Frank"
@@ -3840,7 +3840,7 @@
       "id": "phrase-3",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "heat wave"
@@ -3854,7 +3854,7 @@
       "id": "phrase-4",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "atmosphere"
@@ -3868,7 +3868,7 @@
       "id": "phrase-5",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "greenhouse gases"
@@ -3882,7 +3882,7 @@
       "id": "phrase-6",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Paris Agreement"
@@ -3896,7 +3896,7 @@
       "id": "phrase-8",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "central banks"
@@ -3910,7 +3910,7 @@
       "id": "phrase-9",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "carbon"
@@ -3924,7 +3924,7 @@
       "id": "phrase-10",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "sequestration"
@@ -3938,7 +3938,7 @@
       "id": "phrase-11",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "verification"
@@ -3952,7 +3952,7 @@
       "id": "phrase-12",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "legal standing"
@@ -3966,7 +3966,7 @@
       "id": "phrase-13",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "ice"
@@ -3980,7 +3980,7 @@
       "id": "phrase-14",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "water"
@@ -3994,7 +3994,7 @@
       "id": "phrase-15",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "agriculture"
@@ -4008,7 +4008,7 @@
       "id": "phrase-16",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "India"
@@ -4022,7 +4022,7 @@
       "id": "phrase-17",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "YourLock"
@@ -4036,7 +4036,7 @@
       "id": "phrase-18",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "digital infrastructure"
@@ -4050,7 +4050,7 @@
       "id": "phrase-19",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "wealth"
@@ -4064,7 +4064,7 @@
       "id": "phrase-20",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "financial"
@@ -4078,7 +4078,7 @@
       "id": "phrase-21",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "capital"
@@ -4092,7 +4092,7 @@
       "id": "phrase-22",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "energy"
@@ -4106,7 +4106,7 @@
       "id": "phrase-23",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "the Sun"
@@ -4120,7 +4120,7 @@
       "id": "phrase-24",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Earth"
@@ -4134,7 +4134,7 @@
       "id": "phrase-25",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Zurich"
@@ -4148,7 +4148,7 @@
       "id": "phrase-26",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "collective"
@@ -4162,7 +4162,7 @@
       "id": "phrase-27",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "security"
@@ -4176,7 +4176,7 @@
       "id": "phrase-28",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "decarbonization"
@@ -4190,7 +4190,7 @@
       "id": "phrase-29",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "emissions"
@@ -4204,7 +4204,7 @@
       "id": "phrase-30",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "climate"
@@ -4218,7 +4218,7 @@
       "id": "phrase-31",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "market"

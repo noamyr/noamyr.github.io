@@ -17,8 +17,8 @@
           ],
           "segments": [
             "",
-            " is ashamed of ",
-            " from which she has been drinking her whole life, and whose water has sustained nearly everything she has eaten"
+            " was ashamed of ",
+            ". She had been drinking from it her whole life. Pretty much everything she had eaten had been kept alive with water from the same stream"
           ],
           "text": "",
           "textAt": 0,
@@ -129,7 +129,7 @@
           "segments": [
             "",
             "’s shame toward her own ",
-            ", although neither can name the feeling precisely"
+            ", although she does not know if the feelings are the same, especially when they can’t be named"
           ],
           "text": "",
           "textAt": 0,
@@ -156,7 +156,7 @@
           "segments": [
             "",
             "'s shame pertains to ",
-            " itself, although she cannot establish exactly what that entity is"
+            " itself, although she has been trying to understand what exactly she is ashamed of, and hasn’t been successful"
           ],
           "text": "",
           "textAt": 0,
@@ -222,9 +222,9 @@
             "phrase-17"
           ],
           "segments": [
-            "the water in a valley, the flow of that liquid, its idea, a single water molecule, ",
+            "the water in a valley, the flow of that liquid, the idea of it, a single dihydrogen monoxide molecule, ",
             ", a ",
-            " feeding on it, or a child with a fishing pole"
+            " feeding on it, or even a kid with a fishing pole"
           ],
           "text": "",
           "textAt": 0,
@@ -293,8 +293,8 @@
           ],
           "segments": [
             "sometimes ",
-            " identifies with ",
-            " and sometimes inhabits it as its dweller; drowning and escape are both possible forms of disembodiment"
+            " is ",
+            "; at other times she is its dweller. When it gets bad, she drowns in it, and an escape from it is yet another disembodiment"
           ],
           "text": "",
           "textAt": 0,
@@ -350,7 +350,7 @@
           "segments": [
             "",
             "’s ",
-            " morphs of its own accord"
+            " morphs by itself"
           ],
           "text": "",
           "textAt": 0,
@@ -370,7 +370,7 @@
           "textAt": 0,
           "join": "and"
         },
-        "a changed way of inhabiting it, altering how she experiences herself"
+        "a changed relationship to her body, which changes her in turn"
       ],
       "pos": {
         "x": 3756,
@@ -390,8 +390,8 @@
             "phrase-6"
           ],
           "segments": [
-            "what ",
-            " allows her to do"
+            "the extent to which ",
+            " allows her to reshape it"
           ],
           "text": "",
           "textAt": 0,
@@ -488,8 +488,8 @@
           ],
           "segments": [
             "",
-            " finds ",
-            " difficult to reach, and hesitates to press beyond the anonymity that afforded their candour"
+            " found it difficult to reach ",
+            " on the phone and was reluctant to push beyond that, since the candidness that night had been afforded by their mutual anonymity"
           ],
           "text": "",
           "textAt": 0,
@@ -508,7 +508,7 @@
       "id": "flood-boundary",
       "unitId": "b37",
       "slots": [
-        "the flood pushes its frontier into town",
+        "the water pushes its frontier into the town overnight",
         {
           "refs": [
             "phrase-2"
@@ -526,8 +526,8 @@
             "phrase-7"
           ],
           "segments": [
-            "places with overflowing drains, ruptured walls, and incoming ",
-            " and uprooted trees"
+            "rooms that invite ",
+            " and uprooted trees through unusual passages"
           ],
           "text": "",
           "textAt": 0,
@@ -559,7 +559,7 @@
           "textAt": 0,
           "join": "and"
         },
-        "closed schools, cancelled concerts, a postponed election, reduced public transport and a plumbing company receiving more calls than it can handle"
+        "schools closing, concerts being canceled, the election getting postponed, public transport operating at reduced capacity, and the plumbing company receiving more calls than it can handle"
       ],
       "pos": {
         "x": 1878,
@@ -592,7 +592,7 @@
           ],
           "segments": [
             "",
-            " is immobilized in her own bedroom, where in the darkness the sound of ",
+            " is left alone and immobilized in her bedroom. In the darkness, the sound of ",
             " seems to come from everywhere"
           ],
           "text": "",
@@ -655,7 +655,7 @@
             ", ",
             " remains in a toilet and a ",
             " marks the walls. Her client apologizes for what came up from ",
-            "; Fufei feels she owes an apology without knowing what for"
+            "; Fufei felt that she herself owed the woman an apology, yet she didn’t know what for"
           ],
           "text": "",
           "textAt": 0,
@@ -680,7 +680,7 @@
           ],
           "segments": [
             "the ",
-            " appears to split open and fold inside out"
+            " suddenly splits open and folds inside out"
           ],
           "text": "",
           "textAt": 0,
@@ -705,8 +705,8 @@
           ],
           "segments": [
             "the edge of ",
-            ", where cold mud lies between ",
-            "’s bare toes"
+            ", with the sensation of cold mud between ",
+            "’s toes"
           ],
           "text": "",
           "textAt": 0,
@@ -733,7 +733,7 @@
           "segments": [
             "the client asks if ",
             " is okay, and the ",
-            " returns. Fufei bends over the toilet and vomits, then presses the flush button. It does not flush"
+            " returns. She bent over the toilet and vomited. Embarrassed, she instinctively pressed the flush button. It did not flush"
           ],
           "text": "",
           "textAt": 0,
@@ -758,14 +758,14 @@
           ],
           "segments": [
             "",
-            " cannot bring herself to leave home or shower for over a week"
+            " couldn’t bring herself to leave home and couldn’t shower for more than a week"
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
         "ordinary bodily maintenance",
-        "a condition in which, by the eighth day, her flesh smells like decaying waterlogged vegetation"
+        "a condition in which her odor has a sour, almost cheesy pungency, reminiscent of waterlogged vegetation beginning to decay along the riverbank"
       ],
       "pos": {
         "x": 2462,
@@ -965,7 +965,7 @@
           ],
           "segments": [
             "Metagenomic sequencing could identify ",
-            " that culture missed. The test is not insured, yet the persistent odor brings ",
+            " that the doctor couldn’t identify from the culture. The test is not covered by insurance, yet the persistent smell brings ",
             " back to the clinic"
           ],
           "text": "",
@@ -1021,7 +1021,7 @@
           ],
           "segments": [
             "several strains in ",
-            "’s sample are genetically almost identical to strains from an unidentified flood victim in the city’s databank. The match gives ",
+            "’s sample are genetically almost identical to ones found in a vaginal sample from one of the bodies recovered after the flood. The match gives ",
             " no reason to fear for Fufei’s health"
           ],
           "text": "",
@@ -1041,7 +1041,7 @@
       "id": "transfer",
       "unitId": "b22",
       "slots": [
-        "mothers and daughters or intimate partners",
+        "mothers and daughters, or people who have been intimate with each other",
         "closely related vaginal microbial strains can be found"
       ],
       "pos": {
@@ -1056,7 +1056,7 @@
       "id": "connection",
       "unitId": "b15",
       "slots": [
-        "the resemblance of bacterial strains can indicate a connection without identifying a particular person"
+        "the resemblance is significant enough to indicate a connection, without establishing identity"
       ],
       "pos": {
         "x": 320,
@@ -1105,7 +1105,7 @@
             "phrase-10"
           ],
           "segments": [
-            "the bacterial combination often found in vaginas lined with skin establishes that ",
+            "a combination of bacteria the doctor often encounters in vaginas lined with skin establishes that ",
             " has undergone ",
             ""
           ],
@@ -1180,9 +1180,9 @@
       "id": "behaviour",
       "unitId": "b10",
       "slots": [
-        "the behaviour of the same bacteria",
+        "the way the same bacteria behave",
         "dependence",
-        "the other bacteria with which they live"
+        "what other bacteria they live with"
       ],
       "pos": {
         "x": 3436,
@@ -1208,7 +1208,7 @@
             " asks whether ",
             " has been intimate with anyone who has undergone ",
             ", a dormant sound crystallizes into an image of ",
-            ". Fufei knows only her first name. With Fufei’s consent, the doctor offers to send the sequencing results to the restoration department"
+            ". Fufei knows only her first name. With her permission, the doctor can send them the sequencing results"
           ],
           "text": "",
           "textAt": 0,
@@ -1237,7 +1237,7 @@
             "",
             " walks toward the ",
             " with the identification officer Sinann. She explains that she and ",
-            " spent only one night together; Yuhwa’s profile now says she was last seen a long time ago"
+            " spent only one night together; Yuhwa’s profile was still there, but it said “last seen a long time ago”"
           ],
           "text": "",
           "textAt": 0,
@@ -1310,7 +1310,7 @@
       "id": "lake",
       "unitId": "b37",
       "slots": [
-        "floodwater washes away part of a narrow strip of land",
+        "part of a narrow strip of land is washed away during the flood",
         {
           "refs": [
             "phrase-2"
@@ -1484,7 +1484,7 @@
           "segments": [
             "the recovered ",
             " might be ",
-            "’s, or it might belong to another person who was close to her"
+            "’s, or it could also just be someone else who was close to her"
           ],
           "text": "",
           "textAt": 0,
@@ -1508,7 +1508,7 @@
             "phrase-15"
           ],
           "segments": [
-            "a fish crosses the shallow water beyond the exposed roots, reverses course and catches several tiny translucent creatures. ",
+            "tiny, translucent creatures rise from the murk in jerky bursts. The fish suddenly reverses its course and dashes toward them. ",
             " declines further updates, while remaining available to the officer if needed"
           ],
           "text": "",
@@ -1534,7 +1534,7 @@
           ],
           "segments": [
             "",
-            " spends a night with someone who keeps tropical fish, many years later"
+            " is spending a night with someone who has tanks of tropical fish at home, years later"
           ],
           "text": "",
           "textAt": 0,
@@ -1552,7 +1552,7 @@
           "textAt": 0,
           "join": "and"
         },
-        "recognition through a familiar movement in a jar of green water"
+        "recognition through the contents of a jar of rather green water"
       ],
       "pos": {
         "x": 1238,
@@ -1628,8 +1628,8 @@
           ],
           "segments": [
             "",
-            " resting eggs may remain viable for decades or even centuries in ",
-            " after the adults die"
+            " can produce resting eggs that last long after the adults have died; they can remain viable in ",
+            " for decades or even centuries"
           ],
           "text": "",
           "textAt": 0,
@@ -1667,7 +1667,7 @@
           ],
           "segments": [
             "species and environmental disturbance. Stirring ",
-            " can suffice in some cases, while many buried eggs may never hatch"
+            " can suffice in some cases, though most of the ones buried at the bottom may never hatch"
           ],
           "text": "",
           "textAt": 0,
@@ -1686,9 +1686,9 @@
       "id": "city",
       "unitId": "b37",
       "slots": [
-        "flooding becomes nearly annual",
+        "flooding becomes an almost annual event",
         "earlier everyday arrangements in the metropolis",
-        "a routine of carrying dry socks and checking which bridges are open before arranging to meet someone"
+        "a habit of keeping a pair of dry socks in her toolbox and checking which bridges are open before suggesting a time to meet someone on the other side of the river"
       ],
       "pos": {
         "x": 626,
@@ -1738,8 +1738,8 @@
           ],
           "segments": [
             "",
-            " remains ashamed of ",
-            " even after having nearly drowned in the very idea of it several times"
+            " is still ashamed of ",
+            ". She had nearly drowned in the very idea of it several times"
           ],
           "text": "",
           "textAt": 0,
@@ -1764,7 +1764,7 @@
           ],
           "segments": [
             "",
-            "’s footprints in the marshy plain, as water wells up in each"
+            "’s footprints in the marshy plain, as water soon wells up in every footprint"
           ],
           "text": "",
           "textAt": 0,
@@ -1795,7 +1795,7 @@
       "id": "phrase-1",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "shame toward the river"
@@ -1809,7 +1809,7 @@
       "id": "phrase-2",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "the river"
@@ -1823,7 +1823,7 @@
       "id": "phrase-3",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "the lake"
@@ -1837,7 +1837,7 @@
       "id": "phrase-5",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "the body"
@@ -1851,7 +1851,7 @@
       "id": "phrase-6",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "her body"
@@ -1865,7 +1865,7 @@
       "id": "phrase-7",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "sediment"
@@ -1879,7 +1879,7 @@
       "id": "phrase-8",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "brown line"
@@ -1893,7 +1893,7 @@
       "id": "phrase-9",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "bathroom"
@@ -1907,7 +1907,7 @@
       "id": "phrase-10",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "vaginoplasty"
@@ -1921,7 +1921,7 @@
       "id": "phrase-11",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "microorganisms"
@@ -1935,7 +1935,7 @@
       "id": "phrase-12",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "the doctor"
@@ -1949,7 +1949,7 @@
       "id": "phrase-13",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Daphnia"
@@ -1963,7 +1963,7 @@
       "id": "phrase-14",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Yuhwa"
@@ -1977,7 +1977,7 @@
       "id": "phrase-15",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "Fufei"
@@ -1991,7 +1991,7 @@
       "id": "phrase-16",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "watergrass"
@@ -2005,7 +2005,7 @@
       "id": "phrase-17",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "carp"
@@ -2019,7 +2019,7 @@
       "id": "phrase-18",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "delta"
@@ -2033,7 +2033,7 @@
       "id": "phrase-19",
       "unitId": "b39",
       "name": "Expression",
-      "category": "Custom",
+      "category": "Ontological",
       "template": "()",
       "slots": [
         "body"
