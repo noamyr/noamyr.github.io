@@ -4,656 +4,105 @@
   "custom": [],
   "roots": [
     {
-      "id": "local-heat-wetbulb",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "heat"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "wetbulb"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 0,
-        "y": 310.25
-      }
-    },
-    {
       "name": "State transition",
       "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "heat",
+      "template": "Under the condition (), a state () may become a state ().",
       "unitId": "b37",
+      "id": "the-r001",
       "slots": [
-        {
-          "refs": [
-            "phrase-3",
-            "phrase-16"
-          ],
-          "segments": [
-            "a catastrophic ",
-            " strikes ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "ordinary bodily survival",
-        {
-          "refs": [
-            "phrase-2"
-          ],
-          "segments": [
-            "a situation in which ",
-            " May experiences the inability of bodies and their sustaining infrastructures to cope with the environment"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "that the heat wave arrives in India",
+        "of a city in which everyday activity is possible",
+        "of a city in which the heat becomes lethal"
       ],
-      "reference": "the heat wave",
       "pos": {
-        "x": 320,
-        "y": 0
+        "x": 1799,
+        "y": 2814
       }
     },
     {
       "name": "Relation",
       "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "wetbulb",
+      "template": "() stands in the relation () to ().",
       "unitId": "b10",
-      "slots": [
-        "the capacity of a sweating body to dissipate heat through evaporation",
-        "dependence",
-        "the temperature and humidity of its surrounding air, with cooling becoming less effective as these rise"
-      ],
-      "pos": {
-        "x": 320,
-        "y": 515
-      }
-    },
-    {
-      "name": "Conjunction",
-      "category": "Propositional",
-      "template": "Both of the following hold: (). ().",
-      "id": "outage",
-      "unitId": "b17",
+      "id": "the-r002",
       "slots": [
         {
           "refs": [
-            "outage-observation"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "infrastructure"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 4688,
-        "y": 131.5
-      }
-    },
-    {
-      "id": "outage-observation",
-      "name": "Proposition",
-      "unitId": "b15",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "slots": [
-        {
-          "refs": [
-            "phrase-14"
+            "the-e001"
           ],
           "segments": [
-            "electricity fails during acute demand for cooling and pumped ",
-            ". Even the lake that offers temporary refuge cannot keep its occupants alive"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 5008,
-        "y": 0
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "The proposition that ().",
-      "id": "infrastructure",
-      "unitId": "b15",
-      "slots": [
-        "the capacity to survive an environmental hazard depends on collectively maintained material arrangements"
-      ],
-      "pos": {
-        "x": 5008,
-        "y": 331
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). Frank survives and is taken into care.",
-      "id": "witness",
-      "unitId": "b16",
-      "slots": [
-        "the magnitude of the deaths can be fully absorbed by an individual witness"
-      ],
-      "pos": {
-        "x": 3436,
-        "y": 941
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "sun",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-22",
-            "phrase-23"
-          ],
-          "segments": [
-            "the ",
-            " of ",
-            " sustains life while also placing material limits on its survival; the personified Sun is neither wholly benevolent nor wholly hostile"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3742,
-        "y": 941
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "photon",
-      "unitId": "b10",
-      "slots": [
-        {
-          "refs": [
-            "phrase-22",
-            "phrase-23"
-          ],
-          "segments": [
-            "a photon, whose imagined voice follows ",
-            " from ",
-            ","
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "interaction",
-        {
-          "refs": [
-            "phrase-24",
-            "phrase-4"
-          ],
-          "segments": [
-            "",
-            " in ways conditioned by its ",
+            "the capacity of bodies to survive the ",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 4368,
-        "y": 941
-      }
-    },
-    {
-      "id": "local-mandate-stocktake",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "mandate"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
         },
-        {
-          "refs": [
-            "stocktake"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "of dependence",
+        "their ability to lose heat to the surrounding air"
       ],
       "pos": {
-        "x": 1544,
-        "y": 1199.75
-      }
-    },
-    {
-      "name": "Definition",
-      "category": "Epistemological",
-      "template": "By (), we shall mean ().",
-      "id": "mandate",
-      "unitId": "b25",
-      "slots": [
-        {
-          "refs": [
-            "phrase-1"
-          ],
-          "segments": [
-            "",
-            " for the Future"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-6"
-          ],
-          "segments": [
-            "a Subsidiary Body created by the signatories to the ",
-            " to advocate for the world’s future generations of citizens and to defend living creatures present and future who cannot speak for themselves"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1864,
-        "y": 941
-      }
-    },
-    {
-      "name": "Conjunction",
-      "category": "Propositional",
-      "template": "Both of the following hold: (). ().",
-      "id": "stocktake",
-      "unitId": "b17",
-      "slots": [
-        {
-          "refs": [
-            "stocktake-observation"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "accountability"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1864,
-        "y": 1359.5
-      }
-    },
-    {
-      "id": "stocktake-observation",
-      "name": "Proposition",
-      "unitId": "b15",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "slots": [
-        {
-          "refs": [
-            "phrase-6",
-            "phrase-29"
-          ],
-          "segments": [
-            "the ",
-            "’s stocktake compares national commitments with measured aggregate ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2184,
-        "y": 1258.5
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "The proposition that ().",
-      "id": "accountability",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-29"
-          ],
-          "segments": [
-            "a promise to reduce ",
-            " does not establish that the promised physical reduction has occurred"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2184,
-        "y": 1542.5
-      }
-    },
-    {
-      "id": "local-india-intervention",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "india"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "intervention"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 946,
-        "y": 205
+        "x": 1657,
+        "y": 2446
       }
     },
     {
       "name": "Predicate",
       "category": "Relational",
       "template": "Of (), it may be said that ().",
-      "id": "india",
       "unitId": "b9",
+      "id": "the-r003",
       "slots": [
-        "the response of the Indian delegation",
         {
           "refs": [
-            "heat"
+            "the-e002"
           ],
           "segments": [
             "",
-            " makes previous diplomatic compromises intolerable; the delegation refuses the premise that others may indefinitely delay action"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1266,
-        "y": 0
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that ().",
-      "id": "intervention",
-      "unitId": "b16",
-      "slots": [
-        {
-          "refs": [
-            "phrase-16",
-            "phrase-5"
-          ],
-          "segments": [
-            "the immediate relief sought through ",
-            "'s unilateral solar radiation modification removes accumulated ",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
-        }
+        },
+        "he seeks refuge with others in the lake and survives when nearly everyone around him dies"
       ],
       "pos": {
-        "x": 1266,
-        "y": 395
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "The proposition that ().",
-      "id": "externality",
-      "unitId": "b15",
-      "slots": [
-        "an intervention within one jurisdiction may change conditions of existence outside it"
-      ],
-      "pos": {
-        "x": 3144,
-        "y": 284
+        "x": 1704,
+        "y": 2108
       }
     },
     {
       "name": "Conjunction",
       "category": "Propositional",
-      "template": "Both of the following hold: (). ().",
-      "id": "sovereignty",
+      "template": "Both () and () hold.",
       "unitId": "b17",
+      "id": "the-r004",
       "slots": [
-        {
-          "refs": [
-            "sovereignty-observation"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "externality"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "the Sun’s assertion that it is a god",
+        "its assertion that it is not a god"
       ],
       "pos": {
-        "x": 2824,
-        "y": 81.75
+        "x": 1415,
+        "y": 2004
       }
     },
     {
-      "id": "sovereignty-observation",
-      "name": "Proposition",
-      "unitId": "b15",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "slots": [
-        {
-          "refs": [
-            "phrase-16"
-          ],
-          "segments": [
-            "",
-            " claims authority to modify atmospheric conditions in response to disproportionate disaster, amid international disagreement"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3144,
-        "y": 0
-      }
-    },
-    {
-      "name": "Conjunction",
-      "category": "Propositional",
-      "template": "Both of the following hold: (). ().",
-      "id": "future-standing",
-      "unitId": "b17",
-      "slots": [
-        {
-          "refs": [
-            "future-standing-observation"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "temporal-value"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1878,
-        "y": 1956.25
-      }
-    },
-    {
-      "id": "future-standing-observation",
-      "name": "Proposition",
-      "unitId": "b15",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "slots": [
-        "the institutions determining conditions of existence must represent the interests of future humans and other species, even though these beings cannot participate in present proceedings"
-      ],
-      "pos": {
-        "x": 2198,
-        "y": 1842.5
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "indian-democracy",
-      "unitId": "b37",
-      "slots": [
-        "the disaster catalyzes a broad electoral and social coalition",
-        "earlier Indian political arrangements",
-        {
-          "refs": [
-            "phrase-15"
-          ],
-          "segments": [
-            "a situation in which regional experiments in ",
-            " and administration become resources for a new national project"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3130,
-        "y": 1842.5
-      }
-    },
-    {
-      "name": "Structure",
+      "name": "Relation",
       "category": "Relational",
-      "template": "A () consists of the following elements: ().",
-      "id": "sikkim",
-      "unitId": "b13",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r005",
       "slots": [
-        "proposed national project drawing on Sikkim and other Indian states",
-        "regionally situated organic farming, public administration and technical expertise, to be combined without assuming one exemplary region suffices"
-      ],
-      "pos": {
-        "x": 2184,
-        "y": 2806.5
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "plurality",
-      "unitId": "b15",
-      "slots": [
-        "a transformation at planetary scale can depend on coordinated changes that remain materially different in different places"
-      ],
-      "pos": {
-        "x": 2490,
-        "y": 2806.5
-      }
-    },
-    {
-      "id": "local-response-team",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
+        "creatures living through the Sun’s energy",
+        "of dependence",
         {
           "refs": [
-            "response"
+            "the-e001"
           ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "team"
+          "segments": [
+            "the same source of ",
+            " that can burn them"
           ],
           "text": "",
           "textAt": 0,
@@ -661,357 +110,486 @@
         }
       ],
       "pos": {
-        "x": 3756,
-        "y": 2085.75
+        "x": 2001,
+        "y": 2105
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r006",
+      "slots": [
+        "the electricity system",
+        "of material dependence",
+        "pumping water and providing relief during the heat wave"
+      ],
+      "pos": {
+        "x": 1798,
+        "y": 3264
       }
     },
     {
       "name": "Predicate",
       "category": "Relational",
       "template": "Of (), it may be said that ().",
-      "id": "response",
       "unitId": "b9",
+      "id": "the-r007",
       "slots": [
-        {
-          "refs": [
-            "phrase-1"
-          ],
-          "segments": [
-            "",
-            "’s early deliberations"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "Mary Murphy and Badim Bahadur confront the limitations of an agency that must work through existing international institutions while the emergencies intensify"
+        "the workers restoring the power system",
+        "they set to work on the power plants before attending to the dead"
       ],
       "pos": {
-        "x": 4076,
-        "y": 1842.5
-      }
-    },
-    {
-      "name": "Structure",
-      "category": "Relational",
-      "template": "A () consists of the following elements: ().",
-      "id": "team",
-      "unitId": "b13",
-      "slots": [
-        "Ministry's division of labor",
-        {
-          "refs": [
-            "phrase-18",
-            "phrase-15"
-          ],
-          "segments": [
-            "legal advocacy, economics, ecology, ",
-            ", ",
-            " and refugee support, coordinated through meetings that expose interpersonal tensions"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 4076,
-        "y": 2238.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). The agency encounters jurisdictional limits and institutional refusal.",
-      "id": "law",
-      "unitId": "b16",
-      "slots": [
-        "bringing a legal claim establishes actionable standing"
-      ],
-      "pos": {
-        "x": 2796,
-        "y": 2806.5
+        "x": 1521,
+        "y": 1638
       }
     },
     {
       "name": "Definition",
       "category": "Epistemological",
       "template": "By (), we shall mean ().",
-      "id": "legal-standing",
       "unitId": "b25",
+      "id": "the-r008",
+      "slots": [
+        "the Ministry for the Future",
+        "a body established under the Paris Agreement to advocate for future generations and nonhuman life"
+      ],
+      "reference": "Ministry for the Future",
+      "pos": {
+        "x": 2104,
+        "y": 2596
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r009",
       "slots": [
         {
           "refs": [
-            "phrase-12"
+            "the-e003"
           ],
           "segments": [
             "",
-            " in the program for nonhuman and future life"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "forms of recognition through which interests otherwise excluded from proceedings might become actionable"
-      ],
-      "pos": {
-        "x": 3102,
-        "y": 2806.5
-      }
-    },
-    {
-      "id": "local-budget-reserves",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "budget"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "reserves"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 5328,
-        "y": 2095.25
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "budget",
-      "unitId": "b10",
-      "slots": [
-        {
-          "refs": [
-            "phrase-9"
-          ],
-          "segments": [
-            "the quantity of fossil ",
-            " compatible with a stipulated temperature target"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "dependence",
-        {
-          "refs": [
-            "phrase-9"
-          ],
-          "segments": [
-            "the remaining finite ",
-            " budget, which corporate reserves exceed"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 5648,
-        "y": 1842.5
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "reserves",
-      "unitId": "b10",
-      "slots": [
-        {
-          "refs": [
-            "phrase-31"
-          ],
-          "segments": [
-            "the ",
-            " valuation of unburned fossil reserves"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "dependence",
-        "the prospect of future extraction, whose restriction threatens companies and creditors"
-      ],
-      "pos": {
-        "x": 5648,
-        "y": 2296.5
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "stranding",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-20"
-          ],
-          "segments": [
-            "a ",
-            " claim to a future revenue stream can conflict with the physical conditions of a habitable future"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 5592,
-        "y": 2806.5
-      }
-    },
-    {
-      "name": "Definition",
-      "category": "Epistemological",
-      "template": "By (), we shall mean ().",
-      "id": "ideology",
-      "unitId": "b25",
-      "slots": [
-        "ideology in the narrator's account",
-        "the constructed relation to a situation through which cognition proceeds, to be judged by explanatory capacity rather than presumed freedom from presuppositions"
-      ],
-      "pos": {
-        "x": 2142,
-        "y": 3758.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). Perception and judgment are susceptible to patterned errors.",
-      "id": "bias",
-      "unitId": "b16",
-      "slots": [
-        "confidence in a familiar explanation establishes its validity"
-      ],
-      "pos": {
-        "x": 2448,
-        "y": 3758.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that ().",
-      "id": "extinction",
-      "unitId": "b16",
-      "slots": [
-        "the recovery of diversity over geological time restores extinct forms of life within the human timescale of political decisions"
-      ],
-      "pos": {
-        "x": 2754,
-        "y": 3758.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). Inequality determines access to security.",
-      "id": "scarcity",
-      "unitId": "b16",
-      "slots": [
-        "a world of finite material throughput guarantees unlimited accumulation for everyone"
-      ],
-      "pos": {
-        "x": 3060,
-        "y": 3758.5
-      }
-    },
-    {
-      "name": "Function",
-      "category": "Relational",
-      "template": "Given (), produce ().",
-      "id": "gini",
-      "unitId": "b8",
-      "slots": [
-        {
-          "refs": [
-            "phrase-19"
-          ],
-          "segments": [
-            "data about the distribution of ",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "an aggregate measure making disparities comparable without determining a just distribution"
+        "she leads the Ministry from Zurich"
       ],
       "pos": {
-        "x": 4034,
-        "y": 2806.5
+        "x": 2089,
+        "y": 2962
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r010",
+      "slots": [
+        "the Indian delegation",
+        "following the heat wave it denounces the international failure to act on climate change"
+      ],
+      "pos": {
+        "x": 1873,
+        "y": 3652
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "unitId": "b37",
+      "id": "the-r011",
+      "slots": [
+        "that the Indian government responds to the catastrophe",
+        "of international negotiation",
+        "of a unilateral atmospheric intervention intended to lower temperatures"
+      ],
+      "pos": {
+        "x": 1088,
+        "y": 3073
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r012",
+      "slots": [
+        {
+          "refs": [
+            "the-e001"
+          ],
+          "segments": [
+            "the ",
+            " experienced by Frank"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of feedback loop",
+        "his panic attacks, which make him hotter still"
+      ],
+      "pos": {
+        "x": 1210,
+        "y": 2393
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "unitId": "b25",
+      "id": "the-r013",
+      "slots": [
+        "the carbon budget",
+        "the amount of additional fossil carbon that may be burned within a given temperature limit"
+      ],
+      "pos": {
+        "x": 899,
+        "y": 2230
+      }
+    },
+    {
+      "name": "Contradiction",
+      "category": "Epistemological",
+      "template": "From (), a contradiction follows.",
+      "unitId": "b30",
+      "id": "the-r014",
+      "slots": [
+        "the limited carbon budget and the valuation of fossil reserves as if they could all be burned"
+      ],
+      "pos": {
+        "x": 609,
+        "y": 2273
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "unitId": "b25",
+      "id": "the-r015",
+      "slots": [
+        "ideology",
+        "an imaginary relationship to a real situation"
+      ],
+      "pos": {
+        "x": 705,
+        "y": 1946
+      }
+    },
+    {
+      "name": "Structure",
+      "category": "Relational",
+      "template": "A () consists of the following elements: ().",
+      "unitId": "b13",
+      "id": "the-r016",
+      "slots": [
+        "list of recent extinctions",
+        "the Saudi gazelle, the Japanese sea lion, and the Caribbean monk seal"
+      ],
+      "pos": {
+        "x": 1009,
+        "y": 1695
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r017",
+      "slots": [
+        "a displaced doctor",
+        "he has to leave a place where it has become too dangerous for his family to remain"
+      ],
+      "pos": {
+        "x": 1281,
+        "y": 1328
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r018",
+      "slots": [
+        "the distribution of wealth",
+        "of inequality",
+        "the distribution of exposure to climate catastrophe"
+      ],
+      "pos": {
+        "x": 722,
+        "y": 1557
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "unitId": "b25",
+      "id": "the-r019",
+      "slots": [
+        "the Gini coefficient",
+        "a measure of income or wealth disparity in a population"
+      ],
+      "pos": {
+        "x": 1457,
+        "y": 1028
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r020",
+      "slots": [
+        "the people compelled to work at sea",
+        "their testimony describes labor from which they cannot freely depart"
+      ],
+      "pos": {
+        "x": 1134,
+        "y": 974
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r021",
+      "slots": [
+        {
+          "refs": [
+            "the-r008"
+          ],
+          "segments": [
+            "the leadership meetings of the ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the notes for Badim show work dispersed across teams and disciplinary expertise"
+      ],
+      "pos": {
+        "x": 2290,
+        "y": 2088
       }
     },
     {
       "name": "Hypothesis",
       "category": "Epistemological",
       "template": "Suppose that ().",
-      "id": "enough",
       "unitId": "b26",
+      "id": "the-r022",
       "slots": [
-        {
-          "refs": [
-            "phrase-27"
-          ],
-          "segments": [
-            "a floor of ",
-            " and a ceiling on accumulation could be instituted as political choices about distribution"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "some of the richest people abandon the pretense that development can be achieved for everyone"
       ],
       "pos": {
-        "x": 4966,
-        "y": 2806.5
+        "x": 2138,
+        "y": 1814
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r023",
+      "slots": [
+        "the economics discussion",
+        "it asks who actually enacts the world's economy"
+      ],
+      "pos": {
+        "x": 2876,
+        "y": 1702
       }
     },
     {
       "name": "Relation",
       "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "distribution",
+      "template": "() stands in the relation () to ().",
       "unitId": "b10",
+      "id": "the-r024",
       "slots": [
         {
           "refs": [
-            "phrase-27"
+            "the-e002"
           ],
           "segments": [
-            "the material ",
-            " and surplus resources a person can command"
+            "",
+            ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "dependence",
+        "of traumatic encounter",
+        "the deaths of people during the Indian heat wave"
+      ],
+      "pos": {
+        "x": 2391,
+        "y": 2452
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "unitId": "b37",
+      "id": "the-r025",
+      "slots": [
+        "that Frank confronts Mary",
+        "of separate experiences of climate catastrophe and climate administration",
+        "of a demand that the Ministry use its power differently"
+      ],
+      "pos": {
+        "x": 2736,
+        "y": 3381
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r026",
+      "slots": [
         {
           "refs": [
-            "phrase-19"
+            "the-e003"
           ],
           "segments": [
-            "the institutions allocating access to necessities and ",
+            "",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "police protection after the encounter with Frank constrains her everyday habits"
+      ],
+      "pos": {
+        "x": 2633,
+        "y": 3066
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "unitId": "b25",
+      "id": "the-r027",
+      "slots": [
+        "the Tzadikim Nistarim",
+        "the hidden righteous ones who keep the world from falling apart"
+      ],
+      "pos": {
+        "x": 2435,
+        "y": 3389
+      }
+    },
+    {
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
+      "unitId": "b26",
+      "id": "the-r028",
+      "slots": [
+        "slowing the movement of the Antarctic glaciers can limit sea-level rise"
+      ],
+      "pos": {
+        "x": 2160,
+        "y": 3949
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r029",
+      "slots": [
+        {
+          "refs": [
+            "the-e004"
+          ],
+          "segments": [
+            "the movement of ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of dependence",
+        "the water at the interface of the ice and its bed"
+      ],
+      "pos": {
+        "x": 2114,
+        "y": 3255
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r030",
+      "slots": [
+        "the camp on Thwaites Glacier",
+        "researchers work to make an unprecedented intervention physically practicable"
+      ],
+      "pos": {
+        "x": 1584,
+        "y": 3675
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r031",
+      "slots": [
+        "Indian social transformation",
+        "the memory of the heat wave galvanizes a broad coalition determined to re-examine everything"
+      ],
+      "pos": {
+        "x": 1259,
+        "y": 3874
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r032",
+      "slots": [
+        "the monetary value assigned to future harms",
+        "of dependence",
+        {
+          "refs": [
+            "the-e005"
+          ],
+          "segments": [
+            "the ",
             ""
           ],
           "text": "",
@@ -1020,28 +598,24 @@
         }
       ],
       "pos": {
-        "x": 4660,
-        "y": 2806.5
+        "x": 1351,
+        "y": 2748
       }
     },
     {
-      "id": "local-trauma-panic",
-      "unitId": "b17",
+      "name": "Negation",
       "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
+      "template": "It is not the case that ().",
+      "unitId": "b16",
+      "id": "the-r033",
       "slots": [
         {
           "refs": [
-            "trauma"
+            "the-e005"
           ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "panic"
+          "segments": [
+            "the ",
+            " can be treated as an ethically neutral parameter in decisions about future people"
           ],
           "text": "",
           "textAt": 0,
@@ -1049,37 +623,247 @@
         }
       ],
       "pos": {
-        "x": 1892,
-        "y": 291.75
+        "x": 1034,
+        "y": 2738
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r034",
+      "slots": [
+        "the Children of Kali",
+        "the horror of the heat wave endures in the survivors who organize in its aftermath"
+      ],
+      "pos": {
+        "x": 747,
+        "y": 2765
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r035",
+      "slots": [
+        "the displaced persons entering Switzerland",
+        "their movement across borders is mediated by registration and confinement"
+      ],
+      "pos": {
+        "x": 453,
+        "y": 2589
       }
     },
     {
       "name": "State transition",
       "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "trauma",
+      "template": "Under the condition (), a state () may become a state ().",
       "unitId": "b37",
+      "id": "the-r036",
+      "slots": [
+        "that summer Arctic sea ice disappears",
+        "of a reflective ice surface",
+        "of exposed ocean absorbing more solar energy"
+      ],
+      "pos": {
+        "x": 314,
+        "y": 2151
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r037",
+      "slots": [
+        "ice loss",
+        "of feedback",
+        "planetary warming"
+      ],
+      "pos": {
+        "x": 17,
+        "y": 2236
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r038",
+      "slots": [
+        "the person whose family fled Libya",
+        "migration involves years of displacement, separation and uncertainty"
+      ],
+      "pos": {
+        "x": 388,
+        "y": 1786
+      }
+    },
+    {
+      "name": "Disjunction",
+      "category": "Propositional",
+      "template": "At least one of () or () holds.",
+      "unitId": "b18",
+      "id": "the-r039",
+      "slots": [
+        "the continued organization of the economy around neoliberal accumulation",
+        "the development of alternative institutions for provision"
+      ],
+      "pos": {
+        "x": 437,
+        "y": 1410
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r040",
+      "slots": [
+        "the World Economic Forum",
+        "it is a site where elites meet to discuss the future of a system that benefits them"
+      ],
+      "pos": {
+        "x": 807,
+        "y": 850
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "unitId": "b25",
+      "id": "the-r041",
+      "slots": [
+        "Jevons Paradox",
+        "increases in efficiency in the use of a resource can lead to an overall increase in its use"
+      ],
+      "pos": {
+        "x": 1124,
+        "y": 680
+      }
+    },
+    {
+      "name": "Counterexample",
+      "category": "Epistemological",
+      "template": "There exists a () for which the assertion () fails.",
+      "unitId": "b29",
+      "id": "the-r042",
+      "slots": [
+        "case of the city after twelve years of drought",
+        "that occasional rain and measures of conservation necessarily secure the water supply"
+      ],
+      "pos": {
+        "x": 1453,
+        "y": 605
+      }
+    },
+    {
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
+      "unitId": "b26",
+      "id": "the-r043",
+      "slots": [
+        "central banks could use monetary creation to reward measurable reductions in atmospheric carbon"
+      ],
+      "pos": {
+        "x": 1772,
+        "y": 839
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "unitId": "b25",
+      "id": "the-r044",
+      "slots": [
+        "carbon coin",
+        "a digital currency, disbursed on proof of carbon sequestration to provide carrot as well as stick"
+      ],
+      "reference": "carbon coin",
+      "pos": {
+        "x": 1936,
+        "y": 1462
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r045",
       "slots": [
         {
           "refs": [
-            "phrase-2"
+            "the-r044"
           ],
           "segments": [
-            "",
-            " begins sweating and panic intensifies his sense of heat"
+            "the value of the ",
+            ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "relatively safe surroundings",
+        "of dependence",
+        "commitments by central banks and verification of the carbon kept out of the atmosphere"
+      ],
+      "pos": {
+        "x": 1785,
+        "y": 1119
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "unitId": "b25",
+      "id": "the-r046",
+      "slots": [
+        "the tragedy of the time horizon",
+        "the fact that we can’t imagine the suffering of the people of the future, so nothing much gets done on their behalf"
+      ],
+      "reference": "the tragedy of the time horizon",
+      "pos": {
+        "x": 2221,
+        "y": 1464
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r047",
+      "slots": [
         {
           "refs": [
-            "heat"
+            "the-e005"
           ],
           "segments": [
-            "a situation in which ",
-            " is bodily reactivated despite his understanding of its original cause"
+            "the ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of reinforcement",
+        {
+          "refs": [
+            "the-r046"
+          ],
+          "segments": [
+            "",
+            ""
           ],
           "text": "",
           "textAt": 0,
@@ -1087,7 +871,567 @@
         }
       ],
       "pos": {
-        "x": 2212,
+        "x": 1812,
+        "y": 1769
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r048",
+      "slots": [
+        "extinctions and ocean warming",
+        "they can’t be fixed no matter how much money future people have"
+      ],
+      "pos": {
+        "x": 2496,
+        "y": 847
+      }
+    },
+    {
+      "name": "Structure",
+      "category": "Relational",
+      "template": "A () consists of the following elements: ().",
+      "unitId": "b13",
+      "id": "the-r049",
+      "slots": [
+        {
+          "refs": [
+            "the-r044"
+          ],
+          "segments": [
+            "proposal for the ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "hundred-year bonds with guaranteed rates of return, underwritten by central banks working together"
+      ],
+      "pos": {
+        "x": 2505,
+        "y": 1216
+      }
+    },
+    {
+      "name": "Function",
+      "category": "Relational",
+      "template": "Given (), produce ().",
+      "unitId": "b8",
+      "id": "the-r050",
+      "slots": [
+        "one ton of carbon not burned or sequestered for an agreed-upon time",
+        {
+          "refs": [
+            "the-r044"
+          ],
+          "segments": [
+            "one ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 2529,
+        "y": 1593
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r051",
+      "slots": [
+        "central banks",
+        {
+          "refs": [
+            "the-r044"
+          ],
+          "segments": [
+            "they guarantee a minimum price for the ",
+            ", supporting a floor so it couldn’t crash"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 2584,
+        "y": 1918
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "unitId": "b25",
+      "id": "the-r052",
+      "slots": [
+        "carbon quantitative easing",
+        "the creation of new money specifically aimed at carbon reduction"
+      ],
+      "pos": {
+        "x": 3120,
+        "y": 2364
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r053",
+      "slots": [
+        "the central bankers at the Federal Reserve meeting",
+        {
+          "refs": [
+            "the-e003"
+          ],
+          "segments": [
+            "",
+            "’s proposal encounters resistance to an expanded understanding of their mandates"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 2951,
+        "y": 2954
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r054",
+      "slots": [
+        "the international monetary order",
+        "of historical inheritance",
+        "the arrangements made at Bretton Woods"
+      ],
+      "pos": {
+        "x": 3239,
+        "y": 3036
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r055",
+      "slots": [
+        "money",
+        "its voice recalls the time when people came to it and reached inside it to pass things to each other"
+      ],
+      "pos": {
+        "x": 3178,
+        "y": 3454
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r056",
+      "slots": [
+        "a photon",
+        "its first-person account traverses the interior of the Sun and the distance to Earth"
+      ],
+      "pos": {
+        "x": 3131,
+        "y": 3768
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r057",
+      "slots": [
+        "a carbon atom",
+        "its first-person account begins with its formation in a stellar explosion"
+      ],
+      "pos": {
+        "x": 2804,
+        "y": 3848
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r058",
+      "slots": [
+        "the Sikkim testimony",
+        "the state reorganizes agricultural practice through organic farming"
+      ],
+      "pos": {
+        "x": 2470,
+        "y": 4126
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r059",
+      "slots": [
+        "the practice of organic agriculture",
+        "of participation",
+        "soil health, livelihoods and carbon sequestration"
+      ],
+      "pos": {
+        "x": 2179,
+        "y": 4204
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r060",
+      "slots": [
+        "the French mobilizations",
+        "people experiment with collective political organization under conditions of crisis"
+      ],
+      "pos": {
+        "x": 1895,
+        "y": 4302
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r061",
+      "slots": [
+        "the International Criminal Court",
+        "of jurisdictional limitations in relation",
+        "crimes beyond individual nation-state court systems"
+      ],
+      "pos": {
+        "x": 1595,
+        "y": 4433
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r062",
+      "slots": [
+        "the glacier workers",
+        "the task of pumping water from beneath the ice requires years of material work and adaptation"
+      ],
+      "pos": {
+        "x": 1297,
+        "y": 4579
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r063",
+      "slots": [
+        "the climate crisis",
+        "ecological grief and anger shape the capacity of people to act"
+      ],
+      "pos": {
+        "x": 1011,
+        "y": 4254
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "unitId": "b25",
+      "id": "the-r064",
+      "slots": [
+        "YourLock",
+        "a co-op owned by its users, in which people secure their data and decide whether to sell it"
+      ],
+      "reference": "YourLock",
+      "pos": {
+        "x": 974,
+        "y": 3930
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r065",
+      "slots": [
+        {
+          "refs": [
+            "the-r064"
+          ],
+          "segments": [
+            "users of ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of contribution",
+        "the computing and electricity that sustain a distributed ledger"
+      ],
+      "pos": {
+        "x": 651,
+        "y": 3970
+      }
+    },
+    {
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
+      "unitId": "b26",
+      "id": "the-r066",
+      "slots": [
+        "the network represents a net gain in terms of a sustainable civilization"
+      ],
+      "pos": {
+        "x": 788,
+        "y": 3650
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r067",
+      "slots": [
+        {
+          "refs": [
+            "the-r064"
+          ],
+          "segments": [
+            "the proposed ",
+            " system"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of dependence",
+        "the governance of data and collective digital infrastructure"
+      ],
+      "pos": {
+        "x": 1114,
+        "y": 3534
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r068",
+      "slots": [
+        {
+          "refs": [
+            "the-e003"
+          ],
+          "segments": [
+            "",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "security threats force her out of her familiar surroundings"
+      ],
+      "pos": {
+        "x": 1400,
+        "y": 3197
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "unitId": "b25",
+      "id": "the-r069",
+      "slots": [
+        "the euthanasia of the rentier class",
+        "Keynes's formulation revisited in the novel's discussion of economic transformation"
+      ],
+      "pos": {
+        "x": 791,
+        "y": 3119
+      }
+    },
+    {
+      "name": "Counterexample",
+      "category": "Epistemological",
+      "template": "There exists a () for which the assertion () fails.",
+      "unitId": "b29",
+      "id": "the-r070",
+      "slots": [
+        "case of the workers in the Namibian mine",
+        "that formal permission to leave guarantees actual freedom to depart"
+      ],
+      "pos": {
+        "x": 444,
+        "y": 2940
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r071",
+      "slots": [
+        "taxation",
+        "of guiding",
+        "the distribution of social resources and incentives"
+      ],
+      "pos": {
+        "x": 0,
+        "y": 2474
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r072",
+      "slots": [
+        "the recurring COP meetings",
+        "the negotiators struggle with their apparent irrelevance amid widening disasters"
+      ],
+      "pos": {
+        "x": 28,
+        "y": 1870
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "unitId": "b25",
+      "id": "the-r073",
+      "slots": [
+        "the Half Earth project",
+        "a proposal to preserve space for other forms of life through protection and restoration of habitats"
+      ],
+      "pos": {
+        "x": 147,
+        "y": 1404
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r074",
+      "slots": [
+        {
+          "refs": [
+            "the-e006"
+          ],
+          "segments": [
+            "",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of continuity",
+        "habitats fragmented by human activity"
+      ],
+      "pos": {
+        "x": 789,
+        "y": 1184
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r075",
+      "slots": [
+        "the economics discussion of Modern Monetary Theory",
+        "public spending is considered in relation to human needs and real resources"
+      ],
+      "pos": {
+        "x": 466,
+        "y": 922
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r076",
+      "slots": [
+        "the prisoners and refugees",
+        "administrative decisions shape the time they spend waiting for a future they cannot determine"
+      ],
+      "pos": {
+        "x": 165,
+        "y": 560
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r077",
+      "slots": [
+        "Frank in prison",
+        "the years pass without his being able to mark their passage clearly"
+      ],
+      "pos": {
+        "x": 181,
+        "y": 238
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r078",
+      "slots": [
+        "the student debt mobilization",
+        "individually borne obligations become a collective problem of the people who owe them"
+      ],
+      "pos": {
+        "x": 500,
         "y": 0
       }
     },
@@ -1095,367 +1439,120 @@
       "name": "Relation",
       "category": "Relational",
       "template": "() stands in the relation () to ().",
-      "id": "panic",
       "unitId": "b10",
+      "id": "the-r079",
       "slots": [
-        "the sensation of heat",
-        "of reciprocal intensification",
-        "fear and its bodily effects"
+        "care for the land",
+        "of participation",
+        "the livelihoods of people whose agricultural practices change"
       ],
       "pos": {
-        "x": 2212,
-        "y": 504
+        "x": 832,
+        "y": 9
       }
     },
     {
       "name": "State transition",
       "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "trauma-signal",
+      "template": "Under the condition (), a state () may become a state ().",
       "unitId": "b37",
+      "id": "the-r080",
       "slots": [
-        "present sensations evoke the remembered threat",
-        "relatively safe surroundings",
-        "a situation in which an earlier danger is reactivated"
+        "that Frank's term is served",
+        "of prison life",
+        "of release and uncertainty about how to live outside it"
       ],
       "pos": {
-        "x": 3366,
-        "y": 3758.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). The lack of visible recognition of loss deepens his isolation.",
-      "id": "return-india",
-      "unitId": "b16",
-      "slots": [
-        {
-          "refs": [
-            "phrase-2"
-          ],
-          "segments": [
-            "the resumed ordinary life of the town corresponds to the world ",
-            " retains in memory"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3672,
-        "y": 3758.5
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "witness-gap",
-      "unitId": "b15",
-      "slots": [
-        "a survivor’s knowledge of disaster cannot be transferred in full through a statistic or a report"
-      ],
-      "pos": {
-        "x": 0,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). His search for a way to act becomes increasingly desperate.",
-      "id": "treatment",
-      "unitId": "b16",
-      "slots": [
-        {
-          "refs": [
-            "phrase-2"
-          ],
-          "segments": [
-            "therapeutic assistance and an attempted return to field work eliminate ",
-            "'s distress"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3978,
-        "y": 3758.5
+        "x": 1160,
+        "y": 116
       }
     },
     {
       "name": "Predicate",
       "category": "Relational",
       "template": "Of (), it may be said that ().",
-      "id": "frank-anger",
       "unitId": "b9",
+      "id": "the-r081",
       "slots": [
-        {
-          "refs": [
-            "phrase-2",
-            "phrase-30"
-          ],
-          "segments": [
-            "",
-            "’s response to the apparent impunity of ",
-            " profiteers"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "he considers violent retaliation, recoils from it and remains unable to reconcile his experience of death with the continuation of ordinary business"
+        "the shipping industry",
+        "it adapts to changed constraints through new arrangements for moving goods"
       ],
       "pos": {
-        "x": 4062,
-        "y": 0
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "violence-ethics",
-      "unitId": "b26",
-      "slots": [
-        "violent coercion might stop harm at the cost of inflicting harm, a contested ethical relation on which the narrators do not offer a single shared judgment"
-      ],
-      "pos": {
-        "x": 306,
-        "y": 4319.5
+        "x": 1446,
+        "y": 249
       }
     },
     {
       "name": "Predicate",
       "category": "Relational",
       "template": "Of (), it may be said that ().",
-      "id": "pressure",
       "unitId": "b9",
+      "id": "the-r082",
       "slots": [
-        {
-          "refs": [
-            "phrase-2"
-          ],
-          "segments": [
-            "the encounters between ",
-            " and Mary"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-2"
-          ],
-          "segments": [
-            "",
-            " demands an account of why an institution with responsibility for the future has so little effect on the disaster; Mary must confront a witness whose grief cannot be answered through procedure alone"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "the international ecological projects",
+        "participants report situated methods of restoration and land management"
       ],
       "pos": {
-        "x": 4284,
-        "y": 3758.5
+        "x": 1791,
+        "y": 485
       }
     },
     {
       "name": "Predicate",
       "category": "Relational",
       "template": "Of (), it may be said that ().",
-      "id": "coercion",
       "unitId": "b9",
+      "id": "the-r083",
       "slots": [
         {
           "refs": [
-            "phrase-2"
+            "the-e002"
           ],
           "segments": [
             "",
-            "’s abduction of Mary"
+            ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "the encounter turns the discrepancy between institutional action and experienced catastrophe into an immediate personal threat; Mary remains responsible for the work of her agency"
+        "after his release he lives in cooperative housing and meets Mary again"
       ],
       "pos": {
-        "x": 4590,
-        "y": 3758.5
+        "x": 2076,
+        "y": 1142
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r084",
+      "slots": [
+        "the herd",
+        "we are a herd made of individuals, moving in lines one after another"
+      ],
+      "pos": {
+        "x": 2160,
+        "y": 555
       }
     },
     {
       "name": "Relation",
       "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "security",
+      "template": "() stands in the relation () to ().",
       "unitId": "b10",
+      "id": "the-r085",
       "slots": [
+        "the migration of animals",
+        "of dependence",
         {
           "refs": [
-            "phrase-25"
+            "the-e006"
           ],
           "segments": [
-            "Mary's ability to inhabit ",
-            " in the ways previously available to her"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "dependence",
-        "official protection that changes the conditions of private life as a result of her public responsibility"
-      ],
-      "pos": {
-        "x": 612,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "badim-secret",
-      "unitId": "b9",
-      "slots": [
-        "Badim’s disclosure of activities concealed from Mary",
-        "the boundary of her institution becomes uncertain when she learns of a covert capacity for action; she objects to being denied knowledge of decisions made within her own agency"
-      ],
-      "pos": {
-        "x": 3700,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). Conjectures about secret responsibility can become historical explanations.",
-      "id": "hidden",
-      "unitId": "b16",
-      "slots": [
-        "the existence of outcomes establishes a complete account of the actors producing them"
-      ],
-      "pos": {
-        "x": 4006,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "history",
-      "unitId": "b10",
-      "slots": [
-        {
-          "refs": [
-            "phrase-26"
-          ],
-          "segments": [
-            "the intelligibility of ",
-            " events as articulated by the personified History"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "dependence",
-        "later accounts situated in subsequent historical circumstances"
-      ],
-      "pos": {
-        "x": 1850,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "contingency",
-      "unitId": "b15",
-      "slots": [
-        "a retrospectively coherent outcome does not establish that its arrival was inevitable"
-      ],
-      "pos": {
-        "x": 4312,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "cryosphere",
-      "unitId": "b26",
-      "slots": [
-        {
-          "refs": [
-            "phrase-13",
-            "phrase-1"
-          ],
-          "segments": [
-            "altering the rate of ",
-            " movement might slow sea-level rise, bringing ",
-            "'s work into relation with glaciologists and engineering teams"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 612,
-        "y": 941
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "glacier",
-      "unitId": "b26",
-      "slots": [
-        {
-          "refs": [
-            "phrase-14",
-            "phrase-13"
-          ],
-          "segments": [
-            "removing some of the ",
-            " at the interface of grounded ",
-            " and its bed might reduce sliding, a possibility investigated in the novel"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 0,
-        "y": 941
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). It may buy time against sea-level rise.",
-      "id": "ice-limits",
-      "unitId": "b16",
-      "slots": [
-        {
-          "refs": [
-            "phrase-5"
-          ],
-          "segments": [
-            "slowing glacier movement eliminates accumulated heat and ",
+            "",
             ""
           ],
           "text": "",
@@ -1464,2283 +1561,165 @@
         }
       ],
       "pos": {
-        "x": 2518,
-        "y": 0
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Consider the hypothesis that ().",
-      "id": "fieldwork",
-      "unitId": "b26",
-      "slots": [
-        "the proposed techniques can operate in the difficult Antarctic field environment; initial failures expose the difference between physical reasoning and reliable machinery"
-      ],
-      "pos": {
-        "x": 4618,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Structure",
-      "category": "Relational",
-      "template": "A () consists of the following elements: ().",
-      "id": "workforce",
-      "unitId": "b13",
-      "slots": [
-        "material apparatus of planetary engineering",
-        {
-          "refs": [
-            "phrase-22"
-          ],
-          "segments": [
-            "equipment, ",
-            ", supplies and the sustained work of crews made visible through field testimony"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 5620,
-        "y": 941
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). Loss of ice raises concerns about reflectivity and feedbacks.",
-      "id": "arctic",
-      "unitId": "b16",
-      "slots": [
-        {
-          "refs": [
-            "phrase-13",
-            "phrase-29"
-          ],
-          "segments": [
-            "awkward experiments in thickening seasonal Arctic sea ",
-            " substitute easily for ",
-            " reductions"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1238,
-        "y": 941
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "funding",
-      "unitId": "b10",
-      "slots": [
-        "continued inquiry into an unsettled physical question",
-        "dependence",
-        {
-          "refs": [
-            "phrase-20"
-          ],
-          "segments": [
-            "",
-            " support that an inconclusive trial can jeopardize before the question is resolved"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 0,
-        "y": 3758.5
-      }
-    },
-    {
-      "name": "Conjunction",
-      "category": "Propositional",
-      "template": "Both of the following hold: (). ().",
-      "id": "discount",
-      "unitId": "b17",
-      "slots": [
-        {
-          "refs": [
-            "discount-observation"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "temporal-value"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2504,
-        "y": 1842.5
-      }
-    },
-    {
-      "id": "discount-observation",
-      "name": "Proposition",
-      "unitId": "b15",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "slots": [
-        "discounting consequences occurring at different times can make prevention of distant harm appear uneconomic. The calculation does not settle the ethical question"
-      ],
-      "pos": {
-        "x": 2824,
-        "y": 1880.5
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "The proposition that ().",
-      "id": "temporal-value",
-      "unitId": "b15",
-      "slots": [
-        "being born later does not make a person’s interest in a livable environment intrinsically less valuable"
-      ],
-      "pos": {
-        "x": 2198,
-        "y": 2156.5
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "finance",
-      "unitId": "b26",
-      "slots": [
-        {
-          "refs": [
-            "phrase-21",
-            "phrase-1"
-          ],
-          "segments": [
-            "changing the monetary rules shaping ",
-            " allocation may give ",
-            " leverage over global investment beyond its own limited budget"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 306,
-        "y": 1842.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). The rejected clearing-union proposal exemplifies other possibilities.",
-      "id": "bretton",
-      "unitId": "b16",
-      "slots": [
-        "the international monetary arrangement chosen at Bretton Woods was the only possible one"
-      ],
-      "pos": {
-        "x": 4924,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "money",
-      "unitId": "b10",
-      "slots": [
-        "the value of money",
-        "dependence",
-        {
-          "refs": [
-            "phrase-20"
-          ],
-          "segments": [
-            "institutions sustaining exchange and the continuing availability of goods and services; ",
-            " claims alone do not create a habitable world"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 306,
-        "y": 3758.5
-      }
-    },
-    {
-      "name": "Definition",
-      "category": "Epistemological",
-      "template": "By (), we shall mean ().",
-      "id": "carboncoin",
-      "unitId": "b25",
-      "slots": [
-        {
-          "refs": [
-            "phrase-9",
-            "phrase-1"
-          ],
-          "segments": [
-            "the ",
-            " coin proposed by Janus Athena and ",
-            "'s economic team"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-9",
-            "phrase-10",
-            "phrase-29",
-            "phrase-28"
-          ],
-          "segments": [
-            "a digital currency disbursed on proof of ",
-            " ",
-            ", with rewards for avoided ",
-            ", so that loose global capital is enticed into ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "reference": "carbon coin",
-      "pos": {
-        "x": 2810,
-        "y": 941
-      }
-    },
-    {
-      "name": "Decidability",
-      "category": "Epistemological",
-      "template": "For the carbon coin’s administration, a procedure is required for determining whether () holds.",
-      "id": "verification",
-      "unitId": "b31",
-      "slots": [
-        {
-          "refs": [
-            "phrase-9"
-          ],
-          "segments": [
-            "a claimed ",
-            " reduction meets the agreed requirements for payment"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 626,
-        "y": 2806.5
-      }
-    },
-    {
-      "id": "local-century-floor",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "century"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "floor"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 932,
-        "y": 3075.5
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "century",
-      "unitId": "b10",
-      "slots": [
-        {
-          "refs": [
-            "phrase-9"
-          ],
-          "segments": [
-            "the proposed payment for ",
-            " storage"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "dependence",
-        {
-          "refs": [
-            "phrase-9",
-            "phrase-11"
-          ],
-          "segments": [
-            "a commitment to retain ",
-            " over a long period, with future ",
-            " and responsibility"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1252,
-        "y": 2806.5
-      }
-    },
-    {
-      "name": "Invariant",
-      "category": "Transformational",
-      "template": "Throughout every permitted transformation of (), () continues to hold.",
-      "id": "floor",
-      "unitId": "b38",
-      "slots": [
-        {
-          "refs": [
-            "carboncoin"
-          ],
-          "segments": [
-            "the proposed arrangements for exchanging the ",
-            " into established currencies"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-8"
-          ],
-          "segments": [
-            "a minimum exchange value that ",
-            " would sustain, with the possibility of further appreciation"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1252,
-        "y": 3233.5
-      }
-    },
-    {
-      "name": "Structure",
-      "category": "Relational",
-      "template": "A () consists of the following elements: ().",
-      "id": "tax-coupling",
-      "unitId": "b13",
-      "slots": [
-        {
-          "refs": [
-            "phrase-9"
-          ],
-          "segments": [
-            "proposed combined ",
-            " incentive"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-9"
-          ],
-          "segments": [
-            "a cost on ",
-            " release and a payment for verified avoidance or storage, changing different sides of an investment decision"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1878,
-        "y": 2806.5
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "resistance",
-      "unitId": "b26",
-      "slots": [
-        "preserving the value of money depends on preserving civilization, as Mary argues against central bankers resisting an expanded monetary remit"
-      ],
-      "pos": {
-        "x": 5230,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "conversion",
-      "unitId": "b26",
-      "slots": [
-        {
-          "refs": [
-            "phrase-21",
-            "phrase-10"
-          ],
-          "segments": [
-            "existing expertise and ",
-            " in fossil fuel firms might be directed to ",
-            " and other decarbonizing work, although compensation for unused reserves could also protect their owners"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 0,
-        "y": 1842.5
-      }
-    },
-    {
-      "id": "local-displacement-border",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "displacement"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "border"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 5536,
-        "y": 4466.25
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). Displaced narrators, including a doctor who once maintained a clinic, describe losing work, security and ordinary social relations.",
-      "id": "displacement",
-      "unitId": "b16",
-      "slots": [
-        "movement by itself establishes freedom"
-      ],
-      "pos": {
-        "x": 5856,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "border",
-      "unitId": "b10",
-      "slots": [
-        "the kind of recognition available to a person crossing national borders",
-        "dependence",
-        "admission procedures that may reduce a person to a file, an eligibility question or an unwanted traveler"
-      ],
-      "pos": {
-        "x": 5856,
-        "y": 4616.5
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "legal-person",
-      "unitId": "b10",
-      "slots": [
-        "access to residence, paid work and public services",
-        "dependence",
-        "administratively recognized status"
-      ],
-      "pos": {
-        "x": 0,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). The passage of years is registered in waiting, heat and repetitive activity.",
-      "id": "camp",
-      "unitId": "b16",
-      "slots": [
-        "survival in a refugee camp restores the ability to decide one's future"
-      ],
-      "pos": {
-        "x": 306,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "family",
-      "unitId": "b10",
-      "slots": [
-        "the capacity of displaced family members to care for each other",
-        "dependence",
-        "conditions transformed by successive losses and separations"
-      ],
-      "pos": {
-        "x": 612,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "collective-action",
-      "unitId": "b9",
-      "slots": [
-        "the period of intensifying social conflict",
-        "different groups act on the perceived failure of existing institutions, sometimes without a common plan or shared means; later history risks subsuming their disagreement under one account of change"
-      ],
-      "pos": {
-        "x": 918,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "Predicate",
-      "category": "Relational",
-      "template": "Of (), it may be said that ().",
-      "id": "kali",
-      "unitId": "b9",
-      "slots": [
-        "the Children of Kali’s account of their emergence",
-        {
-          "refs": [
-            "phrase-3",
-            "phrase-30"
-          ],
-          "segments": [
-            "survivors and those involved in the aftermath of the ",
-            " assign responsibility to those they see as perpetuating ",
-            " harm; the novel presents their campaign as a contested form of violent reprisal"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3450,
-        "y": 0
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). A wealthy World Economic Forum attendee dismisses accusations against their way of life.",
-      "id": "davos",
-      "unitId": "b16",
-      "slots": [
-        "an enforced confrontation necessarily produces understanding"
-      ],
-      "pos": {
-        "x": 1224,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "paris",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-26"
-          ],
-          "segments": [
-            "a participant experiences an interval of ",
-            " action in Paris"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "apparently inevitable political arrangements",
-        "a situation in which they acquire a different sense of their capacities that survives the movement"
-      ],
-      "pos": {
-        "x": 2476,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "debt",
-      "unitId": "b37",
-      "slots": [
-        "debtors collectively refuse or renegotiate payment",
-        "individual obligation",
-        {
-          "refs": [
-            "phrase-26"
-          ],
-          "segments": [
-            "a situation in which creditors' dependence on continuing payments becomes a source of ",
-            " leverage"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2782,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Definition",
-      "category": "Epistemological",
-      "template": "By (), we shall mean ().",
-      "id": "digital",
-      "unitId": "b25",
-      "slots": [
-        {
-          "refs": [
-            "phrase-17"
-          ],
-          "segments": [
-            "",
-            " as proposed by the software team"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "a publicly useful digital platform meant to give people control over their data and connect economic activity to accountable records"
-      ],
-      "pos": {
-        "x": 0,
-        "y": 2806.5
-      }
-    },
-    {
-      "name": "Function",
-      "category": "Relational",
-      "template": "Given (), produce ().",
-      "id": "encryption",
-      "unitId": "b8",
-      "slots": [
-        "a record and an authorized participant",
-        "access for that participant while limiting other access, a capacity the personified encryption and blockchain connect to accountability"
-      ],
-      "pos": {
-        "x": 1530,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "privacy",
-      "unitId": "b26",
-      "slots": [
-        {
-          "refs": [
-            "phrase-20"
-          ],
-          "segments": [
-            "",
-            " accountability may require transparency that also risks pervasive observation; deciding which records should be public remains a question of power"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 612,
-        "y": 3758.5
-      }
-    },
-    {
-      "id": "local-platforms-market",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "platforms"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "market"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 4702,
-        "y": 2181.5
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "platforms",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-1",
-            "phrase-18"
-          ],
-          "segments": [
-            "",
-            " supports alternative ",
-            " in conjunction with other institutions"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "existing digital arrangements",
-        {
-          "refs": [
-            "phrase-17"
-          ],
-          "segments": [
-            "a situation in which ",
-            " permits participants to share information and coordinate activity"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 5022,
-        "y": 1842.5
-      }
-    },
-    {
-      "name": "Definition",
-      "category": "Epistemological",
-      "template": "By (), we shall mean ().",
-      "id": "market",
-      "unitId": "b25",
-      "slots": [
-        {
-          "refs": [
-            "phrase-31"
-          ],
-          "segments": [
-            "the ",
-            " as a personified entity"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "a system of social exchange increasingly extended by money and finance, whose apparent autonomy obscures the human activity sustaining it"
-      ],
-      "pos": {
-        "x": 5022,
-        "y": 2403.5
+        "x": 2206,
+        "y": 840
       }
     },
     {
       "name": "Negation",
       "category": "Propositional",
       "template": "It is not the case that ().",
-      "id": "efficiency",
       "unitId": "b16",
+      "id": "the-r086",
       "slots": [
-        "greater efficiency necessarily reduces aggregate resource consumption when the number of operations grows"
+        "technology by itself determines the direction of historical change"
       ],
       "pos": {
-        "x": 1836,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "water",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-14"
-          ],
-          "segments": [
-            "a city loses its ",
-            " supply"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "ordinary everyday arrangements",
-        {
-          "refs": [
-            "phrase-26"
-          ],
-          "segments": [
-            "a situation in which ",
-            " collection of rainfall offers immediate relief without establishing a permanent solution"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 306,
-        "y": 941
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "prison",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-2"
-          ],
-          "segments": [
-            "",
-            " is detained after an altercation associated with a refugee meal"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "his previous life outside prison",
-        "a situation in which Mary's repeated visits gradually establish a relationship exceeding the original coercion"
-      ],
-      "pos": {
-        "x": 4896,
-        "y": 3758.5
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "visits",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-2"
-          ],
-          "segments": [
-            "Mary visits ",
-            " repeatedly in prison and they discuss their different experiences"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "a relationship initiated by coercion",
-        "a situation in which a different form of relation becomes possible"
-      ],
-      "pos": {
-        "x": 5202,
-        "y": 3758.5
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "care",
-      "unitId": "b10",
-      "slots": [
-        "the activity of maintaining another person's life through practical assistance and attention",
-        "dependence",
-        "particular needs and sustained relationships, whose value cannot be exhausted by monetary output"
-      ],
-      "pos": {
-        "x": 2142,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "Conjunction",
-      "category": "Propositional",
-      "template": "Both of the following hold: (). ().",
-      "id": "adaptation",
-      "unitId": "b17",
-      "slots": [
-        {
-          "refs": [
-            "adaptation-observation"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "infrastructure"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 5634,
-        "y": 0
-      }
-    },
-    {
-      "id": "adaptation-observation",
-      "name": "Proposition",
-      "unitId": "b15",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "slots": [
-        {
-          "refs": [
-            "phrase-13"
-          ],
-          "segments": [
-            "local experiences of disaster, the engineering of ",
-            ", economic reform and cooperative production disclose the uneven material conditions under which adaptation is possible"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 5954,
-        "y": 10.5
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "seawater",
-      "unitId": "b26",
-      "slots": [
-        {
-          "refs": [
-            "phrase-13",
-            "phrase-22"
-          ],
-          "segments": [
-            "lifting seawater onto the Antarctic ",
-            " sheet might provide an intervention, although ",
-            " and infrastructure requirements make it doubtful and a fatal accident reveals the human cost"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 5926,
-        "y": 941
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "flood",
-      "unitId": "b37",
-      "slots": [
-        "a destructive flood exposes the vulnerability of the built environment of Los Angeles",
-        "prior urban arrangements",
-        "a situation in which the entire city is going to have to be replaced, and perhaps it could be done right this time"
-      ],
-      "pos": {
-        "x": 2448,
-        "y": 5042.5
-      }
-    },
-    {
-      "id": "local-mondragon-worker-ownership",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "mondragon"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "worker-ownership"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2754,
-        "y": 5201.5
-      }
-    },
-    {
-      "name": "Term",
-      "category": "Ontological",
-      "template": "() is an instance of ().",
-      "id": "mondragon",
-      "unitId": "b1",
-      "slots": [
-        "Mondragón, with its historically situated mutual support and federated institutions",
-        "cooperative production sustained across multiple firms"
-      ],
-      "pos": {
-        "x": 3074,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "worker-ownership",
-      "unitId": "b10",
-      "slots": [
-        "the authority workers have over working conditions and surplus",
-        "dependence",
-        "the ownership of productive assets and the active maintenance of cooperative institutions by their members"
-      ],
-      "pos": {
-        "x": 3074,
-        "y": 5368.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). Nationalization and worker ownership create another possibility for remaining.",
-      "id": "mine",
-      "unitId": "b16",
-      "slots": [
-        "nominal permission to leave a mine in Namibia establishes effective freedom when leaving is physically dangerous"
-      ],
-      "pos": {
-        "x": 3380,
-        "y": 5042.5
-      }
-    },
-    {
-      "id": "local-land-carbon-carbon-atom",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "land-carbon"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "carbon-atom"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 4994,
-        "y": 1221.75
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "land-carbon",
-      "unitId": "b37",
-      "slots": [
-        "a woman persuades her reluctant partner to build soil fertility",
-        "earlier farm practices",
-        {
-          "refs": [
-            "phrase-9"
-          ],
-          "segments": [
-            "a situation in which ",
-            " measurements make prolonged ecological work eligible for payments"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 5314,
-        "y": 941
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "carbon-atom",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-9",
-            "phrase-4",
-            "phrase-10"
-          ],
-          "segments": [
-            "the same ",
-            " atom passes through stellar matter, ",
-            ", living bodies and minerals in its imagined history until mineral ",
-            " halts its movement"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 5314,
-        "y": 1455
+        "x": 2790,
+        "y": 934
       }
     },
     {
       "name": "Predicate",
       "category": "Relational",
       "template": "Of (), it may be said that ().",
-      "id": "risk",
       "unitId": "b9",
+      "id": "the-r087",
       "slots": [
-        "Mary’s work under the threat of attack",
-        {
-          "refs": [
-            "phrase-1"
-          ],
-          "segments": [
-            "the destruction of her office and the necessity of hiding expose the material vulnerability of ",
-            "; her encounter with Swiss authorities becomes a further opportunity to argue for action"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "the Zurich conference",
+        "reports of transformations in different places become publicly perceptible together"
       ],
       "pos": {
-        "x": 3686,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "Definition",
-      "category": "Epistemological",
-      "template": "By (), we shall mean ().",
-      "id": "rentier",
-      "unitId": "b25",
-      "slots": [
-        "the proposed elimination of rentier income in the discussion of Keynes",
-        "changing the institutional basis of unearned income, distinguished from killing present recipients in deliberately unsettling rhetoric"
-      ],
-      "pos": {
-        "x": 4604,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "Function",
-      "category": "Relational",
-      "template": "Given (), produce ().",
-      "id": "taxes",
-      "unitId": "b8",
-      "slots": [
-        "changed tax law",
-        "altered incentives and distribution of economic activity, revealing redistribution as a political choice through an already existing institutional power"
-      ],
-      "pos": {
-        "x": 4910,
-        "y": 5042.5
+        "x": 2839,
+        "y": 1199
       }
     },
     {
       "name": "State transition",
       "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "transition",
+      "template": "Under the condition (), a state () may become a state ().",
       "unitId": "b37",
+      "id": "the-r088",
       "slots": [
-        "declining fossil extraction prospects coincide with debt instability and a liquidity crisis",
-        {
-          "refs": [
-            "phrase-20"
-          ],
-          "segments": [
-            "monetary institutions sustaining the previous allocation of ",
-            " claims"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "a situation in which maintaining that allocation becomes inadequate"
+        "that those held in the camp are released",
+        "of prolonged confinement",
+        "of uncertainty about where they will live"
       ],
       "pos": {
-        "x": 918,
-        "y": 3758.5
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "crash",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-20"
-          ],
-          "segments": [
-            "",
-            " institutions become uncertain about the reliability of counterparties and reluctant to honor or extend credit"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "ordinary accounting relations",
-        "a situation in which the crisis becomes a material coordination problem"
-      ],
-      "pos": {
-        "x": 1224,
-        "y": 3758.5
-      }
-    },
-    {
-      "id": "local-implementation-monitoring",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "implementation"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "monitoring"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 932,
-        "y": 2140
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "implementation",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-8",
-            "phrase-20"
-          ],
-          "segments": [
-            "",
-            " commit to the new arrangement amid political and ",
-            " pressure"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "carboncoin"
-          ],
-          "segments": [
-            "a proposed ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "a situation in which its consequences emerge through circulation and rewarded actions"
-      ],
-      "pos": {
-        "x": 1252,
-        "y": 1842.5
-      }
-    },
-    {
-      "name": "Conjunction",
-      "category": "Propositional",
-      "template": "Both of the following hold: (). ().",
-      "id": "monitoring",
-      "unitId": "b17",
-      "slots": [
-        {
-          "refs": [
-            "monitoring-observation"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "accountability"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1252,
-        "y": 2329.5
-      }
-    },
-    {
-      "id": "monitoring-observation",
-      "name": "Proposition",
-      "unitId": "b15",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "slots": [
-        {
-          "refs": [
-            "phrase-10",
-            "phrase-11"
-          ],
-          "segments": [
-            "a ",
-            " credit requires a whole monitoring and certification industry for ",
-            " over time. Those who can make large claims may still appropriate the instrument"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1572,
-        "y": 2349
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). The modern monetary theory discussion emphasizes public institutions' capacity to mobilize real resources.",
-      "id": "macro",
-      "unitId": "b16",
-      "slots": [
-        {
-          "refs": [
-            "phrase-20"
-          ],
-          "segments": [
-            "nominal ",
-            " availability eliminates material resource limits"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1530,
-        "y": 3758.5
+        "x": 3166,
+        "y": 1568
       }
     },
     {
       "name": "Predicate",
       "category": "Relational",
       "template": "Of (), it may be said that ().",
-      "id": "transport",
       "unitId": "b9",
+      "id": "the-r089",
       "slots": [
-        "the transformation of transport",
-        "the dangers and changing economic conditions of fossil-powered shipping and aviation contribute to the spread of lower-carbon modes; the resulting modes change how journeys are experienced"
-      ],
-      "pos": {
-        "x": 5216,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "Term",
-      "category": "Ontological",
-      "template": "() is an instance of ().",
-      "id": "airship",
-      "unitId": "b1",
-      "slots": [
-        "the renewed use of airships, whose slower journeys permit a view of passing landscapes",
-        "an alternative to earlier aviation practices"
-      ],
-      "pos": {
-        "x": 5522,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "habitat",
-      "unitId": "b10",
-      "slots": [
-        "the passage of animals across landscapes",
-        "dependence",
+        "Project Slowdown",
         {
           "refs": [
-            "phrase-24"
+            "the-e004"
           ],
           "segments": [
-            "corridors reconnecting habitat fragmented by human land use, raising the Half ",
-            " question of what land humans may continue to occupy"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 5828,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "herd",
-      "unitId": "b10",
-      "slots": [
-        {
-          "refs": [
-            "phrase-26"
-          ],
-          "segments": [
-            "the reproduction of many animal populations, as the ",
-            " voice of migrating animals explains"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "dependence",
-        "movement across boundaries interrupted by human infrastructure"
-      ],
-      "pos": {
-        "x": 3088,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Structure",
-      "category": "Relational",
-      "template": "A () consists of the following elements: ().",
-      "id": "projects",
-      "unitId": "b13",
-      "slots": [
-        "assembly of restoration project accounts",
-        "situated practices across regions made mutually visible without being reduced to one standardized intervention"
-      ],
-      "pos": {
-        "x": 1238,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that ().",
-      "id": "relocation",
-      "unitId": "b16",
-      "slots": [
-        {
-          "refs": [
-            "phrase-26"
-          ],
-          "segments": [
-            "economic guarantees that make relocation possible erase the loss of a place made through ",
-            " history"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3394,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "new-rights",
-      "unitId": "b26",
-      "slots": [
-        {
-          "refs": [
-            "phrase-12",
-            "phrase-19"
-          ],
-          "segments": [
-            "",
-            " for animals and limits on concentrated ",
-            " may be pursued together, as Mary and Tatiana consider, subject to political struggle"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3728,
-        "y": 2806.5
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "tatiana",
-      "unitId": "b37",
-      "slots": [
-        "Mary's colleague Tatiana is killed, with responsibility unresolved",
-        {
-          "refs": [
-            "phrase-1"
-          ],
-          "segments": [
-            "working together in ",
+            "after a decade the expeditions have worked at the critical points of thirty of the largest ",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
-        },
-        "a situation in which continued work becomes persistence amid grief and uncertainty"
+        }
       ],
       "pos": {
-        "x": 3992,
-        "y": 5042.5
+        "x": 2871,
+        "y": 2029
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r090",
+      "slots": [
+        "the atmospheric stocktake",
+        "of evaluating",
+        "the changes produced by multiple interventions over decades"
+      ],
+      "pos": {
+        "x": 3171,
+        "y": 2017
       }
     },
     {
       "name": "Predicate",
       "category": "Relational",
       "template": "Of (), it may be said that ().",
-      "id": "badim-india",
       "unitId": "b9",
+      "id": "the-r091",
       "slots": [
-        {
-          "refs": [
-            "phrase-16"
-          ],
-          "segments": [
-            "Badim’s return to ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-1"
-          ],
-          "segments": [
-            "the encounter with people associated with the long conflict forces him to reckon with the violence in which he has been implicated; his position within ",
-            " does not make that history disappear"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "the voice of the planetary whole",
+        "it describes itself as a multiplicity and a whole, a polity of living and nonliving relations"
       ],
       "pos": {
-        "x": 3756,
-        "y": 0
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "release",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-2"
-          ],
-          "segments": [
-            "",
-            " leaves prison after years experienced unevenly"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "confinement",
-        "a situation in which he seeks ordinary life again and encourages Mary to take time away from work"
-      ],
-      "pos": {
-        "x": 5508,
-        "y": 3758.5
-      }
-    },
-    {
-      "name": "Term",
-      "category": "Ontological",
-      "template": "() is an instance of ().",
-      "id": "co-op",
-      "unitId": "b1",
-      "slots": [
-        {
-          "refs": [
-            "phrase-2",
-            "phrase-26"
-          ],
-          "segments": [
-            "",
-            "'s ",
-            " dwelling after prison, where Mary meets the pilot Arthur"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "a setting for ordinary companionship and assistance"
-      ],
-      "pos": {
-        "x": 5814,
-        "y": 3758.5
-      }
-    },
-    {
-      "id": "local-diagnosis-illness",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "diagnosis"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "illness"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 612,
-        "y": 6053.25
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "diagnosis",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-2"
-          ],
-          "segments": [
-            "the doctors determine that ",
-            " has a brain tumor, identified as a glioblastoma"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "a relationship also concerned with institutional futures",
-        "a situation in which the distinct timescale of his body's needs becomes urgent"
-      ],
-      "pos": {
-        "x": 932,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). Mary's palliative care unfolds beside the Ministry's continuing work.",
-      "id": "illness",
-      "unitId": "b16",
-      "slots": [
-        {
-          "refs": [
-            "phrase-2"
-          ],
-          "segments": [
-            "progress elsewhere compensates for ",
-            "'s eventual death"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 932,
-        "y": 6288.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that ().",
-      "id": "mourning",
-      "unitId": "b16",
-      "slots": [
-        {
-          "refs": [
-            "phrase-26",
-            "phrase-2",
-            "phrase-25"
-          ],
-          "segments": [
-            "",
-            " improvements replace the particular absences of ",
-            " and Tatiana that remain perceptible in Mary’s spaces and routines in ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1238,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Function",
-      "category": "Relational",
-      "template": "Given (), produce ().",
-      "id": "evaluation",
-      "unitId": "b8",
-      "slots": [
-        "measured declines in some pressures on the biosphere across various indicators",
-        "a global stocktake indicating improvement that remains uneven and incomplete"
-      ],
-      "pos": {
-        "x": 1544,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "Function",
-      "category": "Relational",
-      "template": "Given (), produce ().",
-      "id": "index",
-      "unitId": "b8",
-      "slots": [
-        "multiple measurements of biospheric and civilizational health",
-        "a composite index enabling comparison without settling every local ecological or political problem"
-      ],
-      "pos": {
-        "x": 1850,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "slowdown",
-      "unitId": "b15",
-      "slots": [
-        "the retrospective report on Project Slowdown describes reductions in the movement of major glaciers in the novel's scenario, along with years of labor and loss"
-      ],
-      "pos": {
-        "x": 2156,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that ().",
-      "id": "birds",
-      "unitId": "b16",
-      "slots": [
-        "an aggregate population estimate exhausts the quality of ecological recovery experienced in seeing animals at play on restored land, even as increased bird populations offer evidence of recovery"
-      ],
-      "pos": {
-        "x": 2462,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "joy",
-      "unitId": "b15",
-      "slots": [
-        "the significance of living forms of life is encountered through experiences irreducible to a quantitative measure"
-      ],
-      "pos": {
-        "x": 2768,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "refugees",
-      "unitId": "b26",
-      "slots": [
-        "passports and resettlement may help close refugee camps through the recognition of mobile people, while admission creates material possibilities dependent on institutions and neighbors"
-      ],
-      "pos": {
-        "x": 3074,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "arrival",
-      "unitId": "b37",
-      "slots": [
-        "a displaced family is resettled in Switzerland after years of waiting",
-        "life in transit",
-        "a situation in which language learning, housing and everyday encounters furnish ordinary life still marked by memories of flight"
-      ],
-      "pos": {
-        "x": 3380,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "Structure",
-      "category": "Relational",
-      "template": "A () consists of the following elements: ().",
-      "id": "planet",
-      "unitId": "b13",
-      "slots": [
-        "multiplicity whose enigmatic voice addresses human beings as participants in its existence",
-        {
-          "refs": [
-            "phrase-26"
-          ],
-          "segments": [
-            "living and nonliving processes whose ",
-            " voice cannot be identified with any single individual's intention"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3686,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "retirement",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-1"
-          ],
-          "segments": [
-            "Mary leaves ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "an institution associated with its founding director's life",
-        "a situation in which its achievements and limitations persist independently of her"
-      ],
-      "pos": {
-        "x": 4298,
-        "y": 5042.5
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "chan",
-      "unitId": "b15",
-      "slots": [
-        "Mary recognizes Madame Chan's capacity to advocate further proposals for commons and redistribution, passing institutional work beyond her own authority"
-      ],
-      "pos": {
-        "x": 3992,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that ().",
-      "id": "voyage",
-      "unitId": "b16",
-      "slots": [
-        "a view from above during Mary and Arthur's airship journey exhausts the conditions of life below, even as the voyage makes changes in land use, ecosystems and surviving damage visible"
-      ],
-      "pos": {
-        "x": 4298,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). The narrator credits collective pressure with changes in state practices.",
-      "id": "hong-kong",
-      "unitId": "b16",
-      "slots": [
-        "officially redescribing the outcome of Hong Kong's resistance ends the local struggle"
-      ],
-      "pos": {
-        "x": 4604,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "festival",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-24"
-          ],
-          "segments": [
-            "participants worldwide take part in a celebration of ",
-            " with no established single organizer"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "an abstract account of planetary interdependence",
-        "a situation in which participants attempt to give those relations shared experiential form"
-      ],
-      "pos": {
-        "x": 0,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "housing",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-25"
-          ],
-          "segments": [
-            "Mary retires and adopts new cooperative housing in ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-1"
-          ],
-          "segments": [
-            "directing ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "a situation in which she assists the refugee agency, changing her contribution while remaining dependent on others"
-      ],
-      "pos": {
-        "x": 1544,
-        "y": 4319.5
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "ending",
-      "unitId": "b26",
-      "slots": [
-        {
-          "refs": [
-            "phrase-2",
-            "phrase-24"
-          ],
-          "segments": [
-            "further companionship and continued action remain possible alongside memories of ",
-            " at the final Fasnacht, without a completed transformation of ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 306,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that ().",
-      "id": "fishing",
-      "unitId": "b16",
-      "slots": [
-        "ending the worker's years of captivity at sea settles the legitimacy of the intervention by actors whose authority the workers cannot establish"
-      ],
-      "pos": {
-        "x": 4910,
-        "y": 5794.5
+        "x": 3406,
+        "y": 2373
       }
     },
     {
       "name": "Predicate",
       "category": "Relational",
       "template": "Of (), it may be said that ().",
-      "id": "brissago",
       "unitId": "b9",
-      "slots": [
-        "the account of a lakeside party in Brissago",
-        {
-          "refs": [
-            "phrase-30"
-          ],
-          "segments": [
-            "a wealthy participant recounts a fatal confrontation as an interruption of ordinary enjoyment; the scene gives a different perspective on the antagonism between conspicuous consumption and ",
-            " harm"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 5216,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "periodization",
-      "unitId": "b10",
-      "slots": [
-        "the historical boundaries of the suspended years before the Great Turn, what some have called the Trembling Twenties",
-        "dependence",
-        "whether historians consider the period part of the Great Turn itself, the last exhausted moments of the modern period, or a poorly theorized interregnum"
-      ],
-      "pos": {
-        "x": 5828,
-        "y": 5794.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). Existing institutions combine them differently, and altering ownership and monetary rules requires political organization and law.",
-      "id": "alternatives",
-      "unitId": "b16",
-      "slots": [
-        "markets and public direction exhaustively exclude each other"
-      ],
-      "pos": {
-        "x": 0,
-        "y": 6609.5
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "equity",
-      "unitId": "b10",
+      "id": "the-r092",
       "slots": [
         {
           "refs": [
-            "phrase-30"
+            "the-e002"
           ],
           "segments": [
-            "the severity of ",
-            " impacts on countries with fewer resources"
+            "",
+            ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "dependence",
-        "unequal material capacities, keeping appeals to equity alive despite weak international enforcement"
+        "his medical treatment gives way to palliative care"
       ],
       "pos": {
-        "x": 5522,
-        "y": 5794.5
+        "x": 2815,
+        "y": 2347
       }
     },
     {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). A participant may profit from a fall in its value that signals weaker incentives for decarbonization.",
-      "id": "shorting",
-      "unitId": "b16",
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "the-r093",
       "slots": [
         {
           "refs": [
-            "phrase-20",
-            "carboncoin",
-            "phrase-28"
+            "the-e003"
           ],
           "segments": [
-            "every ",
-            " incentive associated with the ",
-            " supports its ",
-            " purpose"
+            "",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of care",
+        {
+          "refs": [
+            "the-e002"
+          ],
+          "segments": [
+            "",
+            " during his final illness"
           ],
           "text": "",
           "textAt": 0,
@@ -3748,484 +1727,223 @@
         }
       ],
       "pos": {
-        "x": 1836,
-        "y": 3758.5
+        "x": 2772,
+        "y": 2655
       }
     },
     {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "wage-ratio",
-      "unitId": "b26",
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r094",
       "slots": [
-        "the limited pay range of a familiar naval institution could be an analogy for a wider maximum wage ratio, provided an adequate minimum is secured"
+        "birds",
+        "their increased numbers make perceptible the conditions created by rewilding"
       ],
       "pos": {
-        "x": 306,
-        "y": 6609.5
+        "x": 3333,
+        "y": 2742
       }
     },
     {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). A proposed alternative must be translated into enforceable arrangements.",
-      "id": "plan-b",
-      "unitId": "b16",
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r095",
       "slots": [
-        "disruption of existing institutions automatically supplies institutions capable of providing necessities"
+        "Mary's last meeting",
+        "the notes for Badim record the end of her tenure at the Ministry"
       ],
       "pos": {
-        "x": 612,
-        "y": 6609.5
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). The dialogue considers technical possibilities in relation to ownership and institutional arrangements.",
-      "id": "technical-history",
-      "unitId": "b16",
-      "slots": [
-        "an invention alone determines social outcomes"
-      ],
-      "pos": {
-        "x": 918,
-        "y": 6609.5
+        "x": 3539,
+        "y": 3042
       }
     },
     {
       "name": "Negation",
       "category": "Propositional",
       "template": "It is not the case that ().",
-      "id": "totality",
       "unitId": "b16",
+      "id": "the-r096",
       "slots": [
-        "a single intervention is sufficient to explain or accomplish the planetary transformation described in the novel"
+        "one totalizing solution suffices to account for all the transformations needed in the climate crisis"
       ],
       "pos": {
-        "x": 1224,
-        "y": 6609.5
+        "x": 3643,
+        "y": 3386
       }
     },
     {
-      "id": "phrase-1",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r097",
       "slots": [
-        "the Ministry"
+        "the travelers on the new transport systems",
+        "slower travel creates different ways to inhabit the time between places"
       ],
       "pos": {
-        "x": 2184,
-        "y": 1018.5
+        "x": 3698,
+        "y": 3700
       }
     },
     {
-      "id": "phrase-2",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r098",
       "slots": [
-        "Frank"
+        "the dispersed participants in the planetary day of celebration",
+        "the organizers remain difficult to identify and the event emerges through collective participation"
       ],
       "pos": {
-        "x": 640,
-        "y": 317.5
+        "x": 3456,
+        "y": 4093
       }
     },
     {
-      "id": "phrase-3",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "unitId": "b37",
+      "id": "the-r099",
       "slots": [
-        "heat wave"
+        "that Mary retires",
+        "of living in a safe house",
+        "of choosing a different home in Zurich"
       ],
       "pos": {
-        "x": 640,
-        "y": 77.5
+        "x": 3116,
+        "y": 4114
       }
     },
     {
-      "id": "phrase-4",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r100",
       "slots": [
-        "atmosphere"
+        "the people who receive passports after years of waiting",
+        "a legal change makes new possibilities of movement available"
       ],
       "pos": {
-        "x": 4688,
-        "y": 1131.5
+        "x": 2797,
+        "y": 4136
       }
     },
     {
-      "id": "phrase-5",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-r101",
       "slots": [
-        "greenhouse gases"
+        {
+          "refs": [
+            "the-e003"
+          ],
+          "segments": [
+            "",
+            " at Fasnacht"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "Arthur Nolan is returning to Zurich in time for the festival, and she agrees to meet him"
       ],
       "pos": {
-        "x": 1586,
-        "y": 504.5
+        "x": 2446,
+        "y": 3786
       }
     },
     {
-      "id": "phrase-6",
-      "unitId": "b39",
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
+      "unitId": "b39",
+      "id": "the-e001",
       "slots": [
-        "Paris Agreement"
+        "heat"
       ],
       "pos": {
-        "x": 2184,
-        "y": 1138.5
+        "x": 1122,
+        "y": 2079
       }
     },
     {
-      "id": "phrase-8",
-      "unitId": "b39",
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
+      "unitId": "b39",
+      "id": "the-e002",
       "slots": [
-        "central banks"
+        "Frank May"
       ],
       "pos": {
-        "x": 1572,
-        "y": 3423
+        "x": 2105,
+        "y": 2453
       }
     },
     {
-      "id": "phrase-9",
-      "unitId": "b39",
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
+      "unitId": "b39",
+      "id": "the-e003",
       "slots": [
-        "carbon"
+        "Mary Murphy"
       ],
       "pos": {
-        "x": 5968,
-        "y": 2009.5
+        "x": 2397,
+        "y": 2932
       }
     },
     {
-      "id": "phrase-10",
-      "unitId": "b39",
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
+      "unitId": "b39",
+      "id": "the-e004",
       "slots": [
-        "sequestration"
+        "glaciers"
       ],
       "pos": {
-        "x": 3130,
-        "y": 1105
+        "x": 1497,
+        "y": 3065
       }
     },
     {
-      "id": "phrase-11",
-      "unitId": "b39",
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
+      "unitId": "b39",
+      "id": "the-e005",
       "slots": [
-        "verification"
+        "discount rate"
       ],
       "pos": {
-        "x": 1572,
-        "y": 2960
+        "x": 897,
+        "y": 2578
       }
     },
     {
-      "id": "phrase-12",
-      "unitId": "b39",
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
-      "slots": [
-        "legal standing"
-      ],
-      "pos": {
-        "x": 3422,
-        "y": 2934
-      }
-    },
-    {
-      "id": "phrase-13",
       "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
+      "id": "the-e006",
       "slots": [
-        "ice"
+        "habitat corridors"
       ],
       "pos": {
-        "x": 932,
-        "y": 1070
-      }
-    },
-    {
-      "id": "phrase-14",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "water"
-      ],
-      "pos": {
-        "x": 5328,
-        "y": 105.5
-      }
-    },
-    {
-      "id": "phrase-15",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "agriculture"
-      ],
-      "pos": {
-        "x": 3450,
-        "y": 2053.5
-      }
-    },
-    {
-      "id": "phrase-16",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "India"
-      ],
-      "pos": {
-        "x": 640,
-        "y": 197.5
-      }
-    },
-    {
-      "id": "phrase-17",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "YourLock"
-      ],
-      "pos": {
-        "x": 320,
-        "y": 2944
-      }
-    },
-    {
-      "id": "phrase-18",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "digital infrastructure"
-      ],
-      "pos": {
-        "x": 4396,
-        "y": 2386
-      }
-    },
-    {
-      "id": "phrase-19",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "wealth"
-      ],
-      "pos": {
-        "x": 4354,
-        "y": 2915
-      }
-    },
-    {
-      "id": "phrase-20",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "financial"
-      ],
-      "pos": {
-        "x": 5912,
-        "y": 2884.5
-      }
-    },
-    {
-      "id": "phrase-21",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "capital"
-      ],
-      "pos": {
-        "x": 626,
-        "y": 1971.5
-      }
-    },
-    {
-      "id": "phrase-22",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "energy"
-      ],
-      "pos": {
-        "x": 4062,
-        "y": 982.5
-      }
-    },
-    {
-      "id": "phrase-23",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "the Sun"
-      ],
-      "pos": {
-        "x": 4062,
-        "y": 1102.5
-      }
-    },
-    {
-      "id": "phrase-24",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "Earth"
-      ],
-      "pos": {
-        "x": 4688,
-        "y": 1011.5
-      }
-    },
-    {
-      "id": "phrase-25",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "Zurich"
-      ],
-      "pos": {
-        "x": 932,
-        "y": 4477.5
-      }
-    },
-    {
-      "id": "phrase-26",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "collective"
-      ],
-      "pos": {
-        "x": 2170,
-        "y": 4468
-      }
-    },
-    {
-      "id": "phrase-27",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "security"
-      ],
-      "pos": {
-        "x": 5286,
-        "y": 2888.5
-      }
-    },
-    {
-      "id": "phrase-28",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "decarbonization"
-      ],
-      "pos": {
-        "x": 3130,
-        "y": 1225
-      }
-    },
-    {
-      "id": "phrase-29",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "emissions"
-      ],
-      "pos": {
-        "x": 2504,
-        "y": 1340.5
-      }
-    },
-    {
-      "id": "phrase-30",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "climate"
-      ],
-      "pos": {
-        "x": 4382,
-        "y": 162
-      }
-    },
-    {
-      "id": "phrase-31",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "market"
-      ],
-      "pos": {
-        "x": 5968,
-        "y": 2432
+        "x": 1571,
+        "y": 1466
       }
     }
   ],

@@ -415,7 +415,7 @@ function fieldItems(v){const f=field(v);if(f.segments){const items=[];f.segments
 function promoteText(n,idx){const f=field(n.slots[idx]),t=f.text.trim();if(!slotsIn(t)||t.length>20000||slotsIn(t)>100)return;change(()=>{const u={id:'',name:t.replace(/\(\s*\)/g,'…').slice(0,65),category:'Custom',template:t};const child=newNode(u);state.roots.push(child);f.refs.splice(f.textAt,0,child.id);f.text='';f.textAt=f.refs.length;n.slots[idx]=f});toast('Text converted to a connected module.')}
 function childrenOf(n){return n.slots.flatMap(v=>refsOf(v).map(findNode).filter(Boolean))}
 function graphChildren(n){return [...new Map(childrenOf(n).map(x=>[x.id,x])).values()]}
-function sentencePosition(n,i){return n.name==='Conjunction'&&['(). ().','Both of the following hold: (). ().'].includes(n.template)}
+function sentencePosition(n,i){return n.name==='Conjunction'&&/^(?:(?:Both|All) of the following hold: )?(?:\(\)\. ){1,}\(\)\.$/.test(n.template)}
 function expands(n,i,child){return !standalone(child)||sentencePosition(n,i)}
 function expansionIds(n,map){return n.slots.flatMap((v,i)=>refsOf(v).filter(id=>expands(n,i,map.get(id))))}
 // Sentence units referenced as phrases keep their place in the reading. Full-sentence paragraph groups are the sole exception.
@@ -454,17 +454,18 @@ function zoomBy(f){let v=$('root-drop'),k=zoom.scale(),n=Math.min(2.4,Math.max(.
 $('fit').onclick=fitGraph;$('arrange').onclick=()=>{if(!state.roots.length)return;change(()=>{state.roots.forEach(n=>delete n.pos)});fitGraph()};$('zoom-in').onclick=()=>zoomBy(1.25);$('zoom-out').onclick=()=>zoomBy(.8);
 function fitFieldEditor(input){input.style.height='auto';input.style.height=Math.max(20,input.scrollHeight+2)+'px'}
 function fitAllFieldEditors(root){const editors=[...root.querySelectorAll('.field-editor')];editors.forEach(input=>input.style.height='auto');const heights=editors.map(input=>Math.max(20,input.scrollHeight+2));editors.forEach((input,i)=>input.style.height=heights[i]+'px')}
-function chipPhrase(target,parent,idx){if(!target)return '';if(standalone(target)&&!sentencePosition(parent,idx))return referencePhrase(target);if(target.name==='Expression'&&target.template==='()'&&typeof target.slots[0]==='string')return target.slots[0];const text=target.slots.map(v=>field(v).segments?.join('…')||field(v).text).find(t=>t.trim());return target.name+(text?' · '+text.slice(0,55)+(text.length>55?'…':''):'')}
-function refreshReferenceLabels(id){const target=findNode(id);if(!target)return;for(const label of $('roots').querySelectorAll('.connection-number[data-target]')){if(label.dataset.target!==id)continue;const slot=label.closest('.slot'),parent=findNode(slot.dataset.node),phrase=chipPhrase(target,parent,Number(slot.dataset.index));label.textContent=label.dataset.index+(phrase?' · '+phrase:'');label.title='Locate '+target.name+(phrase?' · '+phrase:'');label.setAttribute('aria-label',label.title)}}
+// A connection preview must include the operator, not just its first argument.
+function chipPhrase(target,parent,idx,branch=0){if(!target)return '';if(standalone(target)&&!sentencePosition(parent,idx))return referencePhrase(target);try{const v=field(parent.slots[idx]),parts=splitTemplate(parent.template),role=v.segments?slotRole({name:'Expression',template:''},branch,v.segments):slotRole(parent,idx,parts);const literal=target.name==='Expression'||target.name==='Term'&&target.template==='()';const result=compileRuns(target,{units:0,slots:0,empty:0,cycles:0},{next:0,occurrences:[]},true,!literal&&role!=='sentence');const text=richText(literal?result.runs:adaptRuns(result.runs,target,role,result.owner)).trim();return text.length>110?text.slice(0,110).replace(/\s+\S*$/,'')+'…':text||target.name}catch(e){return target.name}}
+function refreshReferenceLabels(id){const affected=new Set([id]);let changed=true;while(changed){changed=false;for(const n of state.roots)if(!affected.has(n.id)&&n.slots.some(v=>refsOf(v).some(r=>affected.has(r)))){affected.add(n.id);changed=true}}for(const label of $('roots').querySelectorAll('.connection-number[data-target]')){if(!affected.has(label.dataset.target))continue;const target=findNode(label.dataset.target),slot=label.closest('.slot'),parent=findNode(slot.dataset.node),phrase=chipPhrase(target,parent,Number(slot.dataset.index),Number(label.dataset.index)-1);label.textContent=label.dataset.index+(phrase?' · '+phrase:'');label.title='Locate '+target.name+(phrase?' · '+phrase:'');label.setAttribute('aria-label',label.title)}}
 function renderNode(n,remove,isRoot=false,rootIndex=-1,rootCount=0,cyclic=false){let box=el('article','graph-node');box.dataset.id=n.id;['mousedown','touchstart','dblclick'].forEach(ev=>box.addEventListener(ev,e=>e.stopPropagation()));const head=el('div','node-head');head.append(el('span','unit-label',(isRoot?String(rootIndex+1).padStart(2,'0')+' / ':'')+n.name));box.tabIndex=0;box.setAttribute('aria-label',`Locate ${n.name} in reading`);box.addEventListener('keydown',e=>{if(e.target===box&&(e.key==='Enter'||e.key===' ')){e.preventDefault();navigateReading(n.id)}});const actions=el('div','node-actions');if(isRoot){let up=button('↑','Move unit up',()=>moveRoot(n,-1));up.disabled=rootIndex===0;let down=button('↓','Move unit down',()=>moveRoot(n,1));down.disabled=rootIndex===rootCount-1;actions.append(up,down)}const handle=button('↗','Drag this connector to a slot, or click to select module',e=>{if(e.detail===0)selectModule(n.id)} ,'quiet link-handle');actions.append(handle);if(n.name!=='Expression'&&!(n.name==='Term'&&n.template==='()'))actions.append(button('Ref','Edit the short phrase used to refer to this statement',()=>{const t=prompt(standalone(n)?'Short linguistic reference to this sentence (blank restores default):':'Optional short reference. Adding one makes this statement autonomous:',n.reference||(standalone(n)?referencePhrase(n):''));if(t!==null)change(()=>{if(t.trim())n.reference=t.trim().slice(0,300);else delete n.reference})}));if(n.recurrence||cyclic){actions.append(button('↻','Set the phrase used when a reading returns recursively to this module',()=>{const t=prompt('Recursive return phrase (leave empty for automatic wording):',n.recurrence||'');if(t!==null)change(()=>{if(t.trim())n.recurrence=t.trim().slice(0,200);else delete n.recurrence})}))}actions.append(button('Edit','Edit this instance’s phrasing',()=>{const canonical=builtins.find(u=>u.id===n.unitId&&u.name===n.name);const t=prompt('Edit the phrasing. Keep the same number of () placeholders and the logical operation.'+(canonical&&n.name!=='Expression'?'\nVocabulary pattern: '+canonical.template:''),n.template);if(t===null)return;if(!t.trim()||slotsIn(t)!==n.slots.length||t.length>20000){toast('Keep the same number of placeholders and a nonempty template.');return}if(t!==n.template)change(()=>{n.template=t})}),button('×','Delete module (connected modules remain)',remove));head.append(actions);box.append(head);let body=el('div','node-body');splitTemplate(n.template).forEach((p,i)=>{if(i){const idx=i-1,v=n.slots[idx];let slot=el('span','slot'+(refsOf(v).length?' filled-child':''));slot.dataset.node=n.id;slot.dataset.index=idx;slot.append(el('span','paren','('));wireDrop(slot,u=>insertUnit(u,{id:n.id,index:idx}));const f=field(v);
  function textEditor(value,segment=null){const textBox=el('span','field-text readable-field');const input=el('textarea','field-editor');input.rows=1;input.value=value;input.placeholder='text';input.setAttribute('aria-label',`${n.name}, placeholder ${idx+1}, text${segment===null?'':' segment '+(segment+1)}`);let snap=false;
  const size=()=>{const long=input.value.length>20||input.value.includes('\n');textBox.classList.toggle('long-field',long);input.style.width=long?'100%':`${Math.max(4,Math.min(21,Array.from(input.value).length+1))}ch`;if(input.isConnected)fitFieldEditor(input)};size();
  const left=button('‹','Move typed text before previous connection',()=>change(()=>{const a=field(n.slots[idx]);a.textAt=Math.max(0,a.textAt-1);n.slots[idx]=a}),'quiet text-shift'),right=button('›','Move typed text after next connection',()=>change(()=>{const a=field(n.slots[idx]);a.textAt=Math.min(a.refs.length,a.textAt+1);n.slots[idx]=a}),'quiet text-shift'),promote=button('↳','Convert this text with () placeholders into a connected module',()=>promoteText(n,idx),'quiet text-promote');
  const controls=()=>{const a=field(n.slots[idx]);left.hidden=segment!==null||!a.text.trim()||a.textAt===0;right.hidden=segment!==null||!a.text.trim()||a.textAt===a.refs.length;promote.hidden=segment!==null||!slotsIn(a.text)};textBox.append(left,input,right,promote);controls();input.addEventListener('focus',()=>snap=false);input.addEventListener('input',()=>{if(!snap){checkpoint();snap=true}const a=field(n.slots[idx]);if(segment===null)a.text=input.value;else a.segments[segment]=input.value;n.slots[idx]=a;size();controls();refreshReferenceLabels(n.id);refreshEdges();updatePreview();save()});input.addEventListener('blur',()=>{if(box.isConnected)refreshEdges()});return textBox}
  function addText(segment=null){return button('+ text','Add literal text to this placeholder',()=>{const t=prompt('Text in this placeholder:','');if(t!==null&&t!=='')change(()=>{const a=field(n.slots[idx]);if(segment===null)a.text=t;else a.segments[segment]=t;n.slots[idx]=a})},'quiet add-field-text')}
- for(let j=0;j<=f.refs.length;j++){if(f.segments){slot.append(f.segments[j]?textEditor(f.segments[j],j):addText(j))}else if(j===f.textAt){slot.append(!f.text&&f.refs.length?addText():textEditor(f.text))}if(j===f.refs.length)break;const id=f.refs[j],target=findNode(id),chip=el('span','connection-chip readable-chip'),phrase=chipPhrase(target,n,idx),label=button(String(j+1)+(phrase?' · '+phrase:''),`Locate ${target?.name||id}${phrase?' · '+phrase:''}`,()=>{if(navId!==n.id)chooseOccurrence(n.id,null);if(id===n.id){navigateGraph(id,{reveal:true});scrollReadingWithinPane()}else graphTravel('forward',id)},'connection-number');label.dataset.target=id;label.dataset.index=j+1;chip.append(label,button('−',`Detach ${target?.name||id}; keep module`,()=>detach(n,idx,id),'quiet detach'));slot.append(chip)}
+ for(let j=0;j<=f.refs.length;j++){if(f.segments){slot.append(f.segments[j]?textEditor(f.segments[j],j):addText(j))}else if(j===f.textAt){slot.append(!f.text&&f.refs.length?addText():textEditor(f.text))}if(j===f.refs.length)break;const id=f.refs[j],target=findNode(id),chip=el('span','connection-chip readable-chip'),phrase=chipPhrase(target,n,idx,j),label=button(String(j+1)+(phrase?' · '+phrase:''),`Locate ${target?.name||id}${phrase?' · '+phrase:''}`,()=>{if(navId!==n.id)chooseOccurrence(n.id,null);if(id===n.id){navigateGraph(id,{reveal:true});scrollReadingWithinPane()}else graphTravel('forward',id)},'connection-number');label.dataset.target=id;label.dataset.index=j+1;chip.append(label,button('−',`Detach ${target?.name||id}; keep module`,()=>detach(n,idx,id),'quiet detach'));slot.append(chip)}
  slot.append(button('+','Choose a module to add',()=>chooseSlot(n.id,idx),'quiet slot-add'),button('↗','Drag to a module or click to select field',e=>{if(e.detail===0)selectSlot(n.id,idx)},'quiet slot-port'));slot.append(el('span','paren',')'));body.append(slot)}body.append(document.createTextNode(p))});box.append(body);return box}
-let graphData=null, visibleNodes=[], moving=null;
+let graphData=null, visibleNodes=[], moving=null, rootSequence=[];
 function walkNodes(nodes,fn){nodes.forEach(fn)}
 function viewPoint(e){const r=$('root-drop').getBoundingClientRect(),t=zoom.translate(),k=zoom.scale();return {x:(e.clientX-r.left-t[0])/k,y:(e.clientY-r.top-t[1])/k}}
 let edgeFrame=0;
@@ -477,8 +478,10 @@ function refreshEdges(measure=true){
   for(const d of visibleNodes){d.left=d.n.pos.x;d.top=d.n.pos.y;if(d.box.style.left!==d.left+'px')d.box.style.left=d.left+'px';if(d.box.style.top!==d.top+'px')d.box.style.top=d.top+'px';minX=Math.min(minX,d.left);minY=Math.min(minY,d.top);maxX=Math.max(maxX,d.left+d.w);maxY=Math.max(maxY,d.top+d.h)}
   const svg=d3.select($('edges')),byId=new Map(visibleNodes.map(d=>[d.n.id,d]));const linked=visibleNodes.flatMap(p=>p.n.slots.flatMap((v,i)=>{const ids=refsOf(v);return ids.flatMap((id,j)=>byId.has(id)?[{...byId.get(id),parent:p,slot:i,branch:j,count:ids.length,key:JSON.stringify([p.n.id,i,id])}]:[])}));
   const targets=new Map(visibleNodes.map(d=>[d.n.id,new Set(d.n.slots.flatMap(refsOf))]));
+  // The reading itself supplies these adjacencies; use the same edge renderer.
+  for(let i=1;i<rootSequence.length;i++){const p=byId.get(rootSequence[i-1]),d=byId.get(rootSequence[i]);if(!p||!d||targets.get(p.n.id).has(d.n.id))continue;linked.push({...d,parent:p,slot:null,branch:0,count:1,key:JSON.stringify([p.n.id,null,d.n.id])});}
   function geometry(d){const p=d.parent,pc={x:p.left+p.w/2,y:p.top+p.h/2},dc={x:d.left+d.w/2,y:d.top+d.h/2},dx=dc.x-pc.x,dy=dc.y-pc.y;
-    const reciprocal=targets.get(d.n.id).has(p.n.id),anchor=p.anchors?.[d.slot],sx=anchor?.x??p.w/2,sy=anchor?.y??p.h/2;
+    const reciprocal=targets.get(d.n.id).has(p.n.id),anchor=d.slot===null?null:p.anchors?.[d.slot],sx=anchor?.x??p.w/2,sy=anchor?.y??p.h/2;
     let x1,y1,x2,y2,c1x,c1y,c2x,c2y,lx,ly;
     if(p.n.id===d.n.id){const x=p.left+p.w,y=p.top+sy,b=45+d.slot*14+d.branch*12;return {path:`M${x},${y} C${x+b},${y} ${x+b},${p.top-b} ${pc.x},${p.top-b} S${pc.x},${p.top-12} ${pc.x},${p.top}`,lx:x+b/2,ly:y-6}}
     if(Math.abs(dx)/(p.w+d.w)>=Math.abs(dy)/(p.h+d.h)){
@@ -496,25 +499,75 @@ function refreshEdges(measure=true){
   }
   for(const d of linked)d.geometry=geometry(d);
   let paths=svg.selectAll('path.graph-edge').data(linked,d=>d.key);paths.exit().remove();paths.enter().append('path').attr('class','graph-edge');paths.attr('class','graph-edge').attr('d',d=>d.geometry.path).attr('marker-end','url(#dependency-arrow)');
-  let labels=svg.selectAll('text').data(linked,d=>d.key);labels.exit().remove();labels.enter().append('text').attr('class','edge-label').attr('text-anchor','middle');labels.attr('x',d=>d.geometry.lx).attr('y',d=>d.geometry.ly).text(d=>d.count>1?`${d.slot+1}.${d.branch+1}`:d.slot+1);
+  let labels=svg.selectAll('text').data(linked.filter(d=>d.slot!==null),d=>d.key);labels.exit().remove();labels.enter().append('text').attr('class','edge-label').attr('text-anchor','middle');labels.attr('x',d=>d.geometry.lx).attr('y',d=>d.geometry.ly).text(d=>d.count>1?`${d.slot+1}.${d.branch+1}`:d.slot+1);
   bounds={x:minX,y:minY,w:maxX-minX,h:maxY-minY};
+}
+// A finite, deterministic placement pass. The same graph includes consecutive
+// reading roots derived from their order; these edges need no additional saved data.
+function organicArrange(items){
+  const roots=readingRoots(),byId=new Map(items.map((d,i)=>[d.n.id,i])),count=items.length;
+  if(!count)return;
+  const rootIds=roots.map(n=>byId.get(n.id)).filter(i=>i!==undefined),rootSet=new Set(rootIds);
+  const nodes=items.map((d,i)=>({i,d,w:d.w,h:d.h,x:0,y:0,dx:0,dy:0,degree:0,placed:false}));
+  const links=[];
+  for(const a of nodes){const seen=new Set();for(const id of a.d.n.slots.flatMap(refsOf)){const j=byId.get(id);if(j===undefined||j===a.i||seen.has(j))continue;seen.add(j);links.push([a.i,j]);a.degree++;nodes[j].degree++}}
+  const gap=48,median=xs=>{const a=xs.slice().sort((x,y)=>x-y);return a[Math.floor(a.length/2)]||1};
+  const typicalW=median(nodes.map(n=>n.w)),typicalH=median(nodes.map(n=>n.h));
+  // Start consecutive roots along a continuous, widening path, not rows of packed boxes.
+  const stride=Math.max(typicalW+110,typicalH+150),pitch=Math.max(typicalW*2.15,typicalH*2.8,620),b=pitch/(2*Math.PI);
+  let angle=0;
+  for(let k=0;k<rootIds.length;k++){
+    const n=nodes[rootIds[k]],r=b*angle;n.x=r*Math.cos(angle);n.y=r*Math.sin(angle);n.placed=true;
+    const next=nodes[rootIds[k+1]];if(next){const step=Math.max(stride,(n.h+next.h)/2+90);angle+=Math.min(1.7,step/Math.hypot(r,b));}
+  }
+  // Initialize local grammatical branches. Shared constituents start at the barycentre
+  // of their actual incoming references, when those positions are known.
+  for(let g=0;g<graphData.children.length;g++){
+    const root=graphData.children[g],a=nodes[byId.get(root.n.id)];
+    if(!a.placed){const nearby=links.flatMap(([i,j])=>i===a.i&&nodes[j].placed?[nodes[j]]:j===a.i&&nodes[i].placed?[nodes[i]]:[]);if(nearby.length){const angle=g*2.399963229728653;a.x=nearby.reduce((s,n)=>s+n.x,0)/nearby.length+Math.cos(angle)*stride*.65;a.y=nearby.reduce((s,n)=>s+n.y,0)/nearby.length+Math.sin(angle)*stride*.65;}else{a.x=Math.cos(g*2.399963)*stride;a.y=Math.sin(g*2.399963)*stride;}a.placed=true;}
+    const direction=(g*2.399963229728653)% (2*Math.PI),ux=Math.cos(direction),uy=Math.sin(direction);
+    const stack=[...(root.children||[])];while(stack.length){const d=stack.pop(),n=nodes[byId.get(d.n.id)];if(!n.placed){const along=(d.depth-root.depth)*(typicalW+90),side=d.x-root.x;n.x=a.x+ux*along-uy*side;n.y=a.y+uy*along+ux*side;n.placed=true;}stack.push(...(d.children||[]))}
+  }
+  const incoming=nodes.map(()=>[]);for(const [i,j] of links)incoming[j].push(nodes[i]);
+  for(const n of nodes){const a=incoming[n.i];if(!rootSet.has(n.i)&&a.length>0){n.x=a.reduce((s,p)=>s+p.x,0)/a.length+Math.cos(n.i*2.39996)*35;n.y=a.reduce((s,p)=>s+p.y,0)/a.length+Math.sin(n.i*2.39996)*35;}n.sx=n.x;n.sy=n.y;}
+  // Spatial index for short-range repulsion and rectangular collision detection.
+  const cell=Math.max(160,Math.min(400,typicalW+gap));
+  function cells(n,pad,fn){for(let x=Math.floor((n.x-n.w/2-pad)/cell);x<=Math.floor((n.x+n.w/2+pad)/cell);x++)for(let y=Math.floor((n.y-n.h/2-pad)/cell);y<=Math.floor((n.y+n.h/2+pad)/cell);y++)fn(x+','+y)}
+  function indexNodes(pad){const grid=new Map();for(const n of nodes)cells(n,pad,key=>{if(!grid.has(key))grid.set(key,[]);grid.get(key).push(n)});return grid;}
+  function localPairs(pad,fn){const grid=indexNodes(pad);for(const a of nodes){const seen=new Set();cells(a,pad,key=>{for(const b of grid.get(key)||[])if(b.i>a.i&&!seen.has(b.i)){seen.add(b.i);fn(a,b)}})}}
+  function push(a,b,ax,ay){a.dx-=ax;a.dy-=ay;b.dx+=ax;b.dy+=ay;}
+  function spring(a,b,extra,strength){let x=b.x-a.x,y=b.y-a.y,len=Math.hypot(x,y);if(len<.01)return;const ux=x/len,uy=y/len;
+    // Distance needed to clear both cards in the direction of their centres.
+    const clear=Math.min((a.w+b.w)/2/Math.max(.001,Math.abs(ux)),(a.h+b.h)/2/Math.max(.001,Math.abs(uy)));
+    const force=Math.max(-28,Math.min(90,(len-clear-extra)*strength));push(a,b,-ux*force,-uy*force);}
+  const iterations=count>1000?90:count>400?180:280;
+  for(let t=0;t<iterations;t++){
+    const cooling=1-.55*t/iterations;
+    for(const n of nodes){const anchor=.001*(1-t/iterations);n.dx=(n.sx-n.x)*anchor;n.dy=(n.sy-n.y)*anchor;}
+    for(const [i,j] of links){const a=nodes[i],b=nodes[j];spring(a,b,75,.14/Math.sqrt(Math.max(1,Math.min(a.degree,b.degree))));}
+    // Consecutive roots have a preferred proximity, calculated directly from reading order.
+    for(let i=1;i<rootIds.length;i++)spring(nodes[rootIds[i-1]],nodes[rootIds[i]],75,.19);
+    localPairs(100,(a,b)=>{let x=b.x-a.x,y=b.y-a.y;if(Math.abs(x)+Math.abs(y)<.01){x=Math.cos((a.i+b.i)*2.39996)*.01;y=Math.sin((a.i+b.i)*2.39996)*.01;}
+      const ox=(a.w+b.w)/2+gap-Math.abs(x),oy=(a.h+b.h)/2+gap-Math.abs(y);
+      if(ox>0&&oy>0){if(ox<oy)push(a,b,Math.sign(x||1)*Math.min(110,ox*.48),0);else push(a,b,0,Math.sign(y||1)*Math.min(110,oy*.48));}
+      else{const len=Math.hypot(x,y),near=Math.hypot(Math.max(0,-ox),Math.max(0,-oy));if(near<95&&len>0){const f=(95-near)*.065;push(a,b,x/len*f,y/len*f);}}
+    });
+    for(const n of nodes){const len=Math.hypot(n.dx,n.dy),limit=85*cooling,k=len>limit?limit/len:1;n.x+=n.dx*k*cooling;n.y+=n.dy*k*cooling;}
+  }
+  // Finish by resolving any residual overlap. Preserve relaxed centres wherever possible.
+  const occupied=new Map(),placed=[];
+  function free(n){let ok=true,seen=new Set();cells(n,gap/2,key=>{if(!ok)return;for(const p of occupied.get(key)||[]){if(seen.has(p.i))continue;seen.add(p.i);if(Math.abs(n.x-p.x)<(n.w+p.w)/2+gap&&Math.abs(n.y-p.y)<(n.h+p.h)/2+gap){ok=false;break}}});return ok;}
+  const order=[...nodes].sort((a,b)=>Number(rootSet.has(b.i))-Number(rootSet.has(a.i))||b.degree-a.degree||a.i-b.i);
+  for(const n of order){const x=n.x,y=n.y;let k=0;while(!free(n)&&k<4000){k++;const r=22*Math.sqrt(k),a=k*2.399963229728653;n.x=x+r*Math.cos(a);n.y=y+r*Math.sin(a)}if(!free(n)){n.x=placed.reduce((m,p)=>Math.max(m,p.x+p.w/2),x)+n.w/2+gap;n.y=y;}cells(n,gap/2,key=>{if(!occupied.has(key))occupied.set(key,[]);occupied.get(key).push(n)});placed.push(n);}
+  const minX=Math.min(...nodes.map(n=>n.x-n.w/2)),minY=Math.min(...nodes.map(n=>n.y-n.h/2));
+  for(const n of nodes)n.d.n.pos={x:Math.round(n.x-n.w/2-minX),y:Math.round(n.y-n.h/2-minY)};
 }
 function layoutGraph(){
   if(!graphData||!graphData.children.length){visibleNodes=[];refreshEdges();return}
   const tree=d3.layout.tree().nodeSize([1,320]).separation((a,b)=>(a.h+b.h)/2+44);
   visibleNodes=tree.nodes(graphData).filter(d=>d.depth);visibleNodes.forEach(d=>{d.h=d.box.offsetHeight;d.w=d.box.offsetWidth});tree.nodes(graphData);
   const anyPosition=visibleNodes.some(d=>d.n.pos);const placed=visibleNodes.filter(d=>d.n.pos);
-  if(!anyPosition&&graphData.children.length>12){
-    // Each autonomous articulation keeps its local grammar tree. Pack trees into a 2D field;
-    // proximity is determined by shared references, with reading order as a tie-breaker.
-    const groups=graphData.children.map((r,i)=>{const items=[],stack=[r];while(stack.length){const d=stack.pop();items.push(d);stack.push(...(d.children||[]))}const minY=Math.min(...items.map(d=>d.x-d.h/2)),maxY=Math.max(...items.map(d=>d.x+d.h/2)),minD=r.depth;return {i,items,minY,minD,w:Math.max(...items.map(d=>(d.depth-minD)*320+d.w)),h:maxY-minY,neighbors:new Map()}});
-    const owner=new Map(),incoming=new Map();for(const g of groups)for(const d of g.items){owner.set(d.n.id,g.i);for(const id of d.n.slots.flatMap(refsOf)){if(!incoming.has(id))incoming.set(id,new Set());incoming.get(id).add(g.i)}}
-    function link(a,b,w){if(a===b||a===undefined||b===undefined)return;groups[a].neighbors.set(b,(groups[a].neighbors.get(b)||0)+w);groups[b].neighbors.set(a,(groups[b].neighbors.get(a)||0)+w)}
-    for(const [id,parents] of incoming){const all=[...new Set([...parents,owner.get(id)])];const weight=1/Math.max(1,all.length-1);for(let i=0;i<all.length;i++)for(let j=i+1;j<all.length;j++)link(all[i],all[j],weight)}
-    const unused=new Set(groups.map(g=>g.i)),ordered=[];while(unused.size){const seed=unused.values().next().value,cluster=[seed];unused.delete(seed);while(cluster.length<8&&unused.size){let best=-1,score=0;for(const x of unused){let a=0;for(const y of cluster)a+=groups[y].neighbors.get(x)||0;if(a){a*=1/(1+Math.abs(x-seed)*.015);if(a>score){best=x;score=a}}}if(best<0)break;cluster.push(best);unused.delete(best)}ordered.push(...cluster.map(i=>groups[i]))}
-    const gap=70,target=Math.max(...groups.map(g=>g.w+gap),Math.sqrt(groups.reduce((a,g)=>a+(g.w+gap)*(g.h+gap),0)*1.5));let x=0,y=0,rowH=0;
-    for(const g of ordered){if(x&&x+g.w>target){x=0;y+=rowH+gap;rowH=0}for(const d of g.items)d.n.pos={x:x+(d.depth-g.minD)*320,y:y+d.x-d.h/2-g.minY};x+=g.w+gap;rowH=Math.max(rowH,g.h)}refreshEdges();return;
-  }
+  if(!anyPosition){organicArrange(visibleNodes);refreshEdges();return;}
   function overlaps(x,y,d){return placed.some(p=>x<p.n.pos.x+p.w+20&&x+d.w+20>p.n.pos.x&&y<p.n.pos.y+p.h+20&&y+d.h+20>p.n.pos.y)}
   for(const d of visibleNodes){if(d.n.pos)continue;
     let x=(d.depth-1)*320,y=d.x-d.h/2;
@@ -542,7 +595,7 @@ function bindMove(d){const box=d.box;
   function slotAt(e,m){return document.elementsFromPoint(e.clientX,e.clientY).map(x=>x.closest('.slot')).find(x=>x&&(m.wire||!m.group.some(g=>g.d.n.id===x.dataset.node)))}
   box.addEventListener('pointerup',end);box.addEventListener('pointercancel',end);box.addEventListener('lostpointercapture',end);
 }
-function renderRoots(){const root=$('roots');root.replaceChildren();let wasEmpty=!graphData||!graphData.children.length;const roots=readingRoots(),rootIndex=new Map(roots.map((n,i)=>[n.id,i])),map=new Map(state.roots.map(n=>[n.id,n])),data=new Map(),visited=new Set(),frag=document.createDocumentFragment();
+function renderRoots(){const root=$('roots');root.replaceChildren();let wasEmpty=!graphData||!graphData.children.length;const roots=readingRoots(),rootIndex=new Map(roots.map((n,i)=>[n.id,i])),map=new Map(state.roots.map(n=>[n.id,n])),data=new Map(),visited=new Set(),frag=document.createDocumentFragment();rootSequence=roots.map(n=>n.id);
  // Detect cycles only in the grammar that actually expands, not in compact references.
  const adj=new Map(state.roots.map(n=>[n.id,expansionIds(n,map)])),cyclic=new Set(),onPath=new Set(),done=new Set(),path=[];
  function visit(id){if(onPath.has(id)){for(let i=path.length-1;i>=0;i--){cyclic.add(path[i]);if(path[i]===id)break}return}if(done.has(id))return;onPath.add(id);path.push(id);for(const c of adj.get(id)||[])visit(c);path.pop();onPath.delete(id);done.add(id)}for(const n of state.roots)visit(n.id);
@@ -583,11 +636,11 @@ function selectedOccurrences(id){return (occurrenceMap.get(id)||[]).filter(o=>ru
 function paintNavigation(){for(const b of $('roots').querySelectorAll('.graph-node.nav-selected'))b.classList.remove('nav-selected');if(navId)graphBox(navId)?.classList.add('nav-selected');for(const r of $('preview').querySelectorAll('.nav-related,.nav-current'))r.classList.remove('nav-related','nav-current');const list=selectedOccurrences(navId);for(const o of list)for(const r of runMap.get(o.key)||[]){r.classList.add('nav-related');if(o.key===navOccurrence)r.classList.add('nav-current')};const idx=list.findIndex(o=>o.key===navOccurrence);$('reading-navigation').hidden=!navId;$('nav-label').textContent=navId?`${findNode(navId)?.name||'Module'}${list.length>1?' · Occurrence '+(idx+1)+' of '+list.length:list.length?'':' · no visible reading'}`:'';$('nav-prev').hidden=$('nav-next').hidden=list.length<2;$('nav-prev').disabled=$('nav-next').disabled=list.length<2;paintGraphNavigation()}
 
 function moduleLabel(n){if(!n)return 'Module';const text=n.slots.map(v=>{const f=field(v);return (f.segments?f.segments.join('…'):f.text).trim()}).filter(Boolean).join(' · ');return n.name+(text?' — '+text.slice(0,125)+(text.length>125?'…':''):'')}
-function graphNeighbors(id){const current=findNode(id);if(!current)return {backward:[],forward:[],lateral:[]};const parents=state.roots.filter(n=>graphChildren(n).some(c=>c.id===id));const unique=nodes=>[...new Map(nodes.filter(Boolean).map(n=>[n.id,n])).values()];return {backward:unique(parents),forward:unique(graphChildren(current)),lateral:unique(parents.flatMap(graphChildren)).filter(n=>n.id!==id)}}
+function graphNeighbors(id){const current=findNode(id);if(!current)return {backward:[],forward:[],lateral:[]};const parents=state.roots.filter(n=>graphChildren(n).some(c=>c.id===id));const unique=nodes=>[...new Map(nodes.filter(Boolean).map(n=>[n.id,n])).values()];return {backward:unique(parents),forward:unique(graphChildren(current)),lateral:unique([...parents.flatMap(graphChildren),...(rootSequence.includes(id)?[findNode(rootSequence[rootSequence.indexOf(id)-1]),findNode(rootSequence[rootSequence.indexOf(id)+1])]:[])]).filter(n=>n.id!==id)}}
 const graphDirections={backward:'← Backward',forward:'Forward →',lateral:'↔ Lateral'};
 function paintGraphNavigation(){const n=findNode(navId),bar=$('graph-navigation');bar.hidden=!n;$('reading-graph-navigation').hidden=!n;if(!n)return;const label=$('graph-nav-label');label.textContent=moduleLabel(n);label.title=label.textContent;const neighbors=graphNeighbors(n.id);for(const [direction,items] of Object.entries(neighbors)){for(const prefix of ['graph-','reading-']){const select=$(prefix+direction);select.replaceChildren();const initial=el('option','',graphDirections[direction]+' ('+items.length+')');initial.value='';initial.selected=true;select.append(initial);for(const item of items){const option=el('option','',moduleLabel(item));option.value=item.id;select.append(option)}select.disabled=!items.length}}}
 function scrollReadingWithinPane(){const target=runMap.get(navOccurrence)?.[0];if(!target)return;const pane=innerWidth<=760?$('preview'):document.querySelector('.preview');const p=pane.getBoundingClientRect(),r=target.getBoundingClientRect();const header=innerWidth<=760?0:document.querySelector('.reading-header').offsetHeight;pane.scrollTo({top:pane.scrollTop+r.top-p.top-header-(pane.clientHeight-header-r.height)/2,behavior:'smooth'})}
-function graphTravel(direction,id){const old=occurrences.find(o=>o.key===navOccurrence),candidates=selectedOccurrences(id);let match;if(old){if(direction==='backward')match=candidates.find(o=>o.key===old.parentKey);if(direction==='forward')match=candidates.find(o=>o.parentKey===old.key);if(direction==='lateral')match=candidates.find(o=>o.parentKey===old.parentKey)}navigateGraph(id,{key:match?.key??null});scrollReadingWithinPane()}
+function graphTravel(direction,id){const old=occurrences.find(o=>o.key===navOccurrence),candidates=selectedOccurrences(id);let match;if(old){if(direction==='backward')match=candidates.find(o=>o.key===old.parentKey);if(direction==='forward')match=candidates.find(o=>o.parentKey===old.key);if(direction==='lateral')match=(rootSequence.includes(old.id)&&rootSequence.includes(id)&&Math.abs(rootSequence.indexOf(old.id)-rootSequence.indexOf(id))===1?candidates.find(o=>!o.parentKey&&!o.reference):null)||candidates.find(o=>o.parentKey===old.parentKey)}navigateGraph(id,{key:match?.key??null});scrollReadingWithinPane()}
 for(const direction of Object.keys(graphDirections))for(const prefix of ['graph-','reading-'])$(prefix+direction).addEventListener('change',e=>{if(e.target.value)graphTravel(direction,e.target.value)});
 
 function chooseOccurrence(id,key){navId=id;const list=selectedOccurrences(id);navOccurrence=list.some(o=>o.key===key)?key:(list.find(o=>!o.reference)||list[0])?.key??null;paintNavigation()}
@@ -607,17 +660,17 @@ $('clear').onclick=()=>{if((state.roots.length||state.title)&&confirm('Clear the
 $('example').onclick=()=>{
  if(state.roots.length&&!confirm('Replace the current composition with an example? You can undo this.'))return;
  change(()=>{
-  // A Recursion: preserve source diction, using autonomous statements and shared constituents.
-  const node=(name,template,slots,reference)=>{const u=builtins.find(u=>u.name===name);if(!u||slots.length!==slotsIn(template))throw Error('Invalid example unit: '+name);return {...newNode(u),template,slots,...(reference?{reference}:{})}};
-  const ref=n=>({refs:[n.id],text:'',textAt:0,join:'and'});
+  // A Recursion: canonical operations only. The original source clauses occupy editable slots.
+  const node=(name,slots,reference)=>{const u=builtins.find(u=>u.name===name);if(!u||slots.length!==slotsIn(u.template))throw Error('Invalid example unit: '+name);return {...newNode(u),slots,...(reference?{reference}:{})}};
   const inline=(nodes,segments)=>({refs:nodes.map(n=>n.id),segments,join:'and',text:'',textAt:0});
-  const ship=node('Expression','()',['ship']);
-  const time=node('Relation','() is what () need in order to ().',['Time','its passengers',''],'time');
-  const warmth=node('Relation','() is also what allows () to ().',['The warmth shared inside',ref(time),'continue progressing'],'bodily heat');
-  time.slots[2]=inline([warmth],['continue sharing ','']);
-  const voyage=node('Axiom','Let it be granted that ().',[inline([ship,time],['a ',' sails through ',', cutting open the substrate of reasons not to continue with every millimeter it moves'])]);
-  const space=node('Predicate','Of (), it may be said that ().',[inline([ship],["the ","'s movement"]),'it makes space for itself while its trail gets immediately erased, since that ontological meaninglessness doesn’t allow vacuum']);
-  const returning=node('Relation','() is (), so that ().',[inline([ship],["the ","'s return"]),'a fold within itself','a place it has yet to reach may coincide with the place it left, without the bodies aboard ever having to become what they once were']);
+  const ship=node('Expression',['ship']);
+  const time=node('Proposition',[''],'time');
+  const warmth=node('Proposition',[''],'bodily heat');
+  time.slots[0]=inline([warmth],['time is what its passengers need in order to continue sharing ','']);
+  warmth.slots[0]=inline([time],['the warmth shared inside is also what allows ',' to continue progressing']);
+  const voyage=node('Axiom',[inline([ship,time],['a ',' sails through ',', cutting open the substrate of reasons not to continue with every millimeter it moves'])]);
+  const space=node('Predicate',[inline([ship],["the ","'s movement"]),'it makes space for itself while its trail gets immediately erased, since that ontological meaninglessness doesn’t allow vacuum']);
+  const returning=node('Proposition',[inline([ship],["the ","'s return is a fold within itself, so that a place it has yet to reach may coincide with the place it left, without the bodies aboard ever having to become what they once were"])]);
   state.roots=[voyage,time,warmth,space,returning,ship];state.title='A Recursion';delete state.source;active=null;linkSource=null;
  });fitGraph();
 };

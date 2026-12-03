@@ -4,90 +4,31 @@
   "custom": [],
   "roots": [
     {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "encounter",
-      "unitId": "b15",
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r001",
       "slots": [
         {
           "refs": [
-            "phrase-15",
-            "phrase-2"
+            "to--e001"
           ],
           "segments": [
             "",
-            " was ashamed of ",
-            ". She had been drinking from it her whole life. Pretty much everything she had eaten had been kept alive with water from the same stream"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 0,
-        "y": 0
-      }
-    },
-    {
-      "id": "local-stranger-shame",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "stranger"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "shame"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 626,
-        "y": 296
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "stranger",
-      "unitId": "b10",
-      "slots": [
-        {
-          "refs": [
-            "phrase-15"
-          ],
-          "segments": [
-            "the woman beside ",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "recognition",
         {
           "refs": [
-            "phrase-15",
-            "phrase-2"
+            "to--e002"
           ],
           "segments": [
-            "something familiar in ",
-            "’s otherwise indescribable shame, although she herself likes ",
-            "’s fresh, earthy smell"
+            "she was ashamed of ",
+            ""
           ],
           "text": "",
           "textAt": 0,
@@ -95,303 +36,198 @@
         }
       ],
       "pos": {
-        "x": 946,
-        "y": 0
+        "x": 1673,
+        "y": 1635
       }
     },
     {
       "name": "Relation",
       "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "shame",
+      "template": "() stands in the relation () to ().",
       "unitId": "b10",
+      "id": "to--r002",
+      "slots": [
+        "pretty much everything she had eaten",
+        "of dependence",
+        "water from the same stream"
+      ],
+      "pos": {
+        "x": 656,
+        "y": 2207
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r003",
       "slots": [
         {
           "refs": [
-            "phrase-15",
-            "phrase-1"
+            "to--e003"
           ],
           "segments": [
             "",
-            "’s ",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "possible resemblance",
-        {
-          "refs": [
-            "phrase-14",
-            "phrase-19"
-          ],
-          "segments": [
-            "",
-            "’s shame toward her own ",
-            ", although she does not know if the feelings are the same, especially when they can’t be named"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "she likes having it so close; in summer, she keeps those windows open for its fresh, earthy smell"
       ],
       "pos": {
-        "x": 946,
-        "y": 447
+        "x": 1500,
+        "y": 1262
       }
     },
     {
       "name": "Hypothesis",
       "category": "Epistemological",
       "template": "Suppose that ().",
-      "id": "river",
       "unitId": "b26",
+      "id": "to--r004",
       "slots": [
         {
           "refs": [
-            "phrase-15",
-            "phrase-2"
+            "to--e004",
+            "to--e005"
           ],
           "segments": [
-            "",
-            "'s shame pertains to ",
-            " itself, although she has been trying to understand what exactly she is ashamed of, and hasn’t been successful"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1572,
-        "y": 910
-      }
-    },
-    {
-      "id": "local-river-elements-instances",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "river-elements"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "instances"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1878,
-        "y": 1179.5
-      }
-    },
-    {
-      "name": "Structure",
-      "category": "Relational",
-      "template": "A () consists of the following elements: ().",
-      "id": "river-elements",
-      "unitId": "b13",
-      "slots": [
-        {
-          "refs": [
-            "phrase-2"
-          ],
-          "segments": [
-            "possible account of ",
+            "the indescribable ",
+            " sounds like how she has felt about her own ",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
-        },
+        }
+      ],
+      "pos": {
+        "x": 1273,
+        "y": 1586
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "unitId": "b16",
+      "id": "to--r005",
+      "slots": [
+        "either woman knows whether those feelings are the same, especially when they can’t be named"
+      ],
+      "pos": {
+        "x": 868,
+        "y": 1286
+      }
+    },
+    {
+      "name": "Disjunction",
+      "category": "Propositional",
+      "template": "At least one of () or () holds.",
+      "unitId": "b18",
+      "id": "to--r006",
+      "slots": [
         {
           "refs": [
-            "phrase-16",
-            "phrase-17"
+            "to--e002"
           ],
           "segments": [
-            "the water in a valley, the flow of that liquid, the idea of it, a single dihydrogen monoxide molecule, ",
-            ", a ",
-            " feeding on it, or even a kid with a fishing pole"
+            "the interpretation of ",
+            " as the water in a valley"
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
-        }
+        },
+        "its interpretation as the flow of that liquid or the idea of it"
       ],
       "pos": {
-        "x": 2198,
-        "y": 910
+        "x": 1970,
+        "y": 1795
       }
     },
     {
       "name": "Counterexample",
       "category": "Epistemological",
-      "template": "The following case is a counterexample to the assertion that (): ().",
-      "id": "instances",
+      "template": "There exists a () for which the assertion () fails.",
       "unitId": "b29",
+      "id": "to--r007",
       "slots": [
+        "case of a watergrass plant growing in it, a carp feeding on it, or even a kid with a fishing pole",
         {
           "refs": [
-            "phrase-2"
+            "to--e002"
           ],
           "segments": [
-            "appreciating each of ",
-            "’s constituents entails feeling at ease with the river itself"
+            "that every instance of ",
+            " makes Fufei ashamed"
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
-        },
+        }
+      ],
+      "pos": {
+        "x": 2278,
+        "y": 1595
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r008",
+      "slots": [
         {
           "refs": [
-            "phrase-15",
-            "phrase-16",
-            "phrase-17",
-            "phrase-2"
+            "to--e002"
           ],
           "segments": [
             "",
-            " appreciates individual things, such as ",
-            " or a ",
-            ", while feeling unmoored by ",
-            " as a whole"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2198,
-        "y": 1334
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "body",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-14",
-            "phrase-6"
-          ],
-          "segments": [
-            "sometimes ",
-            " is ",
-            "; at other times she is its dweller. When it gets bad, she drowns in it, and an escape from it is yet another disembodiment"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2810,
-        "y": 1908
-      }
-    },
-    {
-      "id": "local-body-change-dweller",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "body-change"
+            " itself"
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        {
-          "refs": [
-            "dweller"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "it stands there monstrously, and she can't help feeling unmoored by it"
       ],
       "pos": {
-        "x": 3436,
-        "y": 2175
+        "x": 1988,
+        "y": 2182
       }
     },
     {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "body-change",
-      "unitId": "b37",
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "to--r009",
       "slots": [
         {
           "refs": [
-            "phrase-14",
-            "phrase-19"
+            "to--e001"
           ],
           "segments": [
             "",
-            "’s ",
-            " morphs by itself"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-14",
-            "phrase-6"
-          ],
-          "segments": [
-            "the earlier way ",
-            " inhabits ",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "a changed relationship to her body, which changes her in turn"
-      ],
-      "pos": {
-        "x": 3756,
-        "y": 1908
-      }
-    },
-    {
-      "name": "Dependent type",
-      "category": "Ontological",
-      "template": "The kind of bodily reshaping available to () depends upon ().",
-      "id": "dweller",
-      "unitId": "b7",
-      "slots": [
-        "Yuhwa",
+        "of bodily intimacy",
         {
           "refs": [
-            "phrase-6"
+            "to--e003"
           ],
           "segments": [
-            "the extent to which ",
-            " allows her to reshape it"
+            "",
+            ""
           ],
           "text": "",
           "textAt": 0,
@@ -399,263 +235,233 @@
         }
       ],
       "pos": {
-        "x": 3756,
-        "y": 2386
+        "x": 1631,
+        "y": 1893
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r010",
+      "slots": [
+        {
+          "refs": [
+            "to--e003",
+            "to--e005"
+          ],
+          "segments": [
+            "",
+            "’s relationship with her ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "sometimes she is her body; at other times she is its dweller"
+      ],
+      "pos": {
+        "x": 1595,
+        "y": 2156
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "unitId": "b37",
+      "id": "to--r011",
+      "slots": [
+        "that she wakes up in the morning and already feels differently about it",
+        {
+          "refs": [
+            "to--e005"
+          ],
+          "segments": [
+            "of inhabiting her ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of drowning in it or escaping into another disembodiment"
+      ],
+      "pos": {
+        "x": 1171,
+        "y": 1909
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "to--r012",
+      "slots": [
+        {
+          "refs": [
+            "to--e005"
+          ],
+          "segments": [
+            "the ",
+            " morphing by itself"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of mutual transformation",
+        "the person who reshapes it to the extent that it allows her to"
+      ],
+      "pos": {
+        "x": 865,
+        "y": 1823
       }
     },
     {
       "name": "Constructor",
       "category": "Transformational",
-      "template": "From (), a () can be constructed. What was convex becomes concave.",
-      "id": "surgery",
+      "template": "From (), a () can be constructed.",
       "unitId": "b33",
+      "id": "to--r013",
       "slots": [
         "much of the same skin tissue, folded differently",
-        {
-          "refs": [
-            "phrase-19"
-          ],
-          "segments": [
-            "surgically formed ",
-            " part"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "body part"
       ],
       "pos": {
-        "x": 0,
-        "y": 2908
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). It continually transforms.",
-      "id": "shame-change",
-      "unitId": "b16",
-      "slots": [
-        "shame is resolved once and for all"
-      ],
-      "pos": {
-        "x": 2156,
-        "y": 2908
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "morning",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-9",
-            "phrase-2",
-            "phrase-15",
-            "phrase-14"
-          ],
-          "segments": [
-            "the flows from the ",
-            " drown out ",
-            ". ",
-            " warms her cold, wet hands between ",
-            "’s thighs. After intimacy and bread, they exchange names and leave open the possibility of meeting again"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2824,
-        "y": 910
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "flood",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-15",
-            "phrase-14"
-          ],
-          "segments": [
-            "",
-            " found it difficult to reach ",
-            " on the phone and was reluctant to push beyond that, since the candidness that night had been afforded by their mutual anonymity"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 306,
-        "y": 2908
+        "x": 575,
+        "y": 1613
       }
     },
     {
       "name": "State transition",
       "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "flood-boundary",
+      "template": "Under the condition (), a state () may become a state ().",
       "unitId": "b37",
+      "id": "to--r014",
       "slots": [
-        "the water pushes its frontier into the town overnight",
+        "that much of the same skin tissue is folded differently",
+        "in which it was convex",
+        "in which it becomes concave"
+      ],
+      "pos": {
+        "x": 565,
+        "y": 1175
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "unitId": "b16",
+      "id": "to--r015",
+      "slots": [
         {
           "refs": [
-            "phrase-2"
+            "to--e004"
           ],
           "segments": [
-            "rooms previously separated from ",
+            "there is such a thing as resolution of ",
             ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-7"
-          ],
-          "segments": [
-            "rooms that invite ",
-            " and uprooted trees through unusual passages"
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         }
       ],
-      "reference": "the flood",
       "pos": {
-        "x": 946,
-        "y": 1908
+        "x": 954,
+        "y": 1579
       }
     },
     {
-      "name": "Structure",
-      "category": "Relational",
-      "template": "The structure of () includes the following elements: ().",
-      "id": "disruption",
-      "unitId": "b13",
+      "name": "Invariant",
+      "category": "Transformational",
+      "template": "Throughout every permitted transformation of (), () continues to hold.",
+      "unitId": "b38",
+      "id": "to--r016",
       "slots": [
         {
           "refs": [
-            "flood-boundary"
+            "to--e004"
           ],
           "segments": [
-            "the disruptions that follow ",
+            "",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "schools closing, concerts being canceled, the election getting postponed, public transport operating at reduced capacity, and the plumbing company receiving more calls than it can handle"
+        "the necessity of negotiating her relationship with it"
       ],
       "pos": {
-        "x": 1878,
-        "y": 1908
+        "x": 1181,
+        "y": 1262
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r017",
+      "slots": [
+        "the one being touched",
+        "she tensed up slightly at the unexpected contact, but soon softened under the slow, lopsided circles drawn there"
+      ],
+      "pos": {
+        "x": 1388,
+        "y": 474
       }
     },
     {
       "name": "Counterexample",
       "category": "Epistemological",
-      "template": "The following case is a counterexample to the assertion that (): ().",
-      "id": "immobile",
+      "template": "There exists a () for which the assertion () fails.",
       "unitId": "b29",
+      "id": "to--r018",
       "slots": [
         {
           "refs": [
-            "phrase-2"
+            "to--e002"
           ],
           "segments": [
-            "living far from ",
-            " guarantees safety from it"
+            "case of the stretch of ",
+            " seen in daylight"
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        {
-          "refs": [
-            "phrase-15",
-            "phrase-2"
-          ],
-          "segments": [
-            "",
-            " is left alone and immobilized in her bedroom. In the darkness, the sound of ",
-            " seems to come from everywhere"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "that its unsurprising appearance corresponds to the volume of sound Fufei had attributed to it during the night"
       ],
       "pos": {
-        "x": 1544,
-        "y": 2908
+        "x": 1490,
+        "y": 837
       }
     },
     {
-      "id": "local-work-fold",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "to--r019",
       "slots": [
+        "the candidness of that night",
+        "of dependence",
         {
           "refs": [
-            "work"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "fold"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 0,
-        "y": 2218
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "work",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-15",
-            "flood-boundary",
-            "phrase-7",
-            "phrase-8",
-            "phrase-2"
+            "to--e001",
+            "to--e003"
           ],
           "segments": [
-            "on ",
-            "’s first plumbing assignment after ",
-            ", ",
-            " remains in a toilet and a ",
-            " marks the walls. Her client apologizes for what came up from ",
-            "; Fufei felt that she herself owed the woman an apology, yet she didn’t know what for"
+            "the mutual anonymity of ",
+            " and ",
+            ""
           ],
           "text": "",
           "textAt": 0,
@@ -663,201 +469,51 @@
         }
       ],
       "pos": {
-        "x": 320,
-        "y": 1908
+        "x": 1994,
+        "y": 1442
       }
     },
     {
       "name": "State transition",
       "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "fold",
+      "template": "Under the condition (), a state () may become a state ().",
       "unitId": "b37",
+      "id": "to--r020",
       "slots": [
+        "that the water pushed its frontier into the town overnight",
         {
           "refs": [
-            "phrase-9"
+            "to--e002"
           ],
           "segments": [
-            "the ",
-            " suddenly splits open and folds inside out"
+            "in which apartments looked down on ",
+            ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        {
-          "refs": [
-            "phrase-8"
-          ],
-          "segments": [
-            "the ",
-            " on its walls"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-2",
-            "phrase-15"
-          ],
-          "segments": [
-            "the edge of ",
-            ", with the sensation of cold mud between ",
-            "’s toes"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "in which rooms invited sediment and uprooted trees and their inhabitants evacuated"
       ],
       "pos": {
-        "x": 320,
-        "y": 2412
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "vomit",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-15",
-            "phrase-9"
-          ],
-          "segments": [
-            "the client asks if ",
-            " is okay, and the ",
-            " returns. She bent over the toilet and vomited. Embarrassed, she instinctively pressed the flush button. It did not flush"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1572,
-        "y": 1908
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to (). She remains alive because she cannot drown like others.",
-      "id": "inertia",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-15"
-          ],
-          "segments": [
-            "",
-            " couldn’t bring herself to leave home and couldn’t shower for more than a week"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "ordinary bodily maintenance",
-        "a condition in which her odor has a sour, almost cheesy pungency, reminiscent of waterlogged vegetation beginning to decay along the riverbank"
-      ],
-      "pos": {
-        "x": 2462,
-        "y": 2908
-      }
-    },
-    {
-      "id": "local-recovery-capacities",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "recovery"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "capacities"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2768,
-        "y": 3090
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to (). Recovery is painstaking and unsteady.",
-      "id": "recovery",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-15"
-          ],
-          "segments": [
-            "",
-            " wakes feeling differently"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "inertia",
-        "the resumption of showering and plumbing work"
-      ],
-      "pos": {
-        "x": 3088,
-        "y": 2908
+        "x": 2103,
+        "y": 737
       }
     },
     {
       "name": "Negation",
       "category": "Propositional",
-      "template": "It is not the case that (). For a time Fufei maintains other people's bathrooms better than her own, and the laundry she forgets to hang develops its own smell.",
-      "id": "capacities",
+      "template": "It is not the case that ().",
       "unitId": "b16",
-      "slots": [
-        "all capacities return together"
-      ],
-      "pos": {
-        "x": 3088,
-        "y": 3280
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "odor",
-      "unitId": "b15",
+      "id": "to--r021",
       "slots": [
         {
           "refs": [
-            "phrase-15",
-            "phrase-2"
+            "to--e006"
           ],
           "segments": [
-            "as ",
-            " resumes caring for herself, her flesh no longer reminds her of ",
-            ". The only exception is her vagina"
+            "a ",
+            " of this scale had ever been recorded in the region"
           ],
           "text": "",
           "textAt": 0,
@@ -865,80 +521,256 @@
         }
       ],
       "pos": {
-        "x": 1850,
-        "y": 2908
+        "x": 2410,
+        "y": 944
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "to--r022",
+      "slots": [
+        {
+          "refs": [
+            "to--e001"
+          ],
+          "segments": [
+            "the plumbing company where ",
+            " works"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of increased demand",
+        {
+          "refs": [
+            "to--e006"
+          ],
+          "segments": [
+            "the ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 2278,
+        "y": 1243
+      }
+    },
+    {
+      "name": "Equality",
+      "category": "Relational",
+      "template": "() and () are one and the same.",
+      "unitId": "b11",
+      "id": "to--r023",
+      "slots": [
+        "the brown line running along the bathroom walls, in Fufei's perception",
+        {
+          "refs": [
+            "to--e002"
+          ],
+          "segments": [
+            "the very edge of ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 2320,
+        "y": 2045
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "unitId": "b37",
+      "id": "to--r024",
+      "slots": [
+        "that the woman asks whether she is okay",
+        "in which Fufei feels cold mud between her toes",
+        "in which she returns to the bathroom"
+      ],
+      "pos": {
+        "x": 2905,
+        "y": 2163
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r025",
+      "slots": [
+        {
+          "refs": [
+            "to--e001"
+          ],
+          "segments": [
+            "",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "she was left alive only because she couldn't drown like others"
+      ],
+      "pos": {
+        "x": 2280,
+        "y": 2352
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "unitId": "b37",
+      "id": "to--r026",
+      "slots": [
+        "that she couldn't shower for more than a week",
+        {
+          "refs": [
+            "to--e005"
+          ],
+          "segments": [
+            "of the familiar odor of her ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of a sour, almost cheesy pungency reminiscent of waterlogged vegetation beginning to decay along the riverbank"
+      ],
+      "pos": {
+        "x": 1874,
+        "y": 2505
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r027",
+      "slots": [
+        "recovery",
+        "it was painstaking and unsteady"
+      ],
+      "pos": {
+        "x": 1553,
+        "y": 2765
+      }
+    },
+    {
+      "name": "Counterexample",
+      "category": "Epistemological",
+      "template": "There exists a () for which the assertion () fails.",
+      "unitId": "b29",
+      "id": "to--r028",
+      "slots": [
+        "case of Fufei maintaining other people's bathrooms",
+        "that recovery means an equal capacity to maintain her own bathroom"
+      ],
+      "pos": {
+        "x": 1531,
+        "y": 3025
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r029",
+      "slots": [
+        "her vagina",
+        {
+          "refs": [
+            "to--e002"
+          ],
+          "segments": [
+            "its smell is the only one that still reminds her of ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 1548,
+        "y": 2498
       }
     },
     {
       "name": "Hypothesis",
       "category": "Epistemological",
-      "template": "Fufei considers the hypothesis that (). She supplies a sample of discharge in preference to a direct examination.",
-      "id": "clinic",
+      "template": "Suppose that ().",
       "unitId": "b26",
+      "id": "to--r030",
       "slots": [
-        "the persistent changed smell indicates an infection"
+        "the changed smell of her vagina indicates an infection"
       ],
+      "reference": "the suspected infection",
       "pos": {
-        "x": 1572,
-        "y": 3584
-      }
-    },
-    {
-      "id": "local-culture-daily",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "culture"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "daily"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1878,
-        "y": 3666.5
+        "x": 933,
+        "y": 2720
       }
     },
     {
       "name": "Negation",
       "category": "Propositional",
-      "template": "It is not the case that (). The doctor remarks that she has never encountered two sets of genitals with the same appearance and odor.",
-      "id": "culture",
+      "template": "It is not the case that ().",
       "unitId": "b16",
+      "id": "to--r031",
       "slots": [
-        "the culture plate establishes an infection"
+        "the culture plate suggests an infection"
       ],
       "pos": {
-        "x": 2198,
-        "y": 3584
+        "x": 628,
+        "y": 2553
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r032",
+      "slots": [
+        "the doctor",
+        "she has never encountered two sets of genitals that looked and smelled the same"
+      ],
+      "pos": {
+        "x": 372,
+        "y": 2212
       }
     },
     {
       "name": "Proposition",
       "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "daily",
+      "template": "The proposition that ().",
       "unitId": "b15",
+      "id": "to--r033",
       "slots": [
         {
           "refs": [
-            "phrase-5"
+            "to--e005"
           ],
           "segments": [
-            "",
+            "the ",
             " is made anew each day"
           ],
           "text": "",
@@ -947,727 +779,290 @@
         }
       ],
       "pos": {
-        "x": 2198,
-        "y": 3860
+        "x": 569,
+        "y": 1911
       }
     },
     {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "sequencing",
-      "unitId": "b15",
+      "name": "Dependent type",
+      "category": "Ontological",
+      "template": "The kind of thing available for () depends upon ().",
+      "unitId": "b7",
+      "id": "to--r034",
       "slots": [
         {
           "refs": [
-            "phrase-11",
-            "phrase-15"
+            "to--e007"
           ],
           "segments": [
-            "Metagenomic sequencing could identify ",
-            " that the doctor couldn’t identify from the culture. The test is not covered by insurance, yet the persistent smell brings ",
-            " back to the clinic"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3450,
-        "y": 0
-      }
-    },
-    {
-      "name": "Conjunction",
-      "category": "Propositional",
-      "template": "Both of the following hold: (). ().",
-      "id": "match",
-      "unitId": "b17",
-      "slots": [
-        {
-          "refs": [
-            "match-observation"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "connection"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 0,
-        "y": 1080
-      }
-    },
-    {
-      "id": "match-observation",
-      "name": "Proposition",
-      "unitId": "b15",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "slots": [
-        {
-          "refs": [
-            "phrase-15",
-            "phrase-12"
-          ],
-          "segments": [
-            "several strains in ",
-            "’s sample are genetically almost identical to ones found in a vaginal sample from one of the bodies recovered after the flood. The match gives ",
-            " no reason to fear for Fufei’s health"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 320,
-        "y": 910
-      }
-    },
-    {
-      "name": "Existential quantification",
-      "category": "Propositional",
-      "template": "There exist () for whom ().",
-      "id": "transfer",
-      "unitId": "b22",
-      "slots": [
-        "mothers and daughters, or people who have been intimate with each other",
-        "closely related vaginal microbial strains can be found"
-      ],
-      "pos": {
-        "x": 3130,
-        "y": 3584
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "The proposition that ().",
-      "id": "connection",
-      "unitId": "b15",
-      "slots": [
-        "the resemblance is significant enough to indicate a connection, without establishing identity"
-      ],
-      "pos": {
-        "x": 320,
-        "y": 1299
-      }
-    },
-    {
-      "id": "local-ecology-succession",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "ecology"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "succession"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2198,
-        "y": 189.875
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). She has had her genitals from birth.",
-      "id": "ecology",
-      "unitId": "b16",
-      "slots": [
-        {
-          "refs": [
-            "phrase-15",
-            "phrase-10"
-          ],
-          "segments": [
-            "a combination of bacteria the doctor often encounters in vaginas lined with skin establishes that ",
-            " has undergone ",
+            "access to ",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
-        }
+        },
+        "payment for the test, which is not covered by insurance"
       ],
       "pos": {
-        "x": 2518,
-        "y": 0
+        "x": 284,
+        "y": 1752
       }
     },
     {
-      "name": "Conjunction",
-      "category": "Propositional",
-      "template": "Both of the following hold: (). ().",
-      "id": "succession",
-      "unitId": "b17",
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r035",
       "slots": [
         {
           "refs": [
-            "succession-observation"
+            "to--e007"
+          ],
+          "segments": [
+            "",
+            ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        {
-          "refs": [
-            "mutable-boundary"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "it could detect microorganisms the doctor can’t identify from the culture"
       ],
       "pos": {
-        "x": 2518,
-        "y": 334.75
+        "x": 247,
+        "y": 1359
       }
     },
     {
-      "id": "succession-observation",
-      "name": "Proposition",
-      "unitId": "b15",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
+      "name": "Invariant",
+      "category": "Transformational",
+      "template": "Throughout every permitted transformation of (), () continues to hold.",
+      "unitId": "b38",
+      "id": "to--r036",
+      "slots": [
+        "Fufei’s return to ordinary life",
+        "the claim that the novel odor persists"
+      ],
+      "pos": {
+        "x": 493,
+        "y": 840
+      }
+    },
+    {
+      "name": "Structure",
+      "category": "Relational",
+      "template": "A () consists of the following elements: ().",
+      "unitId": "b13",
+      "id": "to--r037",
       "slots": [
         {
           "refs": [
-            "phrase-11"
+            "to--e008"
           ],
           "segments": [
-            "after surgery, some ",
-            " survive in the reconfigured environment, others disappear and new inhabitants establish an ecology particular to the organ"
+            "city's ",
+            ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
-        }
+        },
+        "genetic material from unidentified remains, gathered to establish how many people had died and if possible who they were"
       ],
       "pos": {
-        "x": 2838,
-        "y": 221.5
+        "x": 893,
+        "y": 896
       }
     },
     {
       "name": "Relation",
       "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "behaviour",
+      "template": "() stands in the relation () to ().",
       "unitId": "b10",
+      "id": "to--r038",
       "slots": [
-        "the way the same bacteria behave",
-        "dependence",
-        "what other bacteria they live with"
+        "several strains in Fufei's sample",
+        "of genetic near-identity",
+        "ones found in a vaginal sample from one of those bodies"
       ],
       "pos": {
-        "x": 3436,
-        "y": 3584
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "recall",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-12",
-            "phrase-15",
-            "phrase-10",
-            "phrase-14"
-          ],
-          "segments": [
-            "when ",
-            " asks whether ",
-            " has been intimate with anyone who has undergone ",
-            ", a dormant sound crystallizes into an image of ",
-            ". Fufei knows only her first name. With her permission, the doctor can send them the sequencing results"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3144,
-        "y": 0
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "delta",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-15",
-            "phrase-18",
-            "phrase-14"
-          ],
-          "segments": [
-            "",
-            " walks toward the ",
-            " with the identification officer Sinann. She explains that she and ",
-            " spent only one night together; Yuhwa’s profile was still there, but it said “last seen a long time ago”"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 612,
-        "y": 2908
-      }
-    },
-    {
-      "name": "Negation",
-      "category": "Propositional",
-      "template": "It is not the case that (). Locating Yuhwa’s former apartment might help find someone who knew her.",
-      "id": "location",
-      "unitId": "b16",
-      "slots": [
-        {
-          "refs": [
-            "phrase-5"
-          ],
-          "segments": [
-            "the point at which the person entered the water can be inferred from where ",
-            " was found"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2824,
-        "y": 3584
-      }
-    },
-    {
-      "id": "local-lake-flow",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "lake"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "flow"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 626,
-        "y": 3822.75
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "lake",
-      "unitId": "b37",
-      "slots": [
-        "part of a narrow strip of land is washed away during the flood",
-        {
-          "refs": [
-            "phrase-2"
-          ],
-          "segments": [
-            "a crescent-shaped lake once separated from ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-2"
-          ],
-          "segments": [
-            "the lake now connected to ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 946,
-        "y": 3584
+        "x": 649,
+        "y": 410
       }
     },
     {
       "name": "Disjunction",
       "category": "Propositional",
-      "template": "Depending on water levels, at least one of the following holds: () or ().",
-      "id": "flow",
+      "template": "At least one of () or () holds.",
       "unitId": "b18",
+      "id": "to--r039",
+      "slots": [
+        "the explanation of related strains through maternal inheritance",
+        "the explanation through intimacy"
+      ],
+      "pos": {
+        "x": 1003,
+        "y": 499
+      }
+    },
+    {
+      "name": "Counterexample",
+      "category": "Epistemological",
+      "template": "There exists a () for which the assertion () fails.",
+      "unitId": "b29",
+      "id": "to--r040",
       "slots": [
         {
           "refs": [
-            "phrase-3",
-            "phrase-2"
+            "to--e001"
           ],
           "segments": [
-            "",
-            " drains into ",
-            ""
+            "case of ",
+            "'s culture"
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        {
-          "refs": [
-            "phrase-2",
-            "phrase-3"
-          ],
-          "segments": [
-            "",
-            " drains into ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "that the combination of bacteria often encountered in vaginas lined with skin determines whether someone is trans"
       ],
       "pos": {
-        "x": 946,
-        "y": 4021
-      }
-    },
-    {
-      "name": "Conjunction",
-      "category": "Propositional",
-      "template": "Both of the following hold: (). ().",
-      "id": "lake-shame",
-      "unitId": "b17",
-      "slots": [
-        {
-          "refs": [
-            "lake-shame-observation"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "mutable-boundary"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1572,
-        "y": 0
-      }
-    },
-    {
-      "id": "lake-shame-observation",
-      "name": "Proposition",
-      "unitId": "b15",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "slots": [
-        {
-          "refs": [
-            "phrase-15",
-            "phrase-3",
-            "phrase-1"
-          ],
-          "segments": [
-            "",
-            " wonders whether ",
-            ", which still has its own name, now participates in her ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1892,
-        "y": 30.5
-      }
-    },
-    {
-      "name": "Conjunction",
-      "category": "Propositional",
-      "template": "Both of the following hold: (). ().",
-      "id": "identification",
-      "unitId": "b17",
-      "slots": [
-        {
-          "refs": [
-            "identification-observation"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "connection"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 946,
-        "y": 910
-      }
-    },
-    {
-      "id": "identification-observation",
-      "name": "Proposition",
-      "unitId": "b15",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "slots": [
-        {
-          "refs": [
-            "phrase-19",
-            "phrase-14"
-          ],
-          "segments": [
-            "the recovered ",
-            " might be ",
-            "’s, or it could also just be someone else who was close to her"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1266,
-        "y": 954
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "fish",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-15"
-          ],
-          "segments": [
-            "tiny, translucent creatures rise from the murk in jerky bursts. The fish suddenly reverses its course and dashes toward them. ",
-            " declines further updates, while remaining available to the officer if needed"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3394,
-        "y": 2908
+        "x": 1192,
+        "y": 863
       }
     },
     {
       "name": "State transition",
       "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "later",
+      "template": "Under the condition (), a state () may become a state ().",
       "unitId": "b37",
+      "id": "to--r041",
       "slots": [
-        {
-          "refs": [
-            "phrase-15"
-          ],
-          "segments": [
-            "",
-            " is spending a night with someone who has tanks of tropical fish at home, years later"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-18"
-          ],
-          "segments": [
-            "the memory of the unnamed creatures at the ",
-            " remaining unrecognized"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "recognition through the contents of a jar of rather green water"
+        "that surgery changes the environment of microorganisms on the organ's surface",
+        "of the ecology before surgery",
+        "of an ecology quite specific to that newly formed organ"
       ],
       "pos": {
-        "x": 1238,
-        "y": 2908
+        "x": 1246,
+        "y": 0
       }
     },
     {
-      "name": "Constant",
-      "category": "Ontological",
-      "template": "There is a particular kind of thing, (), called ().",
-      "id": "daphnia",
-      "unitId": "b3",
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r042",
       "slots": [
-        "the tiny organisms raised as fish food",
-        {
-          "refs": [
-            "phrase-13"
-          ],
-          "segments": [
-            "",
-            ", or water fleas"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "the microorganisms on the organ’s surface",
+        "some survive; some disappear. Others arrive from elsewhere"
       ],
       "pos": {
-        "x": 0,
-        "y": 4395
-      }
-    },
-    {
-      "id": "local-dormancy-hatch",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "dormancy"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "hatch"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2184,
-        "y": 2061
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "dormancy",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-13",
-            "phrase-7"
-          ],
-          "segments": [
-            "",
-            " can produce resting eggs that last long after the adults have died; they can remain viable in ",
-            " for decades or even centuries"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2504,
-        "y": 1908
+        "x": 1533,
+        "y": 47
       }
     },
     {
       "name": "Relation",
       "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "hatch",
+      "template": "() stands in the relation () to ().",
       "unitId": "b10",
+      "id": "to--r043",
+      "slots": [
+        "the behavior of the same bacteria",
+        "of dependence",
+        "what other bacteria they live with"
+      ],
+      "pos": {
+        "x": 1820,
+        "y": 177
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r044",
+      "slots": [
+        "the doctor's question about sex with someone who has had a vaginoplasty",
+        "a sound that had been dormant in Fufei's mind since that night crystallized into a distinct image"
+      ],
+      "pos": {
+        "x": 2105,
+        "y": 231
+      }
+    },
+    {
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
+      "unitId": "b26",
+      "id": "to--r045",
       "slots": [
         {
           "refs": [
-            "phrase-13"
+            "to--e003"
           ],
           "segments": [
-            "the hatching of ",
-            " eggs"
+            "the remains belong to ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "reference": "the possible identity of the body",
+      "pos": {
+        "x": 1807,
+        "y": 1198
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "to--r046",
+      "slots": [
+        {
+          "refs": [
+            "to--e008"
+          ],
+          "segments": [
+            "the ",
+            ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "dependence",
+        "of further inquiry",
+        "the restoration department"
+      ],
+      "pos": {
+        "x": 1792,
+        "y": 873
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r047",
+      "slots": [
+        "Sinann",
         {
           "refs": [
-            "phrase-7"
+            "to--e001"
           ],
           "segments": [
-            "species and environmental disturbance. Stirring ",
-            " can suffice in some cases, though most of the ones buried at the bottom may never hatch"
+            "she will guide ",
+            " through the identification process"
           ],
           "text": "",
           "textAt": 0,
@@ -1675,36 +1070,77 @@
         }
       ],
       "pos": {
-        "x": 2504,
-        "y": 2210
+        "x": 1804,
+        "y": 563
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "unitId": "b16",
+      "id": "to--r048",
+      "slots": [
+        {
+          "refs": [
+            "to--r045"
+          ],
+          "segments": [
+            "a connection in microbial strains suffices to establish ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 2387,
+        "y": 646
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r049",
+      "slots": [
+        {
+          "refs": [
+            "to--e001",
+            "to--e003"
+          ],
+          "segments": [
+            "",
+            "'s encounter with ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the one meeting afforded a limited account of the person the department seeks to identify"
+      ],
+      "pos": {
+        "x": 2572,
+        "y": 1206
       }
     },
     {
       "name": "State transition",
       "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to (). Fufei still does not know what the department’s silence means.",
-      "id": "city",
+      "template": "Under the condition (), a state () may become a state ().",
       "unitId": "b37",
-      "slots": [
-        "flooding becomes an almost annual event",
-        "earlier everyday arrangements in the metropolis",
-        "a habit of keeping a pair of dry socks in her toolbox and checking which bridges are open before suggesting a time to meet someone on the other side of the river"
-      ],
-      "pos": {
-        "x": 626,
-        "y": 4395
-      }
-    },
-    {
-      "id": "local-final-footprints",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
+      "id": "to--r050",
       "slots": [
         {
           "refs": [
-            "final"
+            "to--e006"
+          ],
+          "segments": [
+            "that a part of the narrow strip of land was washed away during the ",
+            ""
           ],
           "text": "",
           "textAt": 0,
@@ -1712,34 +1148,79 @@
         },
         {
           "refs": [
-            "footprints"
+            "to--e002"
+          ],
+          "segments": [
+            "in which the crescent-shaped lake was separated from ",
+            ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
-        }
+        },
+        "in which water goes through the channel in either direction"
       ],
       "pos": {
-        "x": 0,
-        "y": 3709.25
+        "x": 2632,
+        "y": 1594
       }
     },
     {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "final",
-      "unitId": "b15",
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "to--r051",
+      "slots": [
+        "the direction of flow through the channel",
+        "of dependence",
+        "the water level"
+      ],
+      "pos": {
+        "x": 3214,
+        "y": 1993
+      }
+    },
+    {
+      "name": "Invariant",
+      "category": "Transformational",
+      "template": "Throughout every permitted transformation of (), () continues to hold.",
+      "unitId": "b38",
+      "id": "to--r052",
       "slots": [
         {
           "refs": [
-            "phrase-15",
-            "phrase-2"
+            "to--e002"
           ],
           "segments": [
-            "",
-            " is still ashamed of ",
-            ". She had nearly drowned in the very idea of it several times"
+            "the boundary between the lake and ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the claim that the lake still has a name of its own, as far as Sinann knows"
+      ],
+      "pos": {
+        "x": 2618,
+        "y": 2087
+      }
+    },
+    {
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
+      "unitId": "b26",
+      "id": "to--r053",
+      "slots": [
+        {
+          "refs": [
+            "to--e004"
+          ],
+          "segments": [
+            "the lake, too, has become part of the ",
+            ""
           ],
           "text": "",
           "textAt": 0,
@@ -1747,300 +1228,376 @@
         }
       ],
       "pos": {
-        "x": 320,
-        "y": 3584
+        "x": 2919,
+        "y": 1920
+      }
+    },
+    {
+      "name": "Disjunction",
+      "category": "Propositional",
+      "template": "At least one of () or () holds.",
+      "unitId": "b18",
+      "id": "to--r054",
+      "slots": [
+        {
+          "refs": [
+            "to--e003"
+          ],
+          "segments": [
+            "the hypothesis that the strains connect the remains to ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the hypothesis that they connect the remains to someone else who was close to her"
+      ],
+      "pos": {
+        "x": 2568,
+        "y": 2484
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r055",
+      "slots": [
+        "the shallow water at the mouth of the channel",
+        "tiny, translucent creatures rise from the murk in jerky bursts, and a fish eats some of them"
+      ],
+      "pos": {
+        "x": 2512,
+        "y": 2886
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r056",
+      "slots": [
+        {
+          "refs": [
+            "to--e001"
+          ],
+          "segments": [
+            "",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "she asks Sinann to let her know if anything is needed from her"
+      ],
+      "pos": {
+        "x": 2194,
+        "y": 2651
+      }
+    },
+    {
+      "name": "Term",
+      "category": "Ontological",
+      "template": "() is an instance of ().",
+      "unitId": "b1",
+      "id": "to--r057",
+      "slots": [
+        "the tiny creatures whose movements she recognizes years later",
+        {
+          "refs": [
+            "to--e009"
+          ],
+          "segments": [
+            "the genus ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 2205,
+        "y": 2968
       }
     },
     {
       "name": "Constructor",
       "category": "Transformational",
       "template": "From (), a () can be constructed.",
-      "id": "footprints",
       "unitId": "b33",
+      "id": "to--r058",
       "slots": [
         {
           "refs": [
-            "phrase-15"
+            "to--e009"
           ],
           "segments": [
             "",
-            "’s footprints in the marshy plain, as water soon wells up in every footprint"
+            " under unfavorable conditions"
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "row of little puddles"
+        "resting egg that lasts long after the adults have died"
       ],
       "pos": {
-        "x": 320,
-        "y": 3886
+        "x": 1887,
+        "y": 3084
       }
     },
     {
-      "name": "Proposition",
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "to--r059",
+      "slots": [
+        "the hatching of the resting eggs",
+        "of dependence",
+        "the species and whether the eggs are stirred up from the sediment"
+      ],
+      "pos": {
+        "x": 1236,
+        "y": 3079
+      }
+    },
+    {
+      "name": "Negation",
       "category": "Propositional",
-      "template": "The proposition that ().",
-      "id": "mutable-boundary",
-      "unitId": "b15",
+      "template": "It is not the case that ().",
+      "unitId": "b16",
+      "id": "to--r060",
       "slots": [
-        "a change in a boundary can alter the relations among the things it joins or separates"
+        "most of the eggs buried at the bottom necessarily hatch"
       ],
       "pos": {
-        "x": 2838,
-        "y": 534.5
+        "x": 934,
+        "y": 2970
       }
     },
     {
-      "id": "phrase-1",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "unitId": "b16",
+      "id": "to--r061",
       "slots": [
-        "shame toward the river"
+        {
+          "refs": [
+            "to--r045"
+          ],
+          "segments": [
+            "Fufei knows what the silence of the restoration department means for ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
       ],
       "pos": {
-        "x": 1266,
-        "y": 449
+        "x": 1262,
+        "y": 2403
       }
     },
     {
-      "id": "phrase-2",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
+      "name": "Invariant",
+      "category": "Transformational",
+      "template": "Throughout every permitted transformation of (), () continues to hold.",
+      "unitId": "b38",
+      "id": "to--r062",
       "slots": [
-        "the river"
+        {
+          "refs": [
+            "to--e002"
+          ],
+          "segments": [
+            "Fufei’s relations with ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the claim that she is ashamed of it"
       ],
       "pos": {
-        "x": 320,
-        "y": 175.5
+        "x": 944,
+        "y": 2353
       }
     },
     {
-      "id": "phrase-3",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "to--r063",
       "slots": [
-        "the lake"
+        {
+          "refs": [
+            "to--e001"
+          ],
+          "segments": [
+            "",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "she has gotten into the habit of keeping a pair of dry socks in her toolbox and checking which bridges are open"
       ],
       "pos": {
-        "x": 1266,
-        "y": 4135
+        "x": 1229,
+        "y": 2700
       }
     },
     {
-      "id": "phrase-5",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "unitId": "b37",
+      "id": "to--r064",
       "slots": [
-        "the body"
+        "that she walks further into the marshy plain than usual",
+        "of footprints in the ground",
+        "in which water wells up in every footprint, becoming a row of little puddles"
       ],
       "pos": {
-        "x": 2518,
-        "y": 3903
+        "x": 643,
+        "y": 2802
       }
     },
     {
-      "id": "phrase-6",
-      "unitId": "b39",
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
-      "slots": [
-        "her body"
-      ],
-      "pos": {
-        "x": 3130,
-        "y": 2014
-      }
-    },
-    {
-      "id": "phrase-7",
       "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "sediment"
-      ],
-      "pos": {
-        "x": 1266,
-        "y": 2095.5
-      }
-    },
-    {
-      "id": "phrase-8",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "brown line"
-      ],
-      "pos": {
-        "x": 640,
-        "y": 2100
-      }
-    },
-    {
-      "id": "phrase-9",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "bathroom"
-      ],
-      "pos": {
-        "x": 3144,
-        "y": 1068.5
-      }
-    },
-    {
-      "id": "phrase-10",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "vaginoplasty"
-      ],
-      "pos": {
-        "x": 2838,
-        "y": 101.5
-      }
-    },
-    {
-      "id": "phrase-11",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "microorganisms"
-      ],
-      "pos": {
-        "x": 3770,
-        "y": 120
-      }
-    },
-    {
-      "id": "phrase-12",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "the doctor"
-      ],
-      "pos": {
-        "x": 640,
-        "y": 1044.5
-      }
-    },
-    {
-      "id": "phrase-13",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "Daphnia"
-      ],
-      "pos": {
-        "x": 320,
-        "y": 4484.5
-      }
-    },
-    {
-      "id": "phrase-14",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "Yuhwa"
-      ],
-      "pos": {
-        "x": 1266,
-        "y": 605
-      }
-    },
-    {
-      "id": "phrase-15",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
+      "id": "to--e001",
       "slots": [
         "Fufei"
       ],
       "pos": {
-        "x": 320,
-        "y": 55.5
+        "x": 2873,
+        "y": 1441
       }
     },
     {
-      "id": "phrase-16",
-      "unitId": "b39",
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
+      "unitId": "b39",
+      "id": "to--e002",
       "slots": [
-        "watergrass"
+        "the river"
       ],
       "pos": {
-        "x": 2518,
-        "y": 1002
+        "x": 2916,
+        "y": 1739
       }
     },
     {
-      "id": "phrase-17",
-      "unitId": "b39",
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
+      "unitId": "b39",
+      "id": "to--e003",
       "slots": [
-        "carp"
+        "Yuhwa"
       ],
       "pos": {
-        "x": 2518,
-        "y": 1122
+        "x": 2948,
+        "y": 1596
       }
     },
     {
-      "id": "phrase-18",
-      "unitId": "b39",
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
+      "unitId": "b39",
+      "id": "to--e004",
       "slots": [
-        "delta"
+        "shame"
       ],
       "pos": {
-        "x": 932,
-        "y": 3052
+        "x": 2728,
+        "y": 1026
       }
     },
     {
-      "id": "phrase-19",
-      "unitId": "b39",
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
+      "unitId": "b39",
+      "id": "to--e005",
       "slots": [
         "body"
       ],
       "pos": {
-        "x": 1266,
-        "y": 744
+        "x": 338,
+        "y": 2492
+      }
+    },
+    {
+      "name": "Expression",
+      "category": "Ontological",
+      "template": "()",
+      "unitId": "b39",
+      "id": "to--e006",
+      "slots": [
+        "flood"
+      ],
+      "pos": {
+        "x": 2868,
+        "y": 1304
+      }
+    },
+    {
+      "name": "Expression",
+      "category": "Ontological",
+      "template": "()",
+      "unitId": "b39",
+      "id": "to--e007",
+      "slots": [
+        "metagenomic sequencing"
+      ],
+      "pos": {
+        "x": 0,
+        "y": 1741
+      }
+    },
+    {
+      "name": "Expression",
+      "category": "Ontological",
+      "template": "()",
+      "unitId": "b39",
+      "id": "to--e008",
+      "slots": [
+        "databank"
+      ],
+      "pos": {
+        "x": 935,
+        "y": 328
+      }
+    },
+    {
+      "name": "Expression",
+      "category": "Ontological",
+      "template": "()",
+      "unitId": "b39",
+      "id": "to--e009",
+      "slots": [
+        "Daphnia"
+      ],
+      "pos": {
+        "x": 2262,
+        "y": 3271
       }
     }
   ],

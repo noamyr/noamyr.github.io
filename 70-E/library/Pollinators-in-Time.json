@@ -4,383 +4,98 @@
   "custom": [],
   "roots": [
     {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "discovery",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-14",
-            "phrase-19"
-          ],
-          "segments": [
-            "the ",
-            " door of ",
-            "’s communal dwelling has a lock, but it was left open. The patches of vegetation vary in size and shape but come in a conspicuously limited set of colors, reminding them of a polyester carpet woven with several shades of green thread, at most five"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 0,
-        "y": 0
-      }
-    },
-    {
-      "name": "Term",
-      "category": "Ontological",
-      "template": "() is an instance of ().",
-      "id": "buds",
-      "unitId": "b1",
-      "slots": [
-        "a cluster of buds with a quaint pinkish undertone showing through their somewhat translucent and glaucous outer layers",
-        {
-          "refs": [
-            "phrase-19"
-          ],
-          "segments": [
-            "botanical forms unprecedented in ",
-            "’s experience; every step toward them is a different phase in the oscillation between caution and interest"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3728,
-        "y": 0
-      }
-    },
-    {
-      "id": "local-credit-exemption",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "credit"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "exemption"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 612,
-        "y": 2069
-      }
-    },
-    {
-      "name": "Dependent type",
-      "category": "Ontological",
-      "template": "The kind of remuneration available for () depends upon ().",
-      "id": "credit",
-      "unitId": "b7",
-      "slots": [
-        "a plant-bounty claim",
-        {
-          "refs": [
-            "phrase-1"
-          ],
-          "segments": [
-            "a living botanical specimen being absent from ",
-            " and eligible for remuneration after verification"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 932,
-        "y": 1854
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state may change from () to (). Dijiang hopes to obtain that freedom.",
-      "id": "exemption",
-      "unitId": "b37",
-      "slots": [
-        "sufficient biodiversity credits are earned",
-        "mandatory restoration labor",
-        {
-          "refs": [
-            "phrase-20"
-          ],
-          "segments": [
-            "relative freedom to seek forgotten species, as ",
-            " does"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 932,
-        "y": 2220
-      }
-    },
-    {
-      "name": "Structure",
+      "name": "Predicate",
       "category": "Relational",
-      "template": "The structure of () includes the following elements: (). Shennong has several copies.",
-      "id": "encyclopedia",
-      "unitId": "b13",
-      "slots": [
-        "one large sheet of paper folded into five parts and titled “The Encyclopedia of All Observed Plants”",
-        {
-          "refs": [
-            "phrase-1"
-          ],
-          "segments": [
-            "all the names on ",
-            " and illustrations, none of which were even remotely similar to the bizarre buds"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1558,
-        "y": 1854
-      }
-    },
-    {
-      "id": "local-naming-name-limit",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "pol-r001",
       "slots": [
         {
           "refs": [
-            "naming"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "name-limit"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 0,
-        "y": 990.5
-      }
-    },
-    {
-      "name": "Structure",
-      "category": "Relational",
-      "template": "A () consists of the following elements: ().",
-      "id": "naming",
-      "unitId": "b13",
-      "slots": [
-        "specimen report",
-        {
-          "refs": [
-            "phrase-19"
-          ],
-          "segments": [
-            "photographic or other proof, location, and the name of the specimen which ",
-            " cannot yet supply"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 320,
-        "y": 850
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "name-limit",
-      "unitId": "b10",
-      "slots": [
-        {
-          "refs": [
-            "phrase-19",
-            "phrase-21"
+            "pol-e001"
           ],
           "segments": [
             "",
-            "’s search for an unobserved ",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "dependence",
-        "the nouns to describe the buds and adjectives for that unprecedented color"
+        "every step toward the green droplets was a different phase in the oscillation between caution and interest"
       ],
       "pos": {
-        "x": 320,
-        "y": 1139
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "shennong",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-20",
-            "phrase-19",
-            "phrase-21"
-          ],
-          "segments": [
-            "",
-            " promises not to register ",
-            "’s find herself. She offers ways to identify it and tells them they may need to treat the ",
-            " with a lot of care"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3116,
-        "y": 0
-      }
-    },
-    {
-      "name": "Dependent type",
-      "category": "Ontological",
-      "template": "The kind of genetic or spectral identification available for () depends upon ().",
-      "id": "instruments",
-      "unitId": "b7",
-      "slots": [
-        "the investigation of unfamiliar plants",
-        "a genetic scanner from the research cooperative, possibly requiring a license, or spectral reference libraries mostly in the private sector and a spectrometer"
-      ],
-      "pos": {
-        "x": 946,
-        "y": 2712
+        "x": 1494,
+        "y": 1562
       }
     },
     {
       "name": "Structure",
       "category": "Relational",
-      "template": "The structure of () includes the following elements: ().",
-      "id": "open-app",
+      "template": "A () consists of the following elements: ().",
       "unitId": "b13",
+      "id": "pol-r002",
       "slots": [
-        "the free, open-source identification app",
-        "photographs matched to observations collected by its users, with the archive scattered across their devices and precision that cannot be guaranteed"
+        "plant unfamiliar to Dijiang",
+        "a few narrow leaves, a slender hairless stem and buds with a quaint pinkish undertone"
       ],
       "pos": {
-        "x": 1252,
-        "y": 2712
+        "x": 1395,
+        "y": 2598
       }
     },
     {
-      "id": "local-report-weather",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
+      "name": "Dependent type",
+      "category": "Ontological",
+      "template": "The kind of thing available for () depends upon ().",
+      "unitId": "b7",
+      "id": "pol-r003",
       "slots": [
         {
           "refs": [
-            "report"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "weather"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 946,
-        "y": 1170
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "report",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-19",
-            "phrase-21"
+            "pol-e002"
           ],
           "segments": [
             "",
-            " downloads the app and photographs the ",
-            " repeatedly from different angles"
+            ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "an unnamed botanical encounter",
-        "a sufficiently confident identification"
+        "whether the specimen is a living botanical specimen not on the regional negative list, and whether it is verified"
       ],
       "pos": {
-        "x": 1266,
-        "y": 850
+        "x": 1209,
+        "y": 1283
       }
     },
     {
-      "name": "Relation",
+      "name": "Predicate",
       "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "weather",
-      "unitId": "b10",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "pol-r004",
       "slots": [
-        "activation of the camera",
-        "necessity of the latter for the former",
         {
           "refs": [
-            "phrase-4"
+            "pol-e003"
           ],
           "segments": [
-            "a spoken ",
-            " of at least thirty seconds, although the relevance of fog to naming is obscure"
+            "",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "pol-e004"
+          ],
+          "segments": [
+            "she was mostly exempt from mandatory ",
+            " thanks to biodiversity credits earned through plant bounty"
           ],
           "text": "",
           "textAt": 0,
@@ -388,76 +103,207 @@
         }
       ],
       "pos": {
-        "x": 1266,
-        "y": 1372
+        "x": 882,
+        "y": 898
       }
     },
     {
-      "name": "Constant",
-      "category": "Ontological",
-      "template": "There is a particular kind of thing, (), called ().",
-      "id": "taxon",
-      "unitId": "b3",
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "unitId": "b25",
+      "id": "pol-r005",
       "slots": [
+        "plant bounty",
         {
           "refs": [
-            "phrase-21"
+            "pol-e002"
           ],
           "segments": [
-            "the ",
-            " identified by the app"
+            "the practice of searching for plants thought to have gone extinct in return for ",
+            ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
-        },
-        "Ophrys apifera"
+        }
       ],
-      "reference": "Ophrys apifera",
       "pos": {
-        "x": 0,
-        "y": 1854
+        "x": 1276,
+        "y": 961
+      }
+    },
+    {
+      "name": "Structure",
+      "category": "Relational",
+      "template": "A () consists of the following elements: ().",
+      "unitId": "b13",
+      "id": "pol-r006",
+      "slots": [
+        "leaflet titled The Encyclopedia of All Observed Plants",
+        "names and illustrations of plants on the list"
+      ],
+      "pos": {
+        "x": 1813,
+        "y": 348
       }
     },
     {
       "name": "Negation",
       "category": "Propositional",
-      "template": "It is not the case that (). The plant must remain alive until physical inspection, and photographic proof must be renewed daily while the inspection remains in the foreseeable future.",
-      "id": "verification",
+      "template": "It is not the case that ().",
       "unitId": "b16",
+      "id": "pol-r007",
+      "slots": [
+        "any of its illustrations are even remotely similar to the bizarre buds"
+      ],
+      "pos": {
+        "x": 1490,
+        "y": 1878
+      }
+    },
+    {
+      "name": "Structure",
+      "category": "Relational",
+      "template": "A () consists of the following elements: ().",
+      "unitId": "b13",
+      "id": "pol-r008",
+      "slots": [
+        "reporting form",
+        "photographic or other proof, location, and the name of the specimen"
+      ],
+      "pos": {
+        "x": 1696,
+        "y": 2602
+      }
+    },
+    {
+      "name": "Counterexample",
+      "category": "Epistemological",
+      "template": "There exists a () for which the assertion () fails.",
+      "unitId": "b29",
+      "id": "pol-r009",
+      "slots": [
+        "case of the unfamiliar plant",
+        "that the name of any observable specimen is available in The Encyclopedia of All Observed Plants"
+      ],
+      "pos": {
+        "x": 2286,
+        "y": 2279
+      }
+    },
+    {
+      "name": "Dependent type",
+      "category": "Ontological",
+      "template": "The kind of thing available for () depends upon ().",
+      "unitId": "b7",
+      "id": "pol-r010",
+      "slots": [
+        "identification with a genetic scanner",
+        "a license and access to the research cooperative"
+      ],
+      "pos": {
+        "x": 794,
+        "y": 2692
+      }
+    },
+    {
+      "name": "Dependent type",
+      "category": "Ontological",
+      "template": "The kind of thing available for () depends upon ().",
+      "unitId": "b7",
+      "id": "pol-r011",
+      "slots": [
+        "identification with spectral reference libraries",
+        "a spectrometer and access to the private sector"
+      ],
+      "pos": {
+        "x": 334,
+        "y": 2351
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "pol-r012",
       "slots": [
         {
           "refs": [
-            "phrase-7"
+            "pol-e001"
           ],
           "segments": [
-            "submission constitutes ",
-            " or approved remuneration"
+            "",
+            ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
-        }
+        },
+        "they cannot afford anything propertarian"
       ],
       "pos": {
-        "x": 1558,
-        "y": 2712
+        "x": 1024,
+        "y": 2056
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "unitId": "b25",
+      "id": "pol-r013",
+      "slots": [
+        "the archive",
+        "observations collected by users of a free, open-source app, scattered across their devices"
+      ],
+      "reference": "archive",
+      "pos": {
+        "x": 1025,
+        "y": 1757
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "pol-r014",
+      "slots": [
+        {
+          "refs": [
+            "pol-e003"
+          ],
+          "segments": [
+            "",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "she promises not to register the plant herself, although she has not seen it"
+      ],
+      "pos": {
+        "x": 911,
+        "y": 1439
       }
     },
     {
       "name": "Hypothesis",
       "category": "Epistemological",
       "template": "Suppose that ().",
-      "id": "archive",
       "unitId": "b26",
+      "id": "pol-r015",
       "slots": [
         {
           "refs": [
-            "phrase-20"
+            "pol-e004"
           ],
           "segments": [
-            "the latest archival observation is at least half a millennium old, according to ",
-            "'s interpretation of its vague timestamp"
+            "the claim could get Dijiang out of ",
+            " for some time"
           ],
           "text": "",
           "textAt": 0,
@@ -465,65 +311,68 @@
         }
       ],
       "pos": {
-        "x": 1864,
-        "y": 1854
+        "x": 603,
+        "y": 1437
       }
     },
     {
-      "id": "local-archive-record-reciprocity",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "archive-record"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "reciprocity"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2184,
-        "y": 2890.75
-      }
-    },
-    {
-      "name": "Structure",
+      "name": "Relation",
       "category": "Relational",
-      "template": "A () consists of the following elements: ().",
-      "id": "archive-record",
-      "unitId": "b13",
+      "template": "() stands in the relation () to ().",
+      "unitId": "b10",
+      "id": "pol-r016",
+      "slots": [
+        "the speed of the app's download",
+        "of dependence",
+        "the amount of sun that week"
+      ],
+      "pos": {
+        "x": 306,
+        "y": 572
+      }
+    },
+    {
+      "name": "Function",
+      "category": "Relational",
+      "template": "Given (), produce ().",
+      "unitId": "b8",
+      "id": "pol-r017",
       "slots": [
         {
           "refs": [
-            "phrase-5"
+            "pol-r013"
           ],
           "segments": [
-            "record in ",
+            "photographs of the specimen and observations in the ",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
+        "a sufficiently confident taxonomic match, if one is available"
+      ],
+      "pos": {
+        "x": 589,
+        "y": 1018
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "unitId": "b37",
+      "id": "pol-r018",
+      "slots": [
+        "that Dijiang photographs the plant from different directions and distances",
+        "of identifications no more specific than plants and monocots",
         {
           "refs": [
-            "phrase-7"
+            "pol-e005"
           ],
           "segments": [
-            "an image, a timestamp, a location, and a recorded ",
-            " statement"
+            "of a sufficiently confident match, ",
+            ""
           ],
           "text": "",
           "textAt": 0,
@@ -531,20 +380,190 @@
         }
       ],
       "pos": {
-        "x": 2504,
-        "y": 2712
+        "x": 1174,
+        "y": 430
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "unitId": "b16",
+      "id": "pol-r019",
+      "slots": [
+        {
+          "refs": [
+            "pol-e002"
+          ],
+          "segments": [
+            "submission constitutes verification or approval for ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 883,
+        "y": 533
+      }
+    },
+    {
+      "name": "Implication",
+      "category": "Propositional",
+      "template": "Whenever () holds, () must also hold.",
+      "unitId": "b19",
+      "id": "pol-r020",
+      "slots": [
+        {
+          "refs": [
+            "pol-e002"
+          ],
+          "segments": [
+            "the requirement for ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the requirement that the specimen remain alive until physical inspection and updated photographic proof be submitted every 24 hours"
+      ],
+      "pos": {
+        "x": 1477,
+        "y": 522
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "pol-r021",
+      "slots": [
+        {
+          "refs": [
+            "pol-e003"
+          ],
+          "segments": [
+            "",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "if the app was able to identify it with a baseline level of confidence, it means the data exists"
+      ],
+      "pos": {
+        "x": 1574,
+        "y": 997
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "pol-r022",
+      "slots": [
+        "the timestamp “a long time ago”",
+        "it’s too far in the past for the date to be clear"
+      ],
+      "pos": {
+        "x": 2459,
+        "y": 941
+      }
+    },
+    {
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
+      "unitId": "b26",
+      "id": "pol-r023",
+      "slots": [
+        {
+          "refs": [
+            "pol-e005"
+          ],
+          "segments": [
+            "",
+            " has not been observed for at least half a millennium"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 1794,
+        "y": 1419
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "pol-r024",
+      "slots": [
+        {
+          "refs": [
+            "pol-e001"
+          ],
+          "segments": [
+            "",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "they go up every morning before work to prove that the plant is not dead"
+      ],
+      "pos": {
+        "x": 2082,
+        "y": 1505
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "unitId": "b37",
+      "id": "pol-r025",
+      "slots": [
+        {
+          "refs": [
+            "pol-e005"
+          ],
+          "segments": [
+            "that the lowest bud of ",
+            " opens"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of an unfamiliar bud",
+        "in which Dijiang sees an actual flower for the first time"
+      ],
+      "pos": {
+        "x": 1800,
+        "y": 1825
       }
     },
     {
       "name": "Relation",
       "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "reciprocity",
+      "template": "() stands in the relation () to ().",
       "unitId": "b10",
+      "id": "pol-r026",
       "slots": [
         {
           "refs": [
-            "phrase-3"
+            "pol-r013"
           ],
           "segments": [
             "access to the ",
@@ -554,78 +573,43 @@
           "textAt": 0,
           "join": "and"
         },
-        "dependence",
+        "of reciprocity",
         "an additional contribution to it"
       ],
       "pos": {
-        "x": 2504,
-        "y": 3050
+        "x": 1629,
+        "y": 2279
       }
     },
     {
-      "name": "Function",
-      "category": "Relational",
-      "template": "Given (), Dijiang produces ().",
-      "id": "contribution",
-      "unitId": "b8",
+      "name": "Counterexample",
+      "category": "Epistemological",
+      "template": "There exists a () for which the assertion () fails.",
+      "unitId": "b29",
+      "id": "pol-r027",
       "slots": [
-        {
-          "refs": [
-            "phrase-4",
-            "phrase-22"
-          ],
-          "segments": [
-            "a spoken ",
-            " and a ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "an observation that others may later consult"
+        "case of the messy communal dwelling",
+        "that a cooperative system needs a tidy interface to work"
       ],
       "pos": {
-        "x": 1892,
-        "y": 850
+        "x": 1438,
+        "y": 2942
       }
     },
     {
       "name": "Term",
       "category": "Ontological",
-      "template": "() is an instance of (). They reopen the app.",
-      "id": "first-flower",
+      "template": "() is an instance of ().",
       "unitId": "b1",
+      "id": "pol-r028",
       "slots": [
-        "the lowest bud opening",
         {
           "refs": [
-            "phrase-19"
+            "pol-e005"
           ],
           "segments": [
-            "the first actual flower ",
-            " has seen, rather than an ornamental motif"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1544,
-        "y": 3536
-      }
-    },
-    {
-      "id": "local-mimicry-bee",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "mimicry"
+            "the newly appeared part of ",
+            ", according to the app"
           ],
           "text": "",
           "textAt": 0,
@@ -633,69 +617,11 @@
         },
         {
           "refs": [
-            "bee"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3464,
-        "y": 1085.25
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "mimicry",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-19",
-            "phrase-21"
+            "pol-e006"
           ],
           "segments": [
             "",
-            " scans the flower rather than the whole ",
             ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "taxon"
-          ],
-          "segments": [
-            "the app’s identification of ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "a sufficiently confident match to a different taxon"
-      ],
-      "pos": {
-        "x": 3784,
-        "y": 850
-      }
-    },
-    {
-      "name": "Constant",
-      "category": "Ontological",
-      "template": "There is a particular kind of thing, (), called ().",
-      "id": "bee",
-      "unitId": "b3",
-      "slots": [
-        "a genus of solitary bees, formerly distributed across temperate and Mediterranean regions",
-        {
-          "refs": [
-            "phrase-10"
           ],
           "text": "",
           "textAt": 0,
@@ -703,867 +629,118 @@
         }
       ],
       "pos": {
-        "x": 3784,
-        "y": 1315
+        "x": 1329,
+        "y": 2121
       }
     },
     {
-      "id": "local-resemblance-misclassification",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "resemblance"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "misclassification"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2518,
-        "y": 1074.25
-      }
-    },
-    {
-      "name": "Relation",
+      "name": "Structure",
       "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "resemblance",
-      "unitId": "b10",
+      "template": "A () consists of the following elements: ().",
+      "unitId": "b13",
+      "id": "pol-r029",
       "slots": [
         {
           "refs": [
-            "taxon"
+            "pol-e006"
           ],
           "segments": [
-            "the flower of ",
+            "taxonomic record of ",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "close resemblance",
-        "the general silhouette, coloration, and texture of a bee, although none of its parts correspond exactly to the anatomy of an insect"
+        "solitary bees, nests provisioned with pollen, males with exceptionally long antennae"
       ],
       "pos": {
-        "x": 2838,
-        "y": 850
-      }
-    },
-    {
-      "name": "Counterexample",
-      "category": "Epistemological",
-      "template": "The following case is a counterexample to the assertion that (): (). Scanning without centering the flower retrieves Ophrys apifera.",
-      "id": "misclassification",
-      "unitId": "b29",
-      "slots": [
-        {
-          "refs": [
-            "phrase-10",
-            "phrase-22"
-          ],
-          "segments": [
-            "the label ",
-            " guarantees that a ",
-            " depicts an insect"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-12"
-          ],
-          "segments": [
-            "recent images labeled as bees depict ",
-            " instead"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2838,
-        "y": 1222
-      }
-    },
-    {
-      "id": "local-field-notes-care",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "field-notes"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "care"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3130,
-        "y": 2940.5
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "field-notes",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-16"
-          ],
-          "segments": [
-            "users appropriate mandatory weather ",
-            " devised to filter out malicious bots by comparing spoken weather reports with meteorological data"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-7"
-          ],
-          "segments": [
-            "a ",
-            " procedure"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "a repository of field notes"
-      ],
-      "pos": {
-        "x": 3450,
-        "y": 2712
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "care",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-12"
-          ],
-          "segments": [
-            "Two geographically distant speakers agree that chlorotic leaves and the opening of ",
-            " need not be cause for alarm. One cautions against watering wild plants on every visit"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3450,
-        "y": 3179
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "fragments",
-      "unitId": "b10",
-      "slots": [
-        "the intelligibility of the increasingly numerous older observations",
-        "dependence",
-        "whether familiar patterns of syntax arise after several attempts"
-      ],
-      "pos": {
-        "x": 4006,
-        "y": 3536
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "solstice",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-19",
-            "phrase-21",
-            "phrase-20"
-          ],
-          "segments": [
-            "in their solstice recording ",
-            " notes a second flower above the first, which has not closed, and thanks the unheard speakers for knowledge of a nearly extinct ",
-            "; ",
-            " later listens to it"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3422,
-        "y": 0
-      }
-    },
-    {
-      "id": "local-labor-morphology",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "labor"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "morphology"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1864,
-        "y": 238.5
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "labor",
-      "unitId": "b10",
-      "slots": [
-        {
-          "refs": [
-            "phrase-20",
-            "phrase-2"
-          ],
-          "segments": [
-            "",
-            "'s relatively solitary freedom within ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "dependence",
-        "discovering roughly one unidentified or forgotten species every quarter to earn enough credits to stay exempt"
-      ],
-      "pos": {
-        "x": 2184,
-        "y": 0
-      }
-    },
-    {
-      "name": "Counterexample",
-      "category": "Epistemological",
-      "template": "The following case is a counterexample to the assertion that (): (). Genetic scanning broadens the potential finds and credits.",
-      "id": "morphology",
-      "unitId": "b29",
-      "slots": [
-        "morphology alone provides reliable identification",
-        "even species that look almost identical can sometimes be distinguished by their DNA sequences"
-      ],
-      "pos": {
-        "x": 2184,
-        "y": 417
-      }
-    },
-    {
-      "name": "Function",
-      "category": "Relational",
-      "template": "Given (), Dijiang centers the unusual flowers; for the community archive, the resulting contribution is ().",
-      "id": "framing",
-      "unitId": "b8",
-      "slots": [
-        "a report to the Environmental Office",
-        {
-          "refs": [
-            "phrase-22",
-            "phrase-12",
-            "phrase-3"
-          ],
-          "segments": [
-            "a ",
-            " excluding the ",
-            " when contributing to the ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 306,
-        "y": 1854
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "pollination",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-19",
-            "phrase-20",
-            "phrase-9",
-            "phrase-10",
-            "phrase-16"
-          ],
-          "segments": [
-            "",
-            " and later ",
-            " hear fragments of a disagreement about the relationship between ",
-            " and ",
-            " in the increasingly ancient ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2170,
-        "y": 1854
-      }
-    },
-    {
-      "id": "local-absent-bee-ambiguity",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
-      "slots": [
-        {
-          "refs": [
-            "absent-bee"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "ambiguity"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 0,
-        "y": 3035.75
-      }
-    },
-    {
-      "name": "Conjunction",
-      "category": "Propositional",
-      "template": "Both of the following hold: (). ().",
-      "id": "absent-bee",
-      "unitId": "b17",
-      "slots": [
-        {
-          "refs": [
-            "absent-bee-observation"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "record-limit"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 320,
-        "y": 2838
-      }
-    },
-    {
-      "id": "absent-bee-observation",
-      "name": "Proposition",
-      "unitId": "b15",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "slots": [
-        {
-          "refs": [
-            "phrase-10"
-          ],
-          "segments": [
-            "several speakers worry about the disappearance of ",
-            ", yet the listeners cannot conclude from these records alone that the bees have ceased to exist"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 640,
-        "y": 2712
+        "x": 1104,
+        "y": 2434
       }
     },
     {
       "name": "Negation",
       "category": "Propositional",
       "template": "It is not the case that ().",
-      "id": "ambiguity",
       "unitId": "b16",
+      "id": "pol-r030",
       "slots": [
-        {
-          "refs": [
-            "phrase-11",
-            "phrase-12"
-          ],
-          "segments": [
-            "the available fragments establish that a particular historical bee carried ",
-            " away from the ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "there are substantial records of this genus in the meaningfully-recent period"
       ],
       "pos": {
-        "x": 320,
-        "y": 3199
+        "x": 1086,
+        "y": 2795
       }
     },
     {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "selfing",
-      "unitId": "b26",
-      "slots": [
-        {
-          "refs": [
-            "phrase-9",
-            "phrase-11",
-            "phrase-16"
-          ],
-          "segments": [
-            "",
-            " may produce seeds through ",
-            " bending inward toward its own receptive surface without bees, as some ",
-            " suggest, while the possible importance of cross-pollination remains open"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3102,
-        "y": 1854
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "mesh",
-      "unitId": "b26",
-      "slots": [
-        {
-          "refs": [
-            "phrase-12"
-          ],
-          "segments": [
-            "the covered ",
-            " might have formed capsules without insects. The surviving fragments leave both the outcome and the observers’ agreement uncertain"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 0,
-        "y": 4445
-      }
-    },
-    {
-      "name": "Definition",
-      "category": "Epistemological",
-      "template": "By (), we shall mean ().",
-      "id": "pollinate",
-      "unitId": "b25",
-      "slots": [
-        "pollination",
-        {
-          "refs": [
-            "phrase-11",
-            "phrase-20"
-          ],
-          "segments": [
-            "the transfer of ",
-            " to the female part before the plant can make seeds; ",
-            " explains that bees used to carry pollen from flower to flower"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 3700,
-        "y": 3536
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "preconception",
-      "unitId": "b26",
-      "slots": [
-        {
-          "refs": [
-            "phrase-9",
-            "phrase-10",
-            "phrase-20"
-          ],
-          "segments": [
-            "the disagreement may concern whether ",
-            " needs ",
-            " to reproduce; ",
-            " acknowledges that this reconstruction may simply echo her own preconception"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2796,
-        "y": 1854
-      }
-    },
-    {
-      "name": "Relation",
+      "name": "Predicate",
       "category": "Relational",
-      "template": "() stands in a relation of () to (). What happened between those observations remains open.",
-      "id": "historical-change",
-      "unitId": "b10",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "pol-r031",
       "slots": [
-        {
-          "refs": [
-            "phrase-18"
-          ],
-          "segments": [
-            "an earlier account in which several bees seem pesky to the ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "contrast as discerned by the listeners",
-        "a later account in which someone worries about finding any"
+        "the flower",
+        "the general silhouette, coloration, and texture of a bee were there, although none of its parts corresponded exactly to the anatomy of an insect"
       ],
       "pos": {
-        "x": 306,
-        "y": 4445
+        "x": 494,
+        "y": 2718
       }
     },
     {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stand in a relation of () to ().",
-      "id": "listening",
-      "unitId": "b10",
-      "slots": [
-        {
-          "refs": [
-            "phrase-19",
-            "phrase-20"
-          ],
-          "segments": [
-            "",
-            " and ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "comparison and interpretation",
-        {
-          "refs": [
-            "phrase-16",
-            "phrase-20"
-          ],
-          "segments": [
-            "each other’s uncertain readings of the ",
-            "; ",
-            " increasingly joins without being invited"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1238,
-        "y": 3536
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "heat",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-15"
-          ],
-          "segments": [
-            "a ",
-            " confines inhabitants to the hot building"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-2"
-          ],
-          "segments": [
-            "outdoor ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-13",
-            "phrase-21"
-          ],
-          "segments": [
-            "suspended work beneath ",
-            " on which the ",
-            " grows"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 932,
-        "y": 0
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "roof-history",
-      "unitId": "b26",
-      "slots": [
-        {
-          "refs": [
-            "phrase-13"
-          ],
-          "segments": [
-            "dust and mineral debris accumulated on ",
-            " over generations, until verdure took hold and the place became a protected habitat; the inherited account remains unverified, as does responsibility for the leaking ceiling"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1558,
-        "y": 0
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "rain",
-      "unitId": "b37",
-      "slots": [
-        {
-          "refs": [
-            "phrase-15"
-          ],
-          "segments": [
-            "rain follows the ",
-            ", audible through the leaking ceiling"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-14"
-          ],
-          "segments": [
-            "overheated ",
-            " soil and suspended work"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        {
-          "refs": [
-            "phrase-14",
-            "phrase-2"
-          ],
-          "segments": [
-            "darkened wet soil, a cooler ",
-            " and resumed ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 626,
-        "y": 0
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "capsule",
-      "unitId": "b26",
-      "slots": [
-        {
-          "refs": [
-            "phrase-19",
-            "phrase-10"
-          ],
-          "segments": [
-            "something that has begun to swell beneath the first flower is a seed capsule, as ",
-            " records after the rain without having seen ",
-            ""
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 1850,
-        "y": 3536
-      }
-    },
-    {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "translation",
-      "unitId": "b37",
-      "slots": [
-        "the speech sounds absurdly archaic to both listeners",
-        "mutual intelligibility across time",
-        {
-          "refs": [
-            "phrase-19",
-            "phrase-20"
-          ],
-          "segments": [
-            "a more unilateral relation: ",
-            " adds field notes while their conversations with ",
-            " increasingly concern their own lives"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2156,
-        "y": 3536
-      }
-    },
-    {
-      "name": "Proposition",
+      "name": "Disjunction",
       "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "waiting",
-      "unitId": "b15",
+      "template": "At least one of () or () holds.",
+      "unitId": "b18",
+      "id": "pol-r032",
       "slots": [
         {
           "refs": [
-            "phrase-19",
-            "phrase-20"
+            "pol-e006"
           ],
           "segments": [
-            "",
-            " continues daily photographic reports at ",
-            "’s encouragement while the portal still promises an inspection but offers no date"
+            "the reading that the flower resembles ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the reading that the bee resembles the flower"
+      ],
+      "pos": {
+        "x": 624,
+        "y": 2326
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "unitId": "b37",
+      "id": "pol-r033",
+      "slots": [
+        "that Dijiang scans the plant without centring its flower",
+        {
+          "refs": [
+            "pol-e006"
+          ],
+          "segments": [
+            "of classification as ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "pol-e005"
+          ],
+          "segments": [
+            "of retrieval of ",
+            " and its associated observations"
           ],
           "text": "",
           "textAt": 0,
@@ -1571,35 +748,106 @@
         }
       ],
       "pos": {
-        "x": 2462,
-        "y": 3536
+        "x": 726,
+        "y": 1794
+      }
+    },
+    {
+      "name": "Structure",
+      "category": "Relational",
+      "template": "A () consists of the following elements: ().",
+      "unitId": "b13",
+      "id": "pol-r034",
+      "slots": [
+        {
+          "refs": [
+            "pol-r013"
+          ],
+          "segments": [
+            "record in the ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "an image, a timestamp, a location, and a recorded verification statement"
+      ],
+      "pos": {
+        "x": 421,
+        "y": 1969
       }
     },
     {
       "name": "Function",
       "category": "Relational",
       "template": "Given (), produce ().",
-      "id": "anthropology",
       "unitId": "b8",
+      "id": "pol-r035",
+      "slots": [
+        "a spoken weather report and meteorological data",
+        "a comparison devised to filter out malicious bots"
+      ],
+      "pos": {
+        "x": 34,
+        "y": 2193
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "pol-r036",
+      "slots": [
+        "the recorded verification statements",
+        "users habitually used the weather report to talk about much more than the weather"
+      ],
+      "pos": {
+        "x": 10,
+        "y": 1794
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "unitId": "b37",
+      "id": "pol-r037",
       "slots": [
         {
           "refs": [
-            "phrase-16"
+            "pol-r013"
           ],
           "segments": [
-            "",
-            " of dialects the new anthropology department cannot understand, including accounts of cultivating food and cooling rooms"
+            "that Dijiang moves further back in the ",
+            ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
+        "in which a stranger's speech sounds archaic",
+        "in which familiar patterns of syntax arise only after repeated listening"
+      ],
+      "pos": {
+        "x": 308,
+        "y": 1460
+      }
+    },
+    {
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
+      "unitId": "b26",
+      "id": "pol-r038",
+      "slots": [
         {
           "refs": [
-            "phrase-17"
+            "pol-e006"
           ],
           "segments": [
-            "a ",
+            "earlier observers were worried about the declining number of ",
             ""
           ],
           "text": "",
@@ -1608,64 +856,24 @@
         }
       ],
       "pos": {
-        "x": 0,
-        "y": 3536
-      }
-    },
-    {
-      "name": "Relation",
-      "category": "Relational",
-      "template": "() stands in a relation of () to ().",
-      "id": "relays",
-      "unitId": "b10",
-      "slots": [
-        {
-          "refs": [
-            "phrase-17"
-          ],
-          "segments": [
-            "the number of ",
-            " relays needed"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "dependence",
-        {
-          "refs": [
-            "phrase-20"
-          ],
-          "segments": [
-            "how far back they move; ",
-            "’s greeting requires zero and the first ancient recording thirteen"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 932,
-        "y": 3536
+        "x": 275,
+        "y": 1215
       }
     },
     {
       "name": "Hypothesis",
       "category": "Epistemological",
       "template": "Suppose that ().",
-      "id": "eyebrows",
       "unitId": "b26",
+      "id": "pol-r039",
       "slots": [
         {
           "refs": [
-            "phrase-9",
-            "phrase-20"
+            "pol-e005"
           ],
           "segments": [
-            "the translated eyebrows mean ",
-            ", whose name used to mean eyebrow, and pruning might mean counting; ",
-            " warns against trusting every word"
+            "one observer was testing whether ",
+            " could reproduce without bees"
           ],
           "text": "",
           "textAt": 0,
@@ -1673,53 +881,24 @@
         }
       ],
       "pos": {
-        "x": 3408,
-        "y": 1854
-      }
-    },
-    {
-      "name": "Hypothesis",
-      "category": "Epistemological",
-      "template": "Suppose that ().",
-      "id": "margin",
-      "unitId": "b26",
-      "slots": [
-        {
-          "refs": [
-            "phrase-19",
-            "phrase-2"
-          ],
-          "segments": [
-            "the translated signs of margin may refer to markers used to protect plants during mowing, as ",
-            " knows from ",
-            ", while the reference to performance remains unexplained"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2810,
-        "y": 0
+        "x": 596,
+        "y": 710
       }
     },
     {
       "name": "Negation",
       "category": "Propositional",
       "template": "It is not the case that ().",
-      "id": "last-translation",
       "unitId": "b16",
+      "id": "pol-r040",
       "slots": [
         {
           "refs": [
-            "phrase-17",
-            "phrase-12"
+            "pol-e006"
           ],
           "segments": [
-            "the seventeen-relay ",
-            " is sufficient to determine the meaning of the voice referring to bee-like ",
-            ", a goddess, a group that could not touch the flowers since they had nothing the flowers needed from them, and beasts carved out in grass"
+            "the listeners can tell whether the flowers reproduced without ",
+            " in that particular experiment"
           ],
           "text": "",
           "textAt": 0,
@@ -1727,187 +906,122 @@
         }
       ],
       "pos": {
-        "x": 626,
-        "y": 3536
+        "x": 291,
+        "y": 929
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "pol-r041",
+      "slots": [
+        "the two listeners",
+        "one cared more about the plant and the other was concerned with bees; they wonder what happened between those recordings"
+      ],
+      "pos": {
+        "x": 558,
+        "y": 228
       }
     },
     {
       "name": "State transition",
       "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "beyond",
+      "template": "Under the condition (), a state () may become a state ().",
       "unitId": "b37",
+      "id": "pol-r042",
+      "slots": [
+        "that a heatwave confines them indoors",
+        "in which Shennong joins Dijiang occasionally",
+        "in which the listeners' work and leisure share the same hot communal space beneath the plant"
+      ],
+      "pos": {
+        "x": 889,
+        "y": 27
+      }
+    },
+    {
+      "name": "Dependent type",
+      "category": "Ontological",
+      "template": "The kind of thing available for () depends upon ().",
+      "unitId": "b7",
+      "id": "pol-r043",
       "slots": [
         {
           "refs": [
-            "phrase-16",
-            "phrase-5"
+            "pol-e007"
           ],
           "segments": [
-            "the ",
-            " reach a point where the device remains silent, not even halfway to the bottom of ",
+            "access to the ",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "attempted interpretation",
-        {
-          "refs": [
-            "phrase-17",
-            "phrase-5"
-          ],
-          "segments": [
-            "listening without ",
-            ", while ",
-            " accompanies conversations about work and ordinary life"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "Shennong's ability to borrow it from the cooperative"
       ],
       "pos": {
-        "x": 4076,
-        "y": 2712
+        "x": 1226,
+        "y": 101
       }
     },
     {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "return",
-      "unitId": "b37",
+      "name": "Function",
+      "category": "Relational",
+      "template": "Given (), produce ().",
+      "unitId": "b8",
+      "id": "pol-r044",
       "slots": [
         {
           "refs": [
-            "phrase-19"
+            "pol-e007"
           ],
           "segments": [
-            "",
-            " begins listening from the newest entries"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        },
-        "listening to strangers in a remote past",
-        {
-          "refs": [
-            "phrase-20"
-          ],
-          "segments": [
-            "listening to the first handful of recordings in their own voice, a few of which they skip out of embarrassment, and returning to the first recording heard with ",
+            "a recording passed to the ",
             ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 2768,
-        "y": 3536
-      }
-    },
-    {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
-      "id": "latest-voice",
-      "unitId": "b15",
-      "slots": [
-        {
-          "refs": [
-            "phrase-18"
-          ],
-          "segments": [
-            "after the more enigmatic translations, the relatively recent ",
-            " sounds plain. They don’t know whether the agreement will last another year, and the ones in charge are somehow indifferent"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
-      ],
-      "pos": {
-        "x": 932,
-        "y": 4445
-      }
-    },
-    {
-      "name": "Conjunction",
-      "category": "Propositional",
-      "template": "Both of the following hold: (). ().",
-      "id": "last-ones",
-      "unitId": "b17",
-      "slots": [
-        {
-          "refs": [
-            "last-ones-observation"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
         },
-        {
-          "refs": [
-            "record-limit"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "a reconstructed utterance through successive relays"
       ],
       "pos": {
-        "x": 1238,
-        "y": 4445
+        "x": 1521,
+        "y": 179
       }
     },
     {
-      "id": "last-ones-observation",
-      "name": "Proposition",
-      "unitId": "b15",
-      "category": "Propositional",
-      "template": "It is asserted that ().",
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "pol-r045",
       "slots": [
-        {
-          "refs": [
-            "phrase-18",
-            "phrase-9"
-          ],
-          "segments": [
-            "a ",
-            " who counted six flowering stems wonders whether these might be among the last ",
-            ". They haven’t seen any growing elsewhere for years, though that doesn’t mean there aren’t any"
-          ],
-          "text": "",
-          "textAt": 0,
-          "join": "and"
-        }
+        "the reconstructed utterance",
+        "it contains phrases such as “possessive sorrowfulness” and “signs of margin”"
       ],
       "pos": {
-        "x": 1558,
-        "y": 4469.5
+        "x": 1815,
+        "y": 10
       }
     },
     {
       "name": "Hypothesis",
       "category": "Epistemological",
       "template": "Suppose that ().",
-      "id": "ordinary",
       "unitId": "b26",
+      "id": "pol-r046",
       "slots": [
         {
           "refs": [
-            "phrase-21",
-            "phrase-18"
+            "pol-e005"
           ],
           "segments": [
-            "the disappearance of the ",
-            " would go unnoticed at first; the grass would still grow, and people would still come this way. The ",
-            " intends to come back next week"
+            "“eyebrows” in the translation means ",
+            ""
           ],
           "text": "",
           "textAt": 0,
@@ -1915,28 +1029,81 @@
         }
       ],
       "pos": {
-        "x": 1864,
-        "y": 4445
+        "x": 1780,
+        "y": 716
       }
     },
     {
-      "id": "local-dispersal-seeds",
-      "unitId": "b17",
-      "category": "Propositional",
-      "name": "Conjunction",
-      "template": "Both of the following hold: (). ().",
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
+      "unitId": "b26",
+      "id": "pol-r047",
+      "slots": [
+        "the signs of margin are markers placed before mowing, to keep the flowers intact"
+      ],
+      "pos": {
+        "x": 2098,
+        "y": 495
+      }
+    },
+    {
+      "name": "Counterexample",
+      "category": "Epistemological",
+      "template": "There exists a () for which the assertion () fails.",
+      "unitId": "b29",
+      "id": "pol-r048",
       "slots": [
         {
           "refs": [
-            "dispersal"
+            "pol-e001"
+          ],
+          "segments": [
+            "case of ",
+            "'s practical knowledge of marking things before mowing"
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
+        "that expertise in botany alone suffices to interpret the recording"
+      ],
+      "pos": {
+        "x": 1870,
+        "y": 981
+      }
+    },
+    {
+      "name": "Invariant",
+      "category": "Transformational",
+      "template": "Throughout every permitted transformation of (), () continues to hold.",
+      "unitId": "b38",
+      "id": "pol-r049",
+      "slots": [
+        "the translation of increasingly old records",
+        "the recognizability of occasional references to plants, weather, bees, and other people"
+      ],
+      "pos": {
+        "x": 2467,
+        "y": 543
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "unitId": "b37",
+      "id": "pol-r050",
+      "slots": [
+        "that they go back beyond the last translatable recording",
+        "of seventeen relays",
         {
           "refs": [
-            "seeds"
+            "pol-e007"
+          ],
+          "segments": [
+            "in which the ",
+            " remains silent"
           ],
           "text": "",
           "textAt": 0,
@@ -1944,345 +1111,231 @@
         }
       ],
       "pos": {
-        "x": 3074,
-        "y": 3804.25
+        "x": 2171,
+        "y": 793
       }
     },
     {
-      "name": "State transition",
-      "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "dispersal",
-      "unitId": "b37",
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "pol-r051",
       "slots": [
         {
           "refs": [
-            "phrase-19"
+            "pol-r013"
           ],
           "segments": [
-            "",
-            " presses the shutter button at sunrise"
+            "the untranslatable ",
+            ""
           ],
           "text": "",
           "textAt": 0,
           "join": "and"
         },
-        "the slender, dry, brown capsule, ridged along its length",
-        "a capsule split along its seams, from which a pinch of reddish-brown dust rises"
+        "they play it in the background while chatting about their lives and the inspector who never came"
       ],
       "pos": {
-        "x": 3394,
-        "y": 3536
+        "x": 2376,
+        "y": 1292
       }
     },
     {
       "name": "State transition",
       "category": "Transformational",
-      "template": "Under the condition that (), the state changes from () to ().",
-      "id": "seeds",
+      "template": "Under the condition (), a state () may become a state ().",
       "unitId": "b37",
+      "id": "pol-r052",
       "slots": [
-        "a pinch of reddish-brown dust rises from the capsule and is carried away by the wind",
-        "seeds concentrated within it",
-        "dust dissipating, mingling with other debris in the air"
+        "that Dijiang returns to the newest entries",
+        "of the most distant voices",
+        "of recordings in their own voice"
       ],
       "pos": {
-        "x": 3394,
-        "y": 4002
+        "x": 2667,
+        "y": 1330
       }
     },
     {
-      "name": "Proposition",
-      "category": "Propositional",
-      "template": "The proposition that ().",
-      "id": "record-limit",
-      "unitId": "b15",
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "pol-r053",
       "slots": [
-        "the absence of a recorded sighting does not establish that an organism is absent"
+        "the unplayed part of the most recent old recording",
+        "the observer has not seen the plant growing elsewhere for years, though that does not mean there are none"
       ],
       "pos": {
-        "x": 640,
-        "y": 3042
+        "x": 2657,
+        "y": 1766
       }
     },
     {
-      "id": "phrase-1",
-      "unitId": "b39",
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
+      "unitId": "b26",
+      "id": "pol-r054",
+      "slots": [
+        "nobody would notice at first if there were none left, since the grass would still grow and people would still come this way"
+      ],
+      "pos": {
+        "x": 2597,
+        "y": 2142
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "unitId": "b37",
+      "id": "pol-r055",
+      "slots": [
+        "that all buds have opened and some flowers have withered",
+        {
+          "refs": [
+            "pol-e005"
+          ],
+          "segments": [
+            "of the first flower of ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of a slender, dry, brown capsule ridged along its length"
+      ],
+      "pos": {
+        "x": 2148,
+        "y": 1803
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "unitId": "b37",
+      "id": "pol-r056",
+      "slots": [
+        {
+          "refs": [
+            "pol-e001"
+          ],
+          "segments": [
+            "that ",
+            " presses the shutter button for the environmental office report"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "of the closed capsule",
+        "in which it splits along its seams and a pinch of reddish-brown dust is carried away by the wind"
+      ],
+      "pos": {
+        "x": 1982,
+        "y": 2273
+      }
+    },
+    {
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
-      "slots": [
-        "the negative list"
-      ],
-      "pos": {
-        "x": 1252,
-        "y": 1977
-      }
-    },
-    {
-      "id": "phrase-2",
       "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "restoration work"
-      ],
-      "pos": {
-        "x": 2504,
-        "y": 148.5
-      }
-    },
-    {
-      "id": "phrase-3",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "community archive"
-      ],
-      "pos": {
-        "x": 2824,
-        "y": 3155.5
-      }
-    },
-    {
-      "id": "phrase-4",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "weather report"
-      ],
-      "pos": {
-        "x": 1586,
-        "y": 1540
-      }
-    },
-    {
-      "id": "phrase-5",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "the archive"
-      ],
-      "pos": {
-        "x": 2824,
-        "y": 2821
-      }
-    },
-    {
-      "id": "phrase-7",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "verification"
-      ],
-      "pos": {
-        "x": 1878,
-        "y": 2819.5
-      }
-    },
-    {
-      "id": "phrase-9",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "Ophrys"
-      ],
-      "pos": {
-        "x": 2490,
-        "y": 1998
-      }
-    },
-    {
-      "id": "phrase-10",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "Eucera"
-      ],
-      "pos": {
-        "x": 4104,
-        "y": 1399
-      }
-    },
-    {
-      "id": "phrase-11",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "pollen"
-      ],
-      "pos": {
-        "x": 640,
-        "y": 3290
-      }
-    },
-    {
-      "id": "phrase-12",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "flowers"
-      ],
-      "pos": {
-        "x": 3158,
-        "y": 1385.5
-      }
-    },
-    {
-      "id": "phrase-13",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "the rooftop"
-      ],
-      "pos": {
-        "x": 1252,
-        "y": 248.5
-      }
-    },
-    {
-      "id": "phrase-14",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "rooftop"
-      ],
-      "pos": {
-        "x": 320,
-        "y": 52.5
-      }
-    },
-    {
-      "id": "phrase-15",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "heatwave"
-      ],
-      "pos": {
-        "x": 1252,
-        "y": 128.5
-      }
-    },
-    {
-      "id": "phrase-16",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "recordings"
-      ],
-      "pos": {
-        "x": 3770,
-        "y": 2885.5
-      }
-    },
-    {
-      "id": "phrase-17",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "translation"
-      ],
-      "pos": {
-        "x": 320,
-        "y": 3655
-      }
-    },
-    {
-      "id": "phrase-18",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
-      "slots": [
-        "speaker"
-      ],
-      "pos": {
-        "x": 626,
-        "y": 4628
-      }
-    },
-    {
-      "id": "phrase-19",
-      "unitId": "b39",
-      "name": "Expression",
-      "category": "Ontological",
-      "template": "()",
+      "id": "pol-e001",
       "slots": [
         "Dijiang"
       ],
       "pos": {
-        "x": 320,
-        "y": 172.5
+        "x": 1798,
+        "y": 1680
       }
     },
     {
-      "id": "phrase-20",
-      "unitId": "b39",
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
+      "unitId": "b39",
+      "id": "pol-e002",
+      "slots": [
+        "credit remuneration"
+      ],
+      "pos": {
+        "x": 1517,
+        "y": 0
+      }
+    },
+    {
+      "name": "Expression",
+      "category": "Ontological",
+      "template": "()",
+      "unitId": "b39",
+      "id": "pol-e003",
       "slots": [
         "Shennong"
       ],
       "pos": {
-        "x": 1252,
-        "y": 2393
+        "x": 0,
+        "y": 1090
       }
     },
     {
-      "id": "phrase-21",
-      "unitId": "b39",
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
+      "unitId": "b39",
+      "id": "pol-e004",
       "slots": [
-        "plant"
+        "restoration labor"
       ],
       "pos": {
-        "x": 640,
-        "y": 1259.5
+        "x": 23,
+        "y": 1478
       }
     },
     {
-      "id": "phrase-22",
-      "unitId": "b39",
       "name": "Expression",
       "category": "Ontological",
       "template": "()",
+      "unitId": "b39",
+      "id": "pol-e005",
       "slots": [
-        "photograph"
+        "Ophrys apifera"
       ],
       "pos": {
-        "x": 2212,
-        "y": 963
+        "x": 1503,
+        "y": 1384
+      }
+    },
+    {
+      "name": "Expression",
+      "category": "Ontological",
+      "template": "()",
+      "unitId": "b39",
+      "id": "pol-e006",
+      "slots": [
+        "Eucera"
+      ],
+      "pos": {
+        "x": 910,
+        "y": 1302
+      }
+    },
+    {
+      "name": "Expression",
+      "category": "Ontological",
+      "template": "()",
+      "unitId": "b39",
+      "id": "pol-e007",
+      "slots": [
+        "translator"
+      ],
+      "pos": {
+        "x": 2100,
+        "y": 347
       }
     }
   ],
