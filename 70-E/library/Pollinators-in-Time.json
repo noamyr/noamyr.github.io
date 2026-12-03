@@ -1,0 +1,1094 @@
+{
+  "version": 3,
+  "title": "Pollinators in Time",
+  "custom": [],
+  "roots": [
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "discovery",
+      "unitId": "b9",
+      "slots": [
+        "the rooftop of Dijiang’s communal dwelling",
+        {
+          "refs": [
+            "buds",
+            "credit",
+            "naming",
+            "shennong",
+            "report"
+          ],
+          "join": "semicolon",
+          "text": "its door has a lock but is left open; from above, the city’s patches of vegetation look like a polyester carpet woven from very few shades of green",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 0,
+        "y": -84.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "buds",
+      "unitId": "b9",
+      "slots": [
+        "the smaragdine droplets on a slender stem",
+        "Dijiang oscillates between caution and interest as they approach; the buds are unlike anything they have seen before, with a pinkish undertone through glaucous outer layers"
+      ],
+      "pos": {
+        "x": 320,
+        "y": -682.125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "credit",
+      "unitId": "b9",
+      "slots": [
+        "the environmental office’s plant bounty",
+        {
+          "refs": [
+            "exemption",
+            "encyclopedia"
+          ],
+          "join": "semicolon",
+          "text": "a living botanical specimen absent from the regional negative list is provisionally eligible for credit remuneration after verification",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": -515.125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "exemption",
+      "unitId": "b9",
+      "slots": [
+        "biodiversity credits",
+        "they allow Shennong to remain mostly exempt from mandatory restoration labor, which Dijiang also hopes to escape"
+      ],
+      "pos": {
+        "x": 640,
+        "y": -575.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "encyclopedia",
+      "unitId": "b9",
+      "slots": [
+        "The Encyclopedia of All Observed Plants",
+        "Shennong keeps copies of the leaflet; all the names on the negative list appear there, yet none of its illustrations resembles the buds"
+      ],
+      "pos": {
+        "x": 640,
+        "y": -408.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "naming",
+      "unitId": "b9",
+      "slots": [
+        "the three fields of the report form",
+        {
+          "refs": [
+            "name-limit"
+          ],
+          "join": "semicolon",
+          "text": "photographic proof and location can be supplied, yet the specimen must also be named",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": -250.625
+      }
+    },
+    {
+      "name": "Dependent type",
+      "category": "Ontological",
+      "template": "The kind of thing available for () depends upon ().",
+      "id": "name-limit",
+      "unitId": "b7",
+      "slots": [
+        "Dijiang’s search for an unobserved plant",
+        "the nouns and adjectives available to describe its appearance"
+      ],
+      "pos": {
+        "x": 640,
+        "y": -241.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "shennong",
+      "unitId": "b9",
+      "slots": [
+        "Shennong’s promise",
+        {
+          "refs": [
+            "instruments",
+            "open-app"
+          ],
+          "join": "semicolon",
+          "text": "she will not register Dijiang’s find herself; she offers ways to identify it and urges them to treat the plant with care",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": 6.875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "instruments",
+      "unitId": "b9",
+      "slots": [
+        "genetic and spectral identification",
+        "a genetic scanner requires access to the research cooperative and possibly a license; spectral reference libraries are mostly private, and a spectrometer is needed"
+      ],
+      "pos": {
+        "x": 640,
+        "y": -53.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "open-app",
+      "unitId": "b9",
+      "slots": [
+        "the free open-source identification app",
+        "its archive is distributed across users’ devices; Shennong cannot guarantee its precision, but Dijiang can try it without paying for proprietary tools"
+      ],
+      "pos": {
+        "x": 640,
+        "y": 113.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "report",
+      "unitId": "b9",
+      "slots": [
+        "the first identification",
+        {
+          "refs": [
+            "weather",
+            "taxon",
+            "verification",
+            "archive"
+          ],
+          "join": "semicolon",
+          "text": "after a slow download and repeated photographs from different directions, Dijiang obtains a sufficiently confident match",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": 536.125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "weather",
+      "unitId": "b9",
+      "slots": [
+        "the initial request for a spoken weather report",
+        "Dijiang must speak for at least thirty seconds before the camera starts, although the relevance of the fog to the name of the plant is obscure"
+      ],
+      "pos": {
+        "x": 640,
+        "y": 280.375
+      }
+    },
+    {
+      "name": "Constant",
+      "category": "Ontological",
+      "template": "There is a particular () called ().",
+      "id": "taxon",
+      "unitId": "b3",
+      "slots": [
+        "name for the plant identified by the app",
+        "Ophrys apifera"
+      ],
+      "pos": {
+        "x": 640,
+        "y": 447.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "verification",
+      "unitId": "b9",
+      "slots": [
+        "the successful submission",
+        "it does not constitute verification or approval of remuneration; the specimen must remain alive until physical inspection, with photographic proof renewed every twenty-four hours; the inspector is promised in the foreseeable future"
+      ],
+      "pos": {
+        "x": 640,
+        "y": 635.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "archive",
+      "unitId": "b9",
+      "slots": [
+        "the archive that Dijiang explores while waiting",
+        {
+          "refs": [
+            "archive-record",
+            "reciprocity",
+            "first-flower",
+            "mimicry",
+            "field-notes",
+            "solstice",
+            "labor",
+            "framing"
+          ],
+          "join": "semicolon",
+          "text": "the latest record is dated “a long time ago”; according to Shennong, this means at least half a millennium has passed since the last observation",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 640,
+        "y": 802.375
+      }
+    },
+    {
+      "name": "Structure",
+      "category": "Relational",
+      "template": "A () consists of the following elements: ().",
+      "id": "archive-record",
+      "unitId": "b13",
+      "slots": [
+        "record in the archive",
+        {
+          "refs": [],
+          "join": "semicolon",
+          "text": "an image, a timestamp, a location and a recorded verification statement",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": 43.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "reciprocity",
+      "unitId": "b9",
+      "slots": [
+        "access to the community archive",
+        {
+          "refs": [
+            "contribution"
+          ],
+          "join": "semicolon",
+          "text": "every consultation requires an additional contribution from its user",
+          "textAt": 0
+        }
+      ],
+      "recurrence": "the archive remains available for further consultation",
+      "pos": {
+        "x": 960,
+        "y": 210.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "contribution",
+      "unitId": "b9",
+      "slots": [
+        "the additional contribution",
+        {
+          "refs": [
+            "reciprocity"
+          ],
+          "join": "semicolon",
+          "text": "Dijiang reports the weather and photographs the plant, adding an observation to the archive that others may later consult",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 210.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "first-flower",
+      "unitId": "b9",
+      "slots": [
+        "the opening of the lowest bud",
+        "Dijiang recognizes it as a flower, the first actual flower they have seen rather than an ornamental motif, and opens the identification app again"
+      ],
+      "pos": {
+        "x": 960,
+        "y": 416.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "mimicry",
+      "unitId": "b9",
+      "slots": [
+        "the identification of the flower",
+        {
+          "refs": [
+            "bee",
+            "resemblance",
+            "misclassification"
+          ],
+          "join": "semicolon",
+          "text": "the app confidently returns a different taxon from the plant’s name",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": 583.375
+      }
+    },
+    {
+      "name": "Constant",
+      "category": "Ontological",
+      "template": "There is a particular () called ().",
+      "id": "bee",
+      "unitId": "b3",
+      "slots": [
+        "genus of solitary long-horned bees, formerly distributed across temperate and Mediterranean regions",
+        "Eucera"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 423.875
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "id": "resemblance",
+      "unitId": "b10",
+      "slots": [
+        "the flower of Ophrys apifera",
+        "of striking but anatomically inexact resemblance",
+        "the body of a bee"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 590.875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "misclassification",
+      "unitId": "b9",
+      "slots": [
+        "the recent pictures labeled Eucera",
+        "they depict flowers rather than the insects described in the diagnostic illustration; scanning the plant without centering its flower retrieves Ophrys apifera instead"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 788.875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "field-notes",
+      "unitId": "b9",
+      "slots": [
+        "the recorded verification statements",
+        {
+          "refs": [
+            "care",
+            "fragments"
+          ],
+          "join": "semicolon",
+          "text": "their original purpose was to filter malicious bots by checking spoken weather reports against meteorological data; users appropriated them for field notes",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": 1016.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "care",
+      "unitId": "b9",
+      "slots": [
+        "the notes concerning the plant’s changing appearance",
+        "two geographically separate speakers agree that chlorotic leaves and the opening of flowers need not be cause for alarm; one warns against watering wild plants on every visit"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 955.875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "fragments",
+      "unitId": "b9",
+      "slots": [
+        "the intelligibility of the archive",
+        "further back, entries become more numerous and their speech harder to understand; familiar syntax sometimes emerges on repeated listening, while other words remain missing"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 1122.875
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "solstice",
+      "unitId": "b9",
+      "slots": [
+        "Dijiang’s solstice recording",
+        "a second flower has opened above the first, which has not closed; Dijiang thanks the unheard speakers for knowledge of a nearly extinct plant, initially as if speaking only for themselves; Shennong later listens to the recording"
+      ],
+      "pos": {
+        "x": 960,
+        "y": 1229.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "labor",
+      "unitId": "b9",
+      "slots": [
+        "Shennong’s contribution to the restoration project",
+        {
+          "refs": [
+            "exemption",
+            "morphology"
+          ],
+          "join": "semicolon",
+          "text": "she earns enough credits for relative solitary freedom by discovering roughly one unidentified or forgotten species each quarter on average",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": 1396.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "morphology",
+      "unitId": "b9",
+      "slots": [
+        "the genetic scanner’s advantage for Shennong",
+        "morphological resemblance can conceal distinguishable DNA sequences, providing more potential finds to investigate and possibly more credits"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 1419.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "framing",
+      "unitId": "b9",
+      "slots": [
+        "Dijiang’s two photographic procedures",
+        {
+          "refs": [
+            "misclassification",
+            "pollination"
+          ],
+          "join": "semicolon",
+          "text": "for the environmental office they center the unusual flowers; for the community archive they exclude them to avoid mistaking flowers for bees",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": 1609.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "pollination",
+      "unitId": "b9",
+      "slots": [
+        "the increasingly ancient recordings available to the listeners",
+        {
+          "refs": [
+            "resemblance",
+            "absent-bee",
+            "ambiguity",
+            "selfing",
+            "mesh",
+            "pollinate",
+            "preconception",
+            "historical-change",
+            "listening",
+            "heat",
+            "capsule"
+          ],
+          "join": "semicolon",
+          "text": "Dijiang and later Shennong hear fragments of a disagreement about the relationship between Ophrys and Eucera",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 1593.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "absent-bee",
+      "unitId": "b9",
+      "slots": [
+        "the claims of disappearance",
+        {
+          "refs": [
+            "record-limit"
+          ],
+          "join": "semicolon",
+          "text": "some speakers worry about the lack of confirmed sightings of Eucera; others caution that absence of a record does not establish that no insect visited the flowers",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 775.625
+      }
+    },
+    {
+      "name": "Independence",
+      "category": "Epistemological",
+      "template": "Within the stipulated system, neither () nor its negation can be demonstrated.",
+      "id": "ambiguity",
+      "unitId": "b32",
+      "slots": [
+        "the claim that a particular historical bee carried pollen away from the flowers"
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 981.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "selfing",
+      "unitId": "b9",
+      "slots": [
+        "the reported capacity of the plant to pollinate itself",
+        "some fragments describe pollen bending inward toward the receptive surface and seeds forming without bees; the possibility that cross-pollination mattered remains open"
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 1158.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "mesh",
+      "unitId": "b9",
+      "slots": [
+        "the historical experiments with mesh",
+        "some flowers were covered to keep insects away, and fragments mention capsules and swelling; whether all speakers had seen the same results is uncertain"
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 1325.625
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "id": "pollinate",
+      "unitId": "b25",
+      "slots": [
+        "pollination",
+        "the transfer of pollen to the female part of a flower; Shennong explains that bees used to carry pollen from flower to flower"
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 1492.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "preconception",
+      "unitId": "b9",
+      "slots": [
+        "Shennong’s reconstruction of the disagreement",
+        "she wonders whether the speakers debated the need for the bees in plant reproduction, but acknowledges that she may be force-fitting fragments into an echo of her own preconception"
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 1659.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "historical-change",
+      "unitId": "b9",
+      "slots": [
+        "the contrasting voices in two successive recordings",
+        "the older speaker appears to find several bees pesky, while the later speaker is worried about finding any; Dijiang wonders what happened between these recordings"
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 1826.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "listening",
+      "unitId": "b9",
+      "slots": [
+        "the shared listening sessions",
+        "Shennong begins joining without invitation; their interpretations emerge through comparison and discussion rather than the certainty of an individual listener"
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 1993.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "heat",
+      "unitId": "b9",
+      "slots": [
+        "the heatwave",
+        {
+          "refs": [
+            "roof-history",
+            "rain"
+          ],
+          "join": "semicolon",
+          "text": "field work is suspended and the inhabitants are confined to the hot building; the plant grows just above the communal area",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 2160.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "roof-history",
+      "unitId": "b9",
+      "slots": [
+        "the inherited account of the roof",
+        "dust and debris accumulated over generations until vegetation took hold and became protected habitat; the owner allegedly could not renovate without navigating environmental procedures, but nobody knows if the story is true or whom to ask about the leaking ceiling"
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 2100.125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "rain",
+      "unitId": "b9",
+      "slots": [
+        "the rain after the heatwave",
+        "Dijiang wakes to water dripping through the ceiling; the soil darkens, the rooftop cools and restoration work resumes"
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 2267.125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "capsule",
+      "unitId": "b9",
+      "slots": [
+        "Dijiang’s field note after the rain",
+        {
+          "refs": [
+            "translation"
+          ],
+          "join": "semicolon",
+          "text": "the first flower begins to wither and something swells beneath it that Dijiang recognizes as a possible capsule; they report seeing no Eucera",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 2450.125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "translation",
+      "unitId": "b9",
+      "slots": [
+        "the increasingly unilateral communication with the archive",
+        {
+          "refs": [
+            "reciprocity",
+            "waiting",
+            "anthropology",
+            "relays",
+            "eyebrows",
+            "margin",
+            "last-translation",
+            "beyond"
+          ],
+          "join": "semicolon",
+          "text": "Dijiang continues adding notes, yet ancient speech becomes incomprehensible even when they listen together; their conversations turn toward their own lives",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 2434.125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "waiting",
+      "unitId": "b9",
+      "slots": [
+        "the anticipated inspector",
+        {
+          "refs": [
+            "verification"
+          ],
+          "join": "semicolon",
+          "text": "Dijiang uploads a photograph each morning and sees only the repeated promise of the foreseeable future; Shennong urges them to continue",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 1908.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "anthropology",
+      "unitId": "b9",
+      "slots": [
+        "the translator borrowed from the research cooperative",
+        "the newly formed anthropology department uses it to interview people about food cultivation and cooling rooms in dialects the cooperative cannot understand"
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 2114.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "relays",
+      "unitId": "b9",
+      "slots": [
+        "the operation of the translator",
+        {
+          "refs": [
+            "fragments"
+          ],
+          "join": "semicolon",
+          "text": "it echoes Shennong’s greeting with RELAYS 00; the first ancient recording is rendered through thirteen relays, and the number increases as the listeners move further back",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 2281.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "eyebrows",
+      "unitId": "b9",
+      "slots": [
+        "the translated references to eyebrows and pruning",
+        "Shennong suspects eyebrows means Ophrys, whose name once meant eyebrow, and pruning might mean counting; she warns against trusting every word"
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 2487.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "margin",
+      "unitId": "b9",
+      "slots": [
+        "the phrase “signs of margin”",
+        "Dijiang connects it to the practice of marking plants to preserve them before mowing, drawing on their own restoration labor; they cannot explain the reference to performance"
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 2654.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "last-translation",
+      "unitId": "b9",
+      "slots": [
+        "the last translatable recording",
+        "at seventeen relays, a voice speaks of bee-like flowers, a goddess, a group that cannot touch flowers because it has nothing they need, and beasts carved out in the grass; the listeners have no secure interpretation"
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 2821.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "beyond",
+      "unitId": "b9",
+      "slots": [
+        "the older material",
+        {
+          "refs": [
+            "listening",
+            "return"
+          ],
+          "join": "semicolon",
+          "text": "the translator stays silent and displays RELAYS — though the listeners are not halfway to the bottom of the archive; they play its remaining recordings as a background to conversations about their work and ordinary lives",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 2988.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "return",
+      "unitId": "b9",
+      "slots": [
+        "Dijiang’s return to the newest entries",
+        {
+          "refs": [
+            "latest-voice",
+            "last-ones",
+            "ordinary",
+            "dispersal"
+          ],
+          "join": "semicolon",
+          "text": "they recognize their own voice in the first few recordings and skip some in embarrassment; they resume the unplayed remainder of the first recording they had heard with Shennong",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 2988.375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "latest-voice",
+      "unitId": "b9",
+      "slots": [
+        "the relatively recent speaker",
+        "their words sound plain after the more enigmatic translations; they do not know whether an agreement will last another year, and describe indifference among those in charge"
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 2731.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "last-ones",
+      "unitId": "b9",
+      "slots": [
+        "the possibility that the speaker’s plants are among the last Ophrys",
+        {
+          "refs": [
+            "record-limit"
+          ],
+          "join": "semicolon",
+          "text": "six flowering stems were counted that morning; none had been seen elsewhere for years, yet the speaker acknowledges that they do not have their eyes everywhere",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 2898.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "ordinary",
+      "unitId": "b9",
+      "slots": [
+        "the prospect of the plant’s disappearance",
+        "the speaker supposes that nobody would notice at first: grass would still grow and people would still come this way; they intend to return next week"
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 3104.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "dispersal",
+      "unitId": "b9",
+      "slots": [
+        "the first flower’s dry brown capsule",
+        {
+          "refs": [
+            "seeds"
+          ],
+          "join": "semicolon",
+          "text": "around sunrise Dijiang aims the camera at it for the environmental office’s report; at the instant they press the shutter the capsule splits along its seams",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 3271.625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "seeds",
+      "unitId": "b9",
+      "slots": [
+        "the reddish-brown dust released from the capsule",
+        "it rises, is carried away by the wind and dissipates among the other debris in the air"
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 3291.125
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "id": "record-limit",
+      "unitId": "b16",
+      "slots": [
+        "the absence of a recorded sighting by itself establishes that an organism is absent"
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 810.625
+      }
+    }
+  ],
+  "source": {
+    "title": "Pollinators in Time",
+    "author": "Noam Youngrak Son",
+    "publisher": "Author-supplied manuscript",
+    "publication": "Publication details not supplied",
+    "relationship": "Interpretative synthesis in response to the original work",
+    "rights": "Rights remain with the applicable copyright holder."
+  }
+}

@@ -1,0 +1,2215 @@
+{
+  "version": 3,
+  "title": "Trouble on Triton — a modular reading",
+  "custom": [],
+  "roots": [
+    {
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
+      "id": "self",
+      "unitId": "b26",
+      "slots": [
+        {
+          "refs": [
+            "classification",
+            "retention",
+            "unlicensed",
+            "encounter"
+          ],
+          "join": "semicolon",
+          "text": "Bron Helstrom regards himself as a reasonably happy man",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 0,
+        "y": -1310.484375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "classification",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s walk through Tethys",
+        {
+          "refs": [
+            "type-pressure",
+            "self-image"
+          ],
+          "join": "semicolon",
+          "text": "he tries to infer his own distinctiveness from the people he encounters; their clothing, sects and presumed occupations become material for his judgments",
+          "textAt": 0
+        }
+      ],
+      "recurrence": "the question of Bron’s own social type returns",
+      "pos": {
+        "x": 320,
+        "y": -1991.765625
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "The proposition that ().",
+      "id": "type-pressure",
+      "unitId": "b15",
+      "slots": [
+        "a departure from a recognizable pattern of conduct may itself become recognizable as a type"
+      ],
+      "pos": {
+        "x": 640,
+        "y": -2039.015625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "retention",
+      "unitId": "b9",
+      "slots": [
+        "the government information system",
+        {
+          "refs": [
+            "overdetermination",
+            "mirror"
+          ],
+          "join": "semicolon",
+          "text": "the state automatically retains a vast quantity of recordings; access to one’s own record is later provided through public booths",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": -1660.265625
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "The proposition that ().",
+      "id": "overdetermination",
+      "unitId": "b15",
+      "slots": [
+        "the dependence of jobs, facilities and research on a technical system makes its abolition difficult"
+      ],
+      "pos": {
+        "x": 640,
+        "y": -1698.015625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "mirror",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s visit to the ego-booster booth",
+        "the expected sampled image of himself fails to appear; after an electronic breakdown he encounters his own reflection instead"
+      ],
+      "pos": {
+        "x": 640,
+        "y": -1562.015625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "unlicensed",
+      "unitId": "b9",
+      "slots": [
+        "the unlicensed sector",
+        {
+          "refs": [
+            "voluntary"
+          ],
+          "join": "semicolon",
+          "text": "the cities reserve an area where law does not formally apply; unofficial conventions develop and its relative safety does not imply safety everywhere",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": -1414.015625
+      }
+    },
+    {
+      "name": "Definition",
+      "category": "Epistemological",
+      "template": "By (), we shall mean ().",
+      "id": "voluntary",
+      "unitId": "b25",
+      "slots": [
+        "a voluntaristic society in the novel",
+        "a society in which people may organize different forms of association, subject to their material and interpersonal consequences"
+      ],
+      "pos": {
+        "x": 640,
+        "y": -1395.015625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "encounter",
+      "unitId": "b9",
+      "slots": [
+        "the encounter with the Spike",
+        {
+          "refs": [
+            "beasts",
+            "theatre",
+            "incomplete",
+            "game"
+          ],
+          "join": "semicolon",
+          "text": "an apparently chance encounter leads Bron to an overwhelming artistic event and then to doubt about the status of what preceded it",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": -660.203125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "beasts",
+      "unitId": "b9",
+      "slots": [
+        "the sects Bron encounters",
+        "bodily discipline and the attempted abolition of communication produce conventions of their own; the Rampant Order of Dumb Beasts treats speech ironically"
+      ],
+      "pos": {
+        "x": 640,
+        "y": -1228.015625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "theatre",
+      "unitId": "b9",
+      "slots": [
+        "micro-theater",
+        {
+          "refs": [
+            "model-gap"
+          ],
+          "join": "semicolon",
+          "text": "a commune receives public support to create performances for very small audiences; the boundary of the performance is initially inaccessible to its spectator",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 640,
+        "y": -1061.015625
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "id": "incomplete",
+      "unitId": "b16",
+      "slots": [
+        "recovering two forgotten syllables of the mantra establishes that Bron ever knew the whole mantra"
+      ],
+      "pos": {
+        "x": 640,
+        "y": -530.953125
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "game",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s conversation with Lawrence over a game of vlet",
+        {
+          "refs": [
+            "rules",
+            "friends",
+            "gravity",
+            "interruption"
+          ],
+          "join": "semicolon",
+          "text": "his uncertainty about the encounter becomes a question about how one can distinguish real situations from staged ones; his interlocutor recognizes an aesthetic experience",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 640,
+        "y": -69.890625
+      }
+    },
+    {
+      "name": "Structure",
+      "category": "Relational",
+      "template": "A () consists of the following elements: ().",
+      "id": "rules",
+      "unitId": "b13",
+      "slots": [
+        "game of vlet",
+        "interacting planes of play, partially learned rules, contingent outcomes and a scoring system"
+      ],
+      "pos": {
+        "x": 960,
+        "y": -853.015625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "friends",
+      "unitId": "b9",
+      "slots": [
+        "Serpent’s House",
+        {
+          "refs": [
+            "sam",
+            "history",
+            "care"
+          ],
+          "join": "semicolon",
+          "text": "a single-sex cooperative of unspecified sexual preference accommodates very different lives; Lawrence, Sam, Alfred, Freddie and Flossie cannot be reduced to Bron’s initial classifications",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": -686.015625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "sam",
+      "unitId": "b9",
+      "slots": [
+        "Sam’s position in Bron’s social world",
+        "Bron repeatedly revises an unfavorable explanation of Sam as he learns of Sam’s competence, political responsibility and flourishing family commune elsewhere"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": -856.015625
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "id": "history",
+      "unitId": "b10",
+      "slots": [
+        "Freddie",
+        "of filial and practical support",
+        "Flossie, whose external memory devices help him navigate daily life"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": -689.015625
+      }
+    },
+    {
+      "name": "Counterexample",
+      "category": "Epistemological",
+      "template": "There exists a () for which the assertion () fails.",
+      "id": "care",
+      "unitId": "b29",
+      "slots": [
+        "friendship between Lawrence and Bron",
+        "the rejection of an advance necessarily ends a friendship"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": -491.015625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "gravity",
+      "unitId": "b9",
+      "slots": [
+        "the interruption of the game",
+        {
+          "refs": [
+            "sky",
+            "infrastructure",
+            "injury"
+          ],
+          "join": "semicolon",
+          "text": "a wartime failure of environmental systems abruptly changes what the inhabitants can see and how their bodies can stand",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": -111.015625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "sky",
+      "unitId": "b9",
+      "slots": [
+        "the sensory shield",
+        {
+          "refs": [
+            "model-gap"
+          ],
+          "join": "semicolon",
+          "text": "a projected sky supplies an experience of spatial immensity; the actual astronomical sky appears unexpectedly close when its projection is removed",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": -284.015625
+      }
+    },
+    {
+      "name": "Structure",
+      "category": "Relational",
+      "template": "A () consists of the following elements: ().",
+      "id": "infrastructure",
+      "unitId": "b13",
+      "slots": [
+        "habitable artificial environment on a moon",
+        "atmosphere retention, gravity control, emergency supplies and the labor of sustaining them"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": -79.015625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "injury",
+      "unitId": "b9",
+      "slots": [
+        "Alfred’s injury",
+        "a medical console is temporarily overloaded by requests after the gravity disturbance; Bron attends to the report of Alfred’s condition without asking him directly later"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 87.984375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "interruption",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s return to work",
+        {
+          "refs": [
+            "metalogics",
+            "labor",
+            "attraction"
+          ],
+          "join": "semicolon",
+          "text": "Miriamne has been assigned to him despite being trained in another field; the apparent administrative problem becomes an opportunity for him to perform competence and court her",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": 735.734375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "labor",
+      "unitId": "b9",
+      "slots": [
+        "personnel allocation at the computer hegemony",
+        {
+          "refs": [
+            "economic-pressure"
+          ],
+          "join": "semicolon",
+          "text": "staff are transferred between departments; technical proficiency and the worsening political economy constrain the available positions",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 883.734375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "attraction",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s assumptions about Miriamne",
+        {
+          "refs": [
+            "rejection"
+          ],
+          "join": "semicolon",
+          "text": "he takes her demeanor as evidence of possible sexual compatibility, without having ascertained what she wants",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 1219.984375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "metalogics",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s practical explanation of metalogics",
+        {
+          "refs": [
+            "negation",
+            "meaning-cloud",
+            "material-model",
+            "delimitation",
+            "pipeline"
+          ],
+          "join": "semicolon",
+          "text": "problems require the delimitation of a relevant domain and the mapping of relations among its elements",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 254.984375
+      }
+    },
+    {
+      "name": "Counterexample",
+      "category": "Epistemological",
+      "template": "There exists a () for which the assertion () fails.",
+      "id": "negation",
+      "unitId": "b29",
+      "slots": [
+        "negation of whiteness that is relevant to an actual question about the Taj Mahal",
+        "every possible nonwhite thing is equally significant to the question"
+      ],
+      "pos": {
+        "x": 1600,
+        "y": -50.515625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "meaning-cloud",
+      "unitId": "b9",
+      "slots": [
+        "the parametal model of language",
+        {
+          "refs": [
+            "delimitation"
+          ],
+          "join": "semicolon",
+          "text": "meanings are imagined as overlapping ranges, while syntax pulls words into particular regions within those ranges",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 156.484375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "material-model",
+      "unitId": "b9",
+      "slots": [
+        "the status of this visualization",
+        {
+          "refs": [
+            "model-gap"
+          ],
+          "join": "semicolon",
+          "text": "Bron identifies its material referent as embodied electrochemical processes in interaction with the physical world; the representation remains an abstraction",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 361.484375
+      }
+    },
+    {
+      "name": "Dependent type",
+      "category": "Ontological",
+      "template": "The kind of thing available for () depends upon ().",
+      "id": "delimitation",
+      "unitId": "b7",
+      "slots": [
+        "the negation of a proposition in metalogics",
+        "the problem for which the relevant domain is being constructed"
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 165.484375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "pipeline",
+      "unitId": "b9",
+      "slots": [
+        "the production of a custom metalogic",
+        {
+          "refs": [
+            "division"
+          ],
+          "join": "semicolon",
+          "text": "the department surveys the elements and operations of a problem to propose a topology; the work is subsequently transformed by 70-E and Howie’s Studio before computation",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 566.484375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "division",
+      "unitId": "b9",
+      "slots": [
+        "the technical division of labor",
+        {
+          "refs": [
+            "overdetermination"
+          ],
+          "join": "semicolon",
+          "text": "the operator can participate effectively in a chain of transformations without understanding all its stages",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 566.484375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "economic-pressure",
+      "unitId": "b9",
+      "slots": [
+        "the hegemony’s workforce",
+        "the seven elderly former illiterates and the young twin managers exemplify the consequences of proficiency-based allocation; war threatens employment even where competence is established"
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 902.734375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "rejection",
+      "unitId": "b9",
+      "slots": [
+        "Miriamne’s relation to Bron",
+        {
+          "refs": [
+            "explanation",
+            "workplace",
+            "second-show",
+            "pressure"
+          ],
+          "join": "semicolon",
+          "text": "her lack of sexual interest becomes apparent through the Spike; Bron refuses to reconsider her transfer despite learning how precarious her position is",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 1216.484375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "explanation",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s explanation of his refusal",
+        {
+          "refs": [
+            "type-pressure"
+          ],
+          "join": "semicolon",
+          "text": "he treats mutual dislike as an adequate professional justification, while the history of his advances and her job insecurity complicates his account",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 771.484375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "workplace",
+      "unitId": "b9",
+      "slots": [
+        "Day Star Minus",
+        {
+          "refs": [],
+          "join": "semicolon",
+          "text": "Bron faces pressure to reduce a difficult metalogical problem quickly; Audri and Philip disagree with some of his choices but recognize his technical ability",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 976.484375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "protection",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s discussion with the Spike",
+        {
+          "refs": [
+            "coops",
+            "family",
+            "credit",
+            "reversal"
+          ],
+          "join": "semicolon",
+          "text": "he presents personal and economic grievances as problems with the voluntaristic order; she challenges the direction of his inferences",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 1030.984375
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "id": "coops",
+      "unitId": "b10",
+      "slots": [
+        "the cooperative",
+        "of provision and protection, distinguished by the Spike from the creation of collective power",
+        "its members"
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 801.234375
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "The proposition that ().",
+      "id": "family",
+      "unitId": "b15",
+      "slots": [
+        "making a family is a difficult economic undertaking, as the Spike argues"
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 999.234375
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "The proposition that ().",
+      "id": "credit",
+      "unitId": "b15",
+      "slots": [
+        "basic food and shelter cannot be denied on the basis of credit position, according to the Spike"
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 1135.234375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "reversal",
+      "unitId": "b9",
+      "slots": [
+        "the direction of a relation",
+        {
+          "refs": [
+            "model-gap"
+          ],
+          "join": "semicolon",
+          "text": "reversing the direction of an implication need not preserve its validity; the Spike locates this problem in Bron’s social reasoning",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 1271.234375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "second-show",
+      "unitId": "b9",
+      "slots": [
+        "the troupe’s final Triton performance",
+        {
+          "refs": [
+            "theatre",
+            "protection",
+            "departure"
+          ],
+          "join": "semicolon",
+          "text": "Bron participates in another elaborate performance before the Spike leaves the moon; the experience does not establish the permanent romantic relation he desires",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 1143.484375
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "id": "departure",
+      "unitId": "b37",
+      "slots": [
+        "that the Spike’s company leaves Triton",
+        "in which Bron can meet the Spike in Tethys",
+        "in which Bron can only recollect her"
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 1242.984375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "pressure",
+      "unitId": "b9",
+      "slots": [
+        "the progress of Day Star",
+        {
+          "refs": [
+            "prediction",
+            "travel"
+          ],
+          "join": "semicolon",
+          "text": "Bron finally makes a promising technical advance, only to learn that he must take a reduced-credit vacation or quit; war conditions disrupt the relation between productivity and employment",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 1664.984375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "prediction",
+      "unitId": "b9",
+      "slots": [
+        "Sam’s doubts about wartime modeling",
+        {
+          "refs": [
+            "delimitation",
+            "infrastructure"
+          ],
+          "join": "semicolon",
+          "text": "predictions of the population’s behavior during the gravity incident proved seriously wrong; a highly developed computational apparatus does not remove uncertainty from political judgment",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 1558.984375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "travel",
+      "unitId": "b9",
+      "slots": [
+        "Sam’s invitation to Earth",
+        {
+          "refs": [
+            "intelligence",
+            "sam-transition",
+            "transit",
+            "earth"
+          ],
+          "join": "semicolon",
+          "text": "Bron accepts the opportunity to accompany him during his enforced vacation; the trip exposes the limits of familiar political and interpersonal categories",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 1770.984375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "intelligence",
+      "unitId": "b9",
+      "slots": [
+        "Sam’s political work",
+        {
+          "refs": [
+            "classification"
+          ],
+          "join": "semicolon",
+          "text": "he relies on assessments of political volatility and institutional trust; Bron objects to being assigned a category of harmlessness",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 1476.234375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "sam-transition",
+      "unitId": "b9",
+      "slots": [
+        "Sam’s account of his past",
+        "he describes living as a woman on Iapetus before transition, and his satisfaction with the change; Bron’s account of the familiar man must accommodate a history he had not imagined"
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 1681.234375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "transit",
+      "unitId": "b9",
+      "slots": [
+        "the journey between worlds",
+        {
+          "refs": [
+            "rules",
+            "departure"
+          ],
+          "join": "semicolon",
+          "text": "the ship’s artificial environment, drugs, leisure and games make travel strangely uneventful for Bron; he loses at vlet and fails to put the Spike out of mind",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 1848.234375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "earth",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s arrival in Outer Mongolia",
+        {
+          "refs": [
+            "category-force",
+            "landscape",
+            "excavation",
+            "money",
+            "refusal",
+            "return"
+          ],
+          "join": "semicolon",
+          "text": "the relative freedom of movement he assumes is interrupted by detention and violent interrogation; Sam later recovers him",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 2060.234375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "category-force",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s detention",
+        {
+          "refs": [
+            "type-pressure"
+          ],
+          "join": "semicolon",
+          "text": "the authorities classify him by origin and behavior; his inability to supply the desired information does not protect him",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 1373.359375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "landscape",
+      "unitId": "b9",
+      "slots": [
+        "Earth’s unfamiliar material conditions",
+        {
+          "refs": [
+            "infrastructure"
+          ],
+          "join": "semicolon",
+          "text": "unshielded air, dirt, great distances, vegetation and building materials change how everyday activities feel; comparisons between Earth and the Satellites cannot be abstracted from those conditions",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 1578.359375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "excavation",
+      "unitId": "b9",
+      "slots": [
+        "the archaeological site",
+        {
+          "refs": [
+            "artifact"
+          ],
+          "join": "semicolon",
+          "text": "the theatrical troupe is involved in work at an excavation; Bron encounters the Spike in this setting rather than leaving her behind on Triton",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 1783.359375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "money",
+      "unitId": "b9",
+      "slots": [
+        "the restaurant encounter on Earth",
+        {
+          "refs": [
+            "client",
+            "role-failure"
+          ],
+          "join": "semicolon",
+          "text": "Bron attempts to impress the Spike through mastery of money, etiquette and the performance of command over service workers; the arrangement does not produce the relation he expects",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 2082.109375
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "id": "client",
+      "unitId": "b10",
+      "slots": [
+        "Bron’s mastery of monetary etiquette",
+        "of historical dependence",
+        "his former position as a seller of sexual services in Bellona"
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 1988.359375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "role-failure",
+      "unitId": "b9",
+      "slots": [
+        "the restaurant’s social game",
+        {
+          "refs": [
+            "reversal"
+          ],
+          "join": "semicolon",
+          "text": "the Spike enjoys the situation on terms different from Bron’s, and his accumulation of signs of distinction does not compel her response",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 2186.359375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "refusal",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s proposal that the Spike leave with him",
+        {
+          "refs": [
+            "letter"
+          ],
+          "join": "semicolon",
+          "text": "she refuses the permanent relation he proposes; he treats her refusal as evidence that she cannot understand love, despite her own history of loving someone",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 2394.859375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "artifact",
+      "unitId": "b9",
+      "slots": [
+        "the Spike’s intervention at the excavation",
+        {
+          "refs": [
+            "reference"
+          ],
+          "join": "semicolon",
+          "text": "she finds an object and leaves her calibrated gauntlet buried in its place; a future investigator may take a constructed trace as evidence of a past that never occurred in that form",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 1783.359375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "return",
+      "unitId": "b9",
+      "slots": [
+        "the return journey to Triton",
+        {
+          "refs": [
+            "letter",
+            "catastrophe"
+          ],
+          "join": "semicolon",
+          "text": "Bron and Sam leave Earth before the war fully develops; Bron receives a letter from the Spike and encounters a city whose material supports are failing",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 2768.609375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "letter",
+      "unitId": "b9",
+      "slots": [
+        "the Spike’s letter",
+        {
+          "refs": [
+            "manners",
+            "care"
+          ],
+          "join": "semicolon",
+          "text": "she criticizes Bron’s adherence to manners without corresponding care, his treatment of Miriamne and his inability to recognize the autonomy of others; she refuses the role of repairing him",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 2391.359375
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "id": "manners",
+      "unitId": "b16",
+      "slots": [
+        "adherence to recognizable codes of manners necessarily produces care or ease for the people around oneself"
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 2429.359375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "catastrophe",
+      "unitId": "b9",
+      "slots": [
+        "the destruction in Tethys",
+        {
+          "refs": [
+            "dead",
+            "evacuation",
+            "solidarity"
+          ],
+          "join": "semicolon",
+          "text": "the sensory shield fails and atmospheric conditions change; Bron moves through debris to find the cooperative damaged",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 2768.609375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "dead",
+      "unitId": "b9",
+      "slots": [
+        "Alfred’s death",
+        {
+          "refs": [
+            "infrastructure"
+          ],
+          "join": "semicolon",
+          "text": "Bron discovers Alfred and his companion in the destroyed room; familiar arrangements of private space no longer preserve life",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 2565.359375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "evacuation",
+      "unitId": "b9",
+      "slots": [
+        "Lawrence’s situation after the attack",
+        {
+          "refs": [
+            "care"
+          ],
+          "join": "semicolon",
+          "text": "he has remained behind listening to music; Bron persuades him to leave and helps him through the damaged streets",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 2770.359375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "solidarity",
+      "unitId": "b9",
+      "slots": [
+        "the confrontation outside Audri’s cooperative",
+        {
+          "refs": [
+            "family",
+            "war-end",
+            "masculine"
+          ],
+          "join": "semicolon",
+          "text": "a father demands his children and invokes a particular conception of paternal authority; the women’s response and accounts of the family challenge the necessity of that authority",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3520,
+        "y": 2975.359375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "war-end",
+      "unitId": "b9",
+      "slots": [
+        "the return of the sensory shield",
+        {
+          "refs": [
+            "sky"
+          ],
+          "join": "semicolon",
+          "text": "the announcement that the immediate danger has passed makes return possible, while deaths and destruction remain irreversible",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3840,
+        "y": 2874.609375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "masculine",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s conclusion after the disaster",
+        {
+          "refs": [
+            "protect-myth",
+            "transition"
+          ],
+          "join": "semicolon",
+          "text": "he elevates his experiences of danger and endurance into an account of the universal necessity of masculinity; Lawrence challenges his inference",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 3840,
+        "y": 3079.609375
+      }
+    },
+    {
+      "name": "Hypothesis",
+      "category": "Epistemological",
+      "template": "Suppose that ().",
+      "id": "protect-myth",
+      "unitId": "b26",
+      "slots": [
+        {
+          "refs": [
+            "reversal"
+          ],
+          "join": "semicolon",
+          "text": "Bron believes that solitary suffering and protective action are distinctively male, and that the ideal woman needs these qualities",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 4160,
+        "y": 3002.109375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "transition",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s decision to become a woman",
+        {
+          "refs": [
+            "genetics",
+            "consent",
+            "fixation",
+            "continuity",
+            "aftermath"
+          ],
+          "join": "semicolon",
+          "text": "she seeks to become the woman she believes would recognize and need the ideal man, in an attempt to resolve a contradiction in her relations to others",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 4160,
+        "y": 3176.109375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "genetics",
+      "unitId": "b9",
+      "slots": [
+        "the clinic’s explanation of sexed embodiment",
+        "the physician describes gene expression and developmental pathways as interdependent, with possible technological interventions; the account belongs to the novel’s speculative biology"
+      ],
+      "pos": {
+        "x": 4480,
+        "y": 2817.859375
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "id": "consent",
+      "unitId": "b10",
+      "slots": [
+        "the clinician",
+        "of providing information while leaving the reasons for treatment to the patient",
+        "Bron"
+      ],
+      "pos": {
+        "x": 4480,
+        "y": 2984.859375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "fixation",
+      "unitId": "b9",
+      "slots": [
+        "the reconfiguration of desire",
+        "technicians map and discuss patterns of sexual preference; Bron chooses to direct desire toward men and declines the option of retaining her previous preference for women"
+      ],
+      "pos": {
+        "x": 4480,
+        "y": 3182.859375
+      }
+    },
+    {
+      "name": "Invariant",
+      "category": "Transformational",
+      "template": "Throughout every permitted transformation of (), () continues to hold.",
+      "id": "continuity",
+      "unitId": "b38",
+      "slots": [
+        "the medically enabled transformations described at the clinic",
+        "the proposition that the person’s actual past experiences cannot be erased"
+      ],
+      "recurrence": "the persistence of lived history",
+      "pos": {
+        "x": 4480,
+        "y": 3349.859375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "aftermath",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s return to Serpent’s House",
+        {
+          "refs": [
+            "care",
+            "postchange"
+          ],
+          "join": "semicolon",
+          "text": "Lawrence is surprised and questions her reasons; he arranges for her to move to a women’s cooperative rather than abandoning her",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 4480,
+        "y": 3556.859375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "postchange",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s life after transition",
+        {
+          "refs": [
+            "memorial",
+            "work-again",
+            "spike-return",
+            "eagle",
+            "counseling",
+            "arena",
+            "departure-lawrence",
+            "audri",
+            "dream",
+            "ending"
+          ],
+          "join": "semicolon",
+          "text": "her colleagues acknowledge the change and her social arrangements alter; the premise that becoming a woman will solve her relational problem remains to be tested",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 4800,
+        "y": 3544.359375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "memorial",
+      "unitId": "b9",
+      "slots": [
+        "the war memorial at the hegemony",
+        {
+          "refs": [
+            "naming"
+          ],
+          "join": "semicolon",
+          "text": "a sculptural work constructed in the cafeteria is damaged in a spectacular accident; disputes about naming and displaying it expose differences between artistic intention and institutional meaning",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 5120,
+        "y": 2623.859375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "work-again",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s work at the hegemony",
+        {
+          "refs": [
+            "economic-pressure"
+          ],
+          "join": "semicolon",
+          "text": "her technical capacities remain, yet her efficiency index begins to deteriorate; later she immerses herself in work while waiting for emotional change",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 5120,
+        "y": 2828.859375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "spike-return",
+      "unitId": "b9",
+      "slots": [
+        "the unexpected meeting with the Spike",
+        {
+          "refs": [
+            "theatre",
+            "letter"
+          ],
+          "join": "semicolon",
+          "text": "the troupe has dispersed after its funding ended; the Spike now teaches, while the war has made Windy’s fate uncertain; Bron’s transformation does not restore their former intimacy",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 5120,
+        "y": 3033.859375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "eagle",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s life at the Eagle",
+        {
+          "refs": [
+            "friends",
+            "continuity"
+          ],
+          "join": "semicolon",
+          "text": "she withdraws from Lawrence and listens to Prynn’s accounts of her social and sexual difficulties, recalling aspects of Alfred’s situation",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 5120,
+        "y": 3245.859375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "counseling",
+      "unitId": "b9",
+      "slots": [
+        "Brian’s discussions with Bron",
+        {
+          "refs": [
+            "genetics",
+            "protect-myth"
+          ],
+          "join": "semicolon",
+          "text": "he questions her expectation of being continuously conscious of womanhood and her desire to be unlike most women; bodily development cannot be understood solely from the presence of a genetic pattern",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 5120,
+        "y": 3457.859375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "arena",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s visit to a venue for meeting men",
+        {
+          "refs": [
+            "passivity",
+            "sam-encounter"
+          ],
+          "join": "semicolon",
+          "text": "she wants to be approached while believing that acknowledging or initiating an approach would defeat the relation she seeks; the desired arrangement makes her own participation increasingly impossible",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 5120,
+        "y": 3669.859375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "passivity",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s ideal of feminine conduct",
+        {
+          "refs": [
+            "protect-myth"
+          ],
+          "join": "semicolon",
+          "text": "she restricts what she allows herself to do, and the restrictions impede the satisfaction she wants",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 5440,
+        "y": 3569.109375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "sam-encounter",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s later encounter with Sam",
+        {
+          "refs": [
+            "sam-transition",
+            "reversal"
+          ],
+          "join": "semicolon",
+          "text": "he recognizes her difficulties but refuses the role she imagines for him; he tells her that she is still changing and can arrive somewhere else",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 5440,
+        "y": 3774.109375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "departure-lawrence",
+      "unitId": "b9",
+      "slots": [
+        "Lawrence’s letter from Neriad",
+        {
+          "refs": [
+            "care"
+          ],
+          "join": "semicolon",
+          "text": "he has joined a traveling music commune, and the ordinary possibility of visiting him is gone; Bron feels both relief and regret",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 5120,
+        "y": 3881.859375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "audri",
+      "unitId": "b9",
+      "slots": [
+        "Audri’s attempt to approach Bron",
+        {
+          "refs": [
+            "fabrication"
+          ],
+          "join": "semicolon",
+          "text": "Bron rejects her by inventing a history in which the Spike has become a possessive pursuer; Audri takes the narrative seriously",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 5120,
+        "y": 4086.859375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "fabrication",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s revision of her past",
+        {
+          "refs": [
+            "letter",
+            "reversal"
+          ],
+          "join": "semicolon",
+          "text": "she appropriates features of other people’s accounts and reverses the relation between herself and the Spike; the story gives her a satisfaction she cannot explain",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 5440,
+        "y": 4083.359375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "dream",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s dream of a performance",
+        {
+          "refs": [
+            "theatre"
+          ],
+          "join": "semicolon",
+          "text": "figures from her life collaborate on a script in which she performs grievance; the applause does not dispel her distress",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 5120,
+        "y": 4291.859375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "ending",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s final return to self-explanation",
+        {
+          "refs": [
+            "self-image"
+          ],
+          "join": "semicolon",
+          "text": "she treats her dishonesty as another reason to need a man, while her sense of emptiness and displacement persists",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 5120,
+        "y": 4496.859375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "self-image",
+      "unitId": "b9",
+      "slots": [
+        "Bron’s account of herself",
+        {
+          "refs": [
+            "classification"
+          ],
+          "join": "semicolon",
+          "text": "she repeatedly constructs a category in which her experience can be explained, yet the explanation changes as her relationships resist it",
+          "textAt": 0
+        }
+      ],
+      "recurrence": "Bron’s account of herself remains unsettled",
+      "pos": {
+        "x": 640,
+        "y": -1903.015625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "literary",
+      "unitId": "b9",
+      "slots": [
+        "the science-fictional enterprise",
+        {
+          "refs": [
+            "episteme",
+            "naming",
+            "genre",
+            "expectation",
+            "slade"
+          ],
+          "join": "semicolon",
+          "text": "the world that Bron inhabits and the language used to describe it require each other to become intelligible; the work notes expose that relation",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 0,
+        "y": 1157.984375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "episteme",
+      "unitId": "b9",
+      "slots": [
+        "Sam’s discussion of historical intelligibility",
+        {
+          "refs": [
+            "material-model"
+          ],
+          "join": "semicolon",
+          "text": "an explanation intelligible in the twenty-second century may sound nonsensical in twentieth-century language; historically organized knowledge determines how sentences can be received",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": 886.734375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "naming",
+      "unitId": "b9",
+      "slots": [
+        "the naming of entities",
+        {
+          "refs": [
+            "reference"
+          ],
+          "join": "semicolon",
+          "text": "a name connects its referent to other cultural elements through metonymy, and these connections accumulate into a textus",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 5440,
+        "y": 2623.859375
+      }
+    },
+    {
+      "name": "Negation",
+      "category": "Propositional",
+      "template": "It is not the case that ().",
+      "id": "genre",
+      "unitId": "b16",
+      "slots": [
+        "the two terms in the name science fiction exhaustively define the literary enterprise that they name"
+      ],
+      "pos": {
+        "x": 320,
+        "y": 1091.734375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "expectation",
+      "unitId": "b9",
+      "slots": [
+        "the sequential activity of reading",
+        {
+          "refs": [
+            "rules"
+          ],
+          "join": "semicolon",
+          "text": "sentences produce expectations that later sentences fulfill, alter or frustrate; the text becomes more than the succession of the events it describes",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": 1227.734375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "slade",
+      "unitId": "b9",
+      "slots": [
+        "the critical fiction about Ashima Slade",
+        {
+          "refs": [
+            "lectures",
+            "sygn",
+            "modular",
+            "coherence"
+          ],
+          "join": "semicolon",
+          "text": "the death of the philosopher in wartime gives the surviving account a historical limit; the biographical frame also records the difficulty of understanding the work",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": 1432.734375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "lectures",
+      "unitId": "b9",
+      "slots": [
+        "the Harbin-Y lectures",
+        "repeated institutional misunderstandings precede the projected lectures on the modular calculus; only partial lecture material survives"
+      ],
+      "pos": {
+        "x": 640,
+        "y": 1172.734375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "sygn",
+      "unitId": "b9",
+      "slots": [
+        "Slade’s life among intellectual and religious communities",
+        "the relation between his philosophy and the Sygn remains difficult to reconstruct; the surviving evidence does not authorize an exhaustive account of the commune’s experience"
+      ],
+      "pos": {
+        "x": 640,
+        "y": 1339.734375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "modular",
+      "unitId": "b9",
+      "slots": [
+        "the problem of the modular calculus",
+        {
+          "refs": [
+            "passage",
+            "model-gap",
+            "modularity",
+            "parallel"
+          ],
+          "join": "semicolon",
+          "text": "a relational system must receive something from another system and organize it in a way that permits a third system to recognize a model",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 640,
+        "y": 1506.734375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "passage",
+      "unitId": "b9",
+      "slots": [
+        "modeling through sensory systems",
+        {
+          "refs": [
+            "material-model"
+          ],
+          "join": "semicolon",
+          "text": "a pattern reaching the brain is already selected and transformed by the physical apparatus through which it passes; the transformation contributes to the resulting model",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": 1318.984375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "model-gap",
+      "unitId": "b9",
+      "slots": [
+        "the relation between a model and what is modeled",
+        {
+          "refs": [
+            "reference"
+          ],
+          "join": "semicolon",
+          "text": "the correspondence depends on which distinctions and relations are preserved in the process of representation",
+          "textAt": 0
+        }
+      ],
+      "recurrence": "the problem of the relation between the model and its referent recurs",
+      "pos": {
+        "x": 960,
+        "y": -1061.015625
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "The proposition that ().",
+      "id": "parallel",
+      "unitId": "b15",
+      "slots": [
+        "parallel modeling systems may express relations more efficiently than a purely serial description; diagrams can help distinguish words from their referents"
+      ],
+      "pos": {
+        "x": 960,
+        "y": 1735.984375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "modularity",
+      "unitId": "b9",
+      "slots": [
+        "Slade’s analysis of a simple sentence about a hammer striking a nail",
+        {
+          "refs": [
+            "direction",
+            "decomposition",
+            "reference"
+          ],
+          "join": "semicolon",
+          "text": "articles, nouns, verb and ordering model different aspects of the situation; even the direction of a relation is a relation",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": 1523.984375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "direction",
+      "unitId": "b9",
+      "slots": [
+        "the order of the words",
+        {
+          "refs": [
+            "reversal"
+          ],
+          "join": "semicolon",
+          "text": "the placement of noun phrases around the verb models which entity acts and which receives the action",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 1424.984375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "decomposition",
+      "unitId": "b9",
+      "slots": [
+        "different ways of decomposing a sentence",
+        {
+          "refs": [
+            "reference"
+          ],
+          "join": "semicolon",
+          "text": "a fully specified arrangement of letters can preserve the sentence while obscuring the relationships among the represented objects; another encoding can retain more of these relations",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 1629.984375
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "reference",
+      "unitId": "b9",
+      "slots": [
+        "modular description",
+        {
+          "refs": [
+            "model-gap"
+          ],
+          "join": "semicolon",
+          "text": "a description preserves routes back to at least some elements and relations of the situation being modeled",
+          "textAt": 0
+        }
+      ],
+      "recurrence": "the problem of preserving reference routes returns",
+      "pos": {
+        "x": 1280,
+        "y": -1061.015625
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "coherence",
+      "unitId": "b9",
+      "slots": [
+        "the unfinished task of the calculus",
+        {
+          "refs": [
+            "modular"
+          ],
+          "join": "semicolon",
+          "text": "Slade distinguishes completeness from modularity and describes the need for algorithms that can assess coherence; these questions were to be developed further in lectures not delivered",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 640,
+        "y": 1718.734375
+      }
+    }
+  ],
+  "source": {
+    "title": "Trouble on Triton: An Ambiguous Heterotopia",
+    "author": "Samuel R. Delany",
+    "publisher": "Wesleyan University Press (source edition)",
+    "publication": "1976 (first publication); 1996 (source edition)",
+    "relationship": "Interpretative synthesis in response to the original work",
+    "rights": "Publication permission for this reading has not been established."
+  }
+}

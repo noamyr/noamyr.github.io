@@ -1,0 +1,961 @@
+{
+  "version": 3,
+  "title": "To Scissor an Ecotone",
+  "custom": [],
+  "roots": [
+    {
+      "name": "Axiom",
+      "category": "Epistemological",
+      "template": "Let it be granted that ().",
+      "id": "encounter",
+      "unitId": "b24",
+      "slots": [
+        {
+          "refs": [
+            "stranger",
+            "river",
+            "body",
+            "morning"
+          ],
+          "join": "semicolon",
+          "text": "Fufei is ashamed of the river from which she has been drinking her whole life, and whose water has sustained nearly everything she has eaten",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 0,
+        "y": -69
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "stranger",
+      "unitId": "b9",
+      "slots": [
+        "the woman beside her",
+        {
+          "refs": [
+            "shame"
+          ],
+          "join": "semicolon",
+          "text": "she likes the fresh, earthy smell of the river and recognizes something familiar in Fufei’s otherwise indescribable shame",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": -691.5
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "id": "shame",
+      "unitId": "b10",
+      "slots": [
+        "the shame Fufei feels about the river",
+        "of uncertain resemblance",
+        "Yuhwa’s shame about her own body"
+      ],
+      "pos": {
+        "x": 640,
+        "y": -687.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "river",
+      "unitId": "b9",
+      "slots": [
+        "the river itself",
+        {
+          "refs": [
+            "river-elements",
+            "instances"
+          ],
+          "join": "semicolon",
+          "text": "Fufei has tried unsuccessfully to understand what exactly she is ashamed of",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": -429
+      }
+    },
+    {
+      "name": "Structure",
+      "category": "Relational",
+      "template": "A () consists of the following elements: ().",
+      "id": "river-elements",
+      "unitId": "b13",
+      "slots": [
+        "possible account of the river",
+        {
+          "refs": [],
+          "join": "semicolon",
+          "text": "the water in a valley, the flow of that liquid, its idea, a single water molecule, watergrass, a carp feeding on it, or a child with a fishing pole",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 640,
+        "y": -489.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "instances",
+      "unitId": "b9",
+      "slots": [
+        "these instances",
+        "Fufei can sometimes appreciate them individually, yet the river itself stands there monstrously, leaving her unmoored"
+      ],
+      "pos": {
+        "x": 640,
+        "y": -322.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "body",
+      "unitId": "b9",
+      "slots": [
+        "Yuhwa’s body",
+        {
+          "refs": [
+            "body-change",
+            "surgery",
+            "shame-change",
+            "mutable-boundary"
+          ],
+          "join": "semicolon",
+          "text": "sometimes she is her body, sometimes its dweller; drowning in it and escaping from it are both possible forms of disembodiment",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": 104
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "body-change",
+      "unitId": "b9",
+      "slots": [
+        "the body",
+        {
+          "refs": [
+            "dweller"
+          ],
+          "join": "semicolon",
+          "text": "it morphs by itself and changes Yuhwa in turn",
+          "textAt": 0
+        }
+      ],
+      "recurrence": "the body continues to morph and change her",
+      "pos": {
+        "x": 640,
+        "y": -155.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "dweller",
+      "unitId": "b9",
+      "slots": [
+        "Yuhwa",
+        {
+          "refs": [
+            "body-change"
+          ],
+          "join": "semicolon",
+          "text": "she reshapes her body to the extent it allows her to",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": -155.5
+      }
+    },
+    {
+      "name": "Constructor",
+      "category": "Transformational",
+      "template": "From (), a () can be constructed.",
+      "id": "surgery",
+      "unitId": "b33",
+      "slots": [
+        "much of the same skin tissue, folded differently so that what was convex becomes concave",
+        "surgically formed body part"
+      ],
+      "pos": {
+        "x": 640,
+        "y": 50.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "shame-change",
+      "unitId": "b9",
+      "slots": [
+        "shame",
+        "there is no such thing as resolution; all it does is transform"
+      ],
+      "pos": {
+        "x": 640,
+        "y": 238.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "morning",
+      "unitId": "b9",
+      "slots": [
+        "their shared morning",
+        {
+          "refs": [
+            "flood"
+          ],
+          "join": "semicolon",
+          "text": "the bathroom’s flows drown out the river; Fufei warms her cold, wet hands between Yuhwa’s thighs, and after touching and eating bread together they exchange names and leave open the possibility of meeting again",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 320,
+        "y": 529.5
+      }
+    },
+    {
+      "name": "Axiom",
+      "category": "Epistemological",
+      "template": "Let it be granted that ().",
+      "id": "flood",
+      "unitId": "b24",
+      "slots": [
+        {
+          "refs": [
+            "flood-boundary",
+            "work",
+            "inertia",
+            "recovery"
+          ],
+          "join": "semicolon",
+          "text": "Fufei finds Yuhwa difficult to reach, and hesitates to press beyond the anonymity that afforded their candour",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 640,
+        "y": 541.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "flood-boundary",
+      "unitId": "b9",
+      "slots": [
+        "the unprecedented flood",
+        {
+          "refs": [
+            "disruption",
+            "immobile"
+          ],
+          "join": "semicolon",
+          "text": "the river pushes its frontier into the town overnight; toilets gurgle, shower drains overflow, flimsy walls burst, and rooms receive sediment and uprooted trees",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": 142
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "disruption",
+      "unitId": "b9",
+      "slots": [
+        "the town",
+        "schools close, concerts are cancelled, the election is postponed and public transport runs at reduced capacity; the plumbing company receives more calls than it can handle"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 81.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "immobile",
+      "unitId": "b9",
+      "slots": [
+        "Fufei",
+        "although she lives far from the river, she is alone and immobilized in her bedroom; in the darkness its sound comes from everywhere"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 248.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "work",
+      "unitId": "b9",
+      "slots": [
+        "Fufei’s first plumbing assignment after the flood",
+        {
+          "refs": [
+            "fold",
+            "vomit",
+            "mutable-boundary"
+          ],
+          "join": "semicolon",
+          "text": "sediment remains in a toilet and a brown line marks the walls; the client apologizes for what came up from the river, and Fufei feels she owes an apology without knowing what for",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": 530
+      }
+    },
+    {
+      "name": "State transition",
+      "category": "Transformational",
+      "template": "Under the condition (), a state () may become a state ().",
+      "id": "fold",
+      "unitId": "b37",
+      "slots": [
+        "that Fufei experiences the bathroom splitting open and folding inside out",
+        "in which the brown line runs along the walls",
+        "in which that line is the edge of the river and cold mud lies between her bare toes"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 415.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "vomit",
+      "unitId": "b9",
+      "slots": [
+        "the moment the client asks if she is okay",
+        "Fufei returns to the bathroom, bends over the toilet and vomits; she presses the flush button, but it does not flush"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 654.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "inertia",
+      "unitId": "b9",
+      "slots": [
+        "Fufei’s subsequent inability to leave home",
+        "she is left alive only because she cannot drown like others; she cannot shower for more than a week, and on the eighth day her flesh smells like waterlogged vegetation beginning to decay along the riverbank"
+      ],
+      "pos": {
+        "x": 960,
+        "y": 743
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "recovery",
+      "unitId": "b9",
+      "slots": [
+        "recovery",
+        {
+          "refs": [
+            "capacities",
+            "odor"
+          ],
+          "join": "semicolon",
+          "text": "it is painstaking and unsteady; Fufei wakes feeling differently, takes a shower and returns to work",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 960,
+        "y": 910
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "capacities",
+      "unitId": "b9",
+      "slots": [
+        "her returning capacities",
+        "some return sooner than others; for a while she maintains other people’s bathrooms better than her own, and the damp laundry she forgets to hang develops its own smell"
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 839.75
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "odor",
+      "unitId": "b9",
+      "slots": [
+        "her changed bodily odor",
+        {
+          "refs": [
+            "clinic"
+          ],
+          "join": "semicolon",
+          "text": "as she resumes caring for herself, her flesh no longer reminds her of the river, except for her vagina",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1280,
+        "y": 1006.75
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "clinic",
+      "unitId": "b9",
+      "slots": [
+        "Fufei’s inquiry into the changed smell",
+        {
+          "refs": [
+            "culture",
+            "sequencing",
+            "match",
+            "ecology",
+            "recall"
+          ],
+          "join": "semicolon",
+          "text": "she suspects an infection and prefers supplying a sample of discharge to direct examination",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1600,
+        "y": 1003.25
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "culture",
+      "unitId": "b9",
+      "slots": [
+        "the culture plate",
+        {
+          "refs": [
+            "daily"
+          ],
+          "join": "semicolon",
+          "text": "the gynecologist finds no sign of infection, and explains that she has never encountered two sets of genitals that look and smell the same",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 499.25
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "daily",
+      "unitId": "b9",
+      "slots": [
+        "the body",
+        {
+          "refs": [
+            "body-change"
+          ],
+          "join": "semicolon",
+          "text": "it is made anew each day",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 499.25
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "sequencing",
+      "unitId": "b9",
+      "slots": [
+        "metagenomic sequencing",
+        "it may detect microorganisms missed by culture; it is not covered by insurance, but the persistent odor brings Fufei back to the clinic"
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 705.25
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "match",
+      "unitId": "b9",
+      "slots": [
+        "the sequencing results",
+        {
+          "refs": [
+            "transfer",
+            "connection"
+          ],
+          "join": "semicolon",
+          "text": "there is no cause for concern about Fufei’s health, yet several strains are genetically almost identical to strains from the vaginal sample of an unidentified flood victim in the city’s databank",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 872.25
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "transfer",
+      "unitId": "b9",
+      "slots": [
+        "closely related vaginal microbial strains",
+        "they are sometimes found in mothers and daughters or in people who have been intimate"
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 811.75
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "connection",
+      "unitId": "b9",
+      "slots": [
+        "the resemblance between the bacterial strains",
+        "it is significant enough to indicate a connection, while the identity of the deceased remains uncertain"
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 978.75
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "ecology",
+      "unitId": "b9",
+      "slots": [
+        "the gynecologist’s inference from the culture",
+        {
+          "refs": [
+            "succession",
+            "behaviour"
+          ],
+          "join": "semicolon",
+          "text": "she had guessed Fufei was trans from a bacterial combination often found in vaginas lined with skin, but Fufei has had her genitals from birth",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 1214
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "succession",
+      "unitId": "b9",
+      "slots": [
+        "the microorganisms inhabiting the surface of an organ after vaginoplasty",
+        "they find themselves in a different environment; some survive, some disappear and others arrive, so an ecology specific to the newly formed organ emerges"
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 1145.75
+      }
+    },
+    {
+      "name": "Relation",
+      "category": "Relational",
+      "template": "() stands in the relation () to ().",
+      "id": "behaviour",
+      "unitId": "b10",
+      "slots": [
+        "the behaviour of the same bacteria",
+        "of dependence",
+        "the other bacteria with which they live"
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 1312.75
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "recall",
+      "unitId": "b9",
+      "slots": [
+        "the question of whether Fufei has had sex with anyone who has undergone vaginoplasty",
+        {
+          "refs": [
+            "delta"
+          ],
+          "join": "semicolon",
+          "text": "a sound dormant since that night crystallizes into an image of Yuhwa; Fufei knows only her first name, and the doctor offers to send the sequencing results to the restoration department with her permission",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 1920,
+        "y": 1514.25
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "delta",
+      "unitId": "b9",
+      "slots": [
+        "Fufei’s walk with the identification officer Sinann",
+        {
+          "refs": [
+            "location",
+            "lake",
+            "identification",
+            "fish",
+            "later"
+          ],
+          "join": "semicolon",
+          "text": "the two women go toward the delta, where a body was recovered; Fufei and Yuhwa had spent only one night together, and her profile now says last seen a long time ago",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2240,
+        "y": 1510.75
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "location",
+      "unitId": "b9",
+      "slots": [
+        "the location at which the body was found",
+        "there is no way of knowing where the person entered the water; locating Yuhwa’s former apartment might help find someone who knew her"
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 1145.75
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "lake",
+      "unitId": "b9",
+      "slots": [
+        "the crescent-shaped lake",
+        {
+          "refs": [
+            "flow",
+            "lake-shame",
+            "mutable-boundary"
+          ],
+          "join": "semicolon",
+          "text": "it was once a stretch of the river, separated by a narrow strip of land until the flood washed part of that strip away; the direction of exchange depends on the water level",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 1312.75
+      }
+    },
+    {
+      "name": "Disjunction",
+      "category": "Propositional",
+      "template": "At least one of () or () holds.",
+      "id": "flow",
+      "unitId": "b18",
+      "slots": [
+        "the claim that the lake drains into the river",
+        "the claim that the river drains into the lake"
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 1226.75
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "lake-shame",
+      "unitId": "b9",
+      "slots": [
+        "the lake, which retains a name of its own",
+        {
+          "refs": [
+            "river"
+          ],
+          "join": "semicolon",
+          "text": "it is now connected to the river Fufei has been ashamed of, and she wonders whether it too has become part of that shame",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 1414.75
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "identification",
+      "unitId": "b9",
+      "slots": [
+        "Sinann’s answer when asked whether the body really was Yuhwa’s",
+        {
+          "refs": [
+            "connection"
+          ],
+          "join": "semicolon",
+          "text": "it could also have been someone else close to her",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 1525.75
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "fish",
+      "unitId": "b9",
+      "slots": [
+        "the fish at the exposed roots beyond the channel mouth",
+        "it crosses the shallow water and reverses course; tiny translucent creatures rise from the murk in jerky bursts, and a few disappear into its protruding mouth; Fufei declines further updates, while remaining available if needed"
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 1731.75
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "later",
+      "unitId": "b9",
+      "slots": [
+        "Fufei many years later",
+        {
+          "refs": [
+            "daphnia",
+            "dormancy",
+            "city",
+            "final"
+          ],
+          "join": "semicolon",
+          "text": "she recognizes the movement of those creatures in a jar of green water at the home of someone with whom she is spending the night",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2560,
+        "y": 1898.75
+      }
+    },
+    {
+      "name": "Constant",
+      "category": "Ontological",
+      "template": "There is a particular () called ().",
+      "id": "daphnia",
+      "unitId": "b3",
+      "slots": [
+        "kind of small organism grown as fish food",
+        "Daphnia, or water fleas"
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 1624.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "dormancy",
+      "unitId": "b9",
+      "slots": [
+        "the resting eggs produced by Daphnia",
+        {
+          "refs": [
+            "hatch"
+          ],
+          "join": "semicolon",
+          "text": "they may outlast the adults for decades or even centuries in sediment",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 1812.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "hatch",
+      "unitId": "b9",
+      "slots": [
+        "the conditions for hatching",
+        "they vary by species; sometimes stirring up sediment is enough, although most of the eggs buried at the bottom may never hatch"
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 1832
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "city",
+      "unitId": "b9",
+      "slots": [
+        "the riverside metropolis",
+        "flooding has become almost annual, and Fufei carries dry socks in her toolbox and checks which bridges are open before arranging to meet someone across the river; the restoration department has never called her back, and she does not know what that means"
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 2018.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "final",
+      "unitId": "b9",
+      "slots": [
+        "Fufei’s relation to the river",
+        {
+          "refs": [
+            "shame-change",
+            "footprints"
+          ],
+          "join": "semicolon",
+          "text": "she remains ashamed of it and has nearly drowned in the very idea of it several times",
+          "textAt": 0
+        }
+      ],
+      "pos": {
+        "x": 2880,
+        "y": 2185.5
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "id": "footprints",
+      "unitId": "b9",
+      "slots": [
+        "her walks into the places where the river’s water wanders",
+        "one day she walks farther into the marshy plain than usual; water wells up in every footprint, becoming a row of little puddles"
+      ],
+      "pos": {
+        "x": 3200,
+        "y": 2208.5
+      }
+    },
+    {
+      "name": "Proposition",
+      "category": "Propositional",
+      "template": "The proposition that ().",
+      "id": "mutable-boundary",
+      "unitId": "b15",
+      "slots": [
+        "a change in the configuration of a boundary can alter the relations among the things it joins or separates"
+      ],
+      "pos": {
+        "x": 640,
+        "y": 405.5
+      }
+    }
+  ],
+  "source": {
+    "title": "To Scissor an Ecotone",
+    "author": "Noam Youngrak Son",
+    "publisher": "Author-supplied manuscript",
+    "publication": "Publication details not supplied",
+    "relationship": "Interpretative synthesis in response to the original work",
+    "rights": "Rights remain with the applicable copyright holder."
+  }
+}
