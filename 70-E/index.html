@@ -607,20 +607,18 @@ $('clear').onclick=()=>{if((state.roots.length||state.title)&&confirm('Clear the
 $('example').onclick=()=>{
  if(state.roots.length&&!confirm('Replace the current composition with an example? You can undo this.'))return;
  change(()=>{
-  // The graph is circular, but the complete sentences remain autonomous.
+  // A Recursion: preserve source diction, using autonomous statements and shared constituents.
   const node=(name,template,slots,reference)=>{const u=builtins.find(u=>u.name===name);if(!u||slots.length!==slotsIn(template))throw Error('Invalid example unit: '+name);return {...newNode(u),template,slots,...(reference?{reference}:{})}};
   const ref=n=>({refs:[n.id],text:'',textAt:0,join:'and'});
-  const time=node('Relation','The relation of () to () is that ().',['Time','','the former enables the passengers to share the latter'],'time');
-  const warmth=node('Relation','The relation of () to () is that ().',['the warmth shared inside',ref(time),'the former enables the latter to continue progressing'],'bodily heat');time.slots[1]=ref(warmth);
-  const voyage=node('Axiom','Let it be granted that ().',[{refs:[],text:'a ship sails through time, cutting open the substrate of reasons not to continue with every millimeter it moves',textAt:0,join:'and'}]);
-  const space=node('Predicate','Of (), it may be said that ().',['the ship’s movement','it makes space for itself'],'the ship’s movement');
-  const trail=node('Predicate','Of (), it may be said that ().',[ref(space),'its trail is immediately erased, since that ontological meaninglessness does not allow vacuum']);
-  const coincidence=node('Equality','() and () may coincide.',['A place the ship has yet to reach','the place it left'],'the coincidence of departure and destination');
-  const bodies=node('Invariant','Throughout every permitted transformation of (), () continues to hold.',['the ship’s trajectory','the distinction between the bodies aboard and what they once were'],'the difference of the bodies aboard');
-  const returning=node('Hypothesis','Suppose that ().',['the ship’s return is a fold within itself']);
-  const route=node('Expression','a ship sails through (), cutting open the substrate of reasons not to continue with every millimeter it moves',[ref(time)]);voyage.slots[0]=ref(route);
-  const fold=node('Expression','the ship’s return is a fold within itself, permitting () without abolishing ()',[ref(coincidence),ref(bodies)]);returning.slots[0]=ref(fold);
-  state.roots=[voyage,time,warmth,space,trail,returning,coincidence,bodies,route,fold];state.title='A Recursion';delete state.source;active=null;linkSource=null;
+  const inline=(nodes,segments)=>({refs:nodes.map(n=>n.id),segments,join:'and',text:'',textAt:0});
+  const ship=node('Expression','()',['ship']);
+  const time=node('Relation','() is what () need in order to ().',['Time','its passengers',''],'time');
+  const warmth=node('Relation','() is also what allows () to ().',['The warmth shared inside',ref(time),'continue progressing'],'bodily heat');
+  time.slots[2]=inline([warmth],['continue sharing ','']);
+  const voyage=node('Axiom','Let it be granted that ().',[inline([ship,time],['a ',' sails through ',', cutting open the substrate of reasons not to continue with every millimeter it moves'])]);
+  const space=node('Predicate','Of (), it may be said that ().',[inline([ship],["the ","'s movement"]),'it makes space for itself while its trail gets immediately erased, since that ontological meaninglessness doesn’t allow vacuum']);
+  const returning=node('Relation','() is (), so that ().',[inline([ship],["the ","'s return"]),'a fold within itself','a place it has yet to reach may coincide with the place it left, without the bodies aboard ever having to become what they once were']);
+  state.roots=[voyage,time,warmth,space,returning,ship];state.title='A Recursion';delete state.source;active=null;linkSource=null;
  });fitGraph();
 };
 $('copy').onclick=async()=>{const {text}=compiled();try{await navigator.clipboard.writeText(text)}catch(e){let ta=el('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.append(ta);ta.select();let ok=document.execCommand('copy');ta.remove();if(!ok){toast('Copy unavailable; select the reading text manually.');return}}toast('Continuous text copied.')};
