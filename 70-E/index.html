@@ -392,7 +392,13 @@ function validate(raw){
  const cleanUnit=u=>{if(!u||typeof u.name!=='string'||typeof u.template!=='string'||!u.template.trim()||u.template.length>20000||slotsIn(u.template)>100||!CATEGORIES.includes(u.category))throw Error('Invalid unit.');return {name:u.name.slice(0,100),category:u.category,template:u.template}};
  const custom=raw.custom.map(u=>{const c=cleanUnit(u);if(typeof u.id!=='string'||!u.id||used.has(u.id))throw Error('Duplicate or missing vocabulary identifier.');used.add(u.id);return {...c,id:u.id}});
  function cleanNode(n,d=0){if(nodes.length>=5000||d>100)throw Error('Composition exceeds import limit.');const c=cleanUnit(n);if(!Array.isArray(n.slots)||n.slots.length!==slotsIn(n.template))throw Error('Invalid slot count.');const id=raw.version===1?uid():n.id;if(typeof id!=='string'||!id||ids.has(id))throw Error('Duplicate or missing module identifier.');ids.add(id);const out={...c,...(n.unitId==='b39'&&n.name==='Expression'?{category:'Ontological'}:{}),id,unitId:typeof n.unitId==='string'?n.unitId:'',slots:[],...(Array.isArray(n.relations)?{relations:[...new Set(n.relations.filter(x=>typeof x==='string'))]}:{}),...(typeof n.reference==='string'&&n.reference.trim()?{reference:n.reference.trim().slice(0,300)}:{}),...(typeof n.recurrence==='string'&&n.recurrence.trim()?{recurrence:n.recurrence.slice(0,200)}:{}),...(n.pos&&Number.isFinite(n.pos.x)&&Number.isFinite(n.pos.y)?{pos:{x:n.pos.x,y:n.pos.y}}:{})};nodes.push(out);out.slots=n.slots.map(v=>{if(typeof v==='string')return v;if(raw.version===1)return {refs:[cleanNode(v,d+1).id]};const refs=Array.isArray(v?.refs)?v.refs:typeof v?.ref==='string'?[v.ref]:null;if(!refs||refs.some(x=>typeof x!=='string')||(v.text!==undefined&&typeof v.text!=='string'))throw Error('Invalid connection.');const segmented=Array.isArray(v.segments);if(segmented&&(v.segments.length!==refs.length+1||v.segments.some(x=>typeof x!=='string')||v.segments.join('').length>20000))throw Error('Invalid inline text.');const unique=segmented?refs:[...new Set(refs)];return {...(segmented?{segments:v.segments.slice()}:{}),refs:unique,join:['and','or','comma','semicolon'].includes(v.join)?v.join:'and',text:typeof v.text==='string'?v.text:'',textAt:Number.isInteger(v.textAt)?Math.max(0,Math.min(unique.length,v.textAt)):unique.length}});return out}
- raw.roots.forEach(n=>cleanNode(n));const map=new Map(nodes.map(n=>[n.id,n]));for(const n of nodes){for(const v of n.slots)for(const id of refsOf(v))if(!map.has(id))throw Error('Missing connected module.');if(n.relations){if(n.relations.some(id=>!map.has(id)))throw Error('Missing related module.');if(n.relations.length){for(const id of n.relations){const target=map.get(id);if(!standalone(target))target.reference=referencePhrase(target)}n.template=n.template.trim().replace(/[.!?]+$/,'')+'. Compare with ().';n.slots.push({refs:n.relations,join:'semicolon',text:'',textAt:0});}delete n.relations}}const source=raw.source&&typeof raw.source==='object'?Object.fromEntries(['title','author','publisher','publication','relationship','rights'].filter(k=>typeof raw.source[k]==='string').map(k=>[k,raw.source[k].slice(0,1000)])):null;return {version:3,title:raw.title.slice(0,500),custom,roots:nodes,...(source&&Object.keys(source).length?{source}:{})}
+ raw.roots.forEach(n=>cleanNode(n));const map=new Map(nodes.map(n=>[n.id,n]));for(const n of nodes){for(const v of n.slots)for(const id of refsOf(v))if(!map.has(id))throw Error('Missing connected module.');if(n.relations){if(n.relations.some(id=>!map.has(id)))throw Error('Missing related module.');if(n.relations.length){for(const id of n.relations){const target=map.get(id);if(!standalone(target))target.reference=referencePhrase(target)}n.template=n.template.trim().replace(/[.!?]+$/,'')+'. Compare with ().';n.slots.push({refs:n.relations,join:'semicolon',text:'',textAt:0});}delete n.relations}}const source=raw.source&&typeof raw.source==='object'?Object.fromEntries(['title','author','publisher','publication','relationship','rights','expansionEdition'].filter(k=>typeof raw.source[k]==='string').map(k=>[k,raw.source[k].slice(0,1000)])):null;
+ if(source&&Array.isArray(raw.source.addedPassages)){
+  source.addedPassages=raw.source.addedPassages.slice(0,nodes.length)
+    .filter(p=>p&&map.has(p.module)&&Number.isInteger(p.chapter)&&p.chapter>0)
+    .map(({module,chapter})=>({module,chapter}));
+ }
+ return {version:3,title:raw.title.slice(0,500),custom,roots:nodes,...(source&&Object.keys(source).length?{source}:{})}
 
 }
 try{let stored=localStorage.getItem(STORAGE);if(stored)state=validate(JSON.parse(stored))}catch(e){saveError=true;console.warn(e)}
@@ -636,11 +642,65 @@ function selectedOccurrences(id){return (occurrenceMap.get(id)||[]).filter(o=>ru
 function paintNavigation(){for(const b of $('roots').querySelectorAll('.graph-node.nav-selected'))b.classList.remove('nav-selected');if(navId)graphBox(navId)?.classList.add('nav-selected');for(const r of $('preview').querySelectorAll('.nav-related,.nav-current'))r.classList.remove('nav-related','nav-current');const list=selectedOccurrences(navId);for(const o of list)for(const r of runMap.get(o.key)||[]){r.classList.add('nav-related');if(o.key===navOccurrence)r.classList.add('nav-current')};const idx=list.findIndex(o=>o.key===navOccurrence);$('reading-navigation').hidden=!navId;$('nav-label').textContent=navId?`${findNode(navId)?.name||'Module'}${list.length>1?' · Occurrence '+(idx+1)+' of '+list.length:list.length?'':' · no visible reading'}`:'';$('nav-prev').hidden=$('nav-next').hidden=list.length<2;$('nav-prev').disabled=$('nav-next').disabled=list.length<2;paintGraphNavigation()}
 
 function moduleLabel(n){if(!n)return 'Module';const text=n.slots.map(v=>{const f=field(v);return (f.segments?f.segments.join('…'):f.text).trim()}).filter(Boolean).join(' · ');return n.name+(text?' — '+text.slice(0,125)+(text.length>125?'…':''):'')}
-function graphNeighbors(id){const current=findNode(id);if(!current)return {backward:[],forward:[],lateral:[]};const parents=state.roots.filter(n=>graphChildren(n).some(c=>c.id===id));const unique=nodes=>[...new Map(nodes.filter(Boolean).map(n=>[n.id,n])).values()];return {backward:unique(parents),forward:unique(graphChildren(current)),lateral:unique([...parents.flatMap(graphChildren),...(rootSequence.includes(id)?[findNode(rootSequence[rootSequence.indexOf(id)-1]),findNode(rootSequence[rootSequence.indexOf(id)+1])]:[])]).filter(n=>n.id!==id)}}
+function graphNeighbors(id){
+  const current=findNode(id);
+  if(!current)return {backward:[],forward:[],lateral:[]};
+  const parents=state.roots.filter(n=>graphChildren(n).some(c=>c.id===id));
+  const siblings=new Map(parents.flatMap(graphChildren).map(n=>[n.id,n]));
+  siblings.delete(id);
+  const index=rootSequence.indexOf(id);
+  const lateral=rootSequence.flatMap((rootId,i)=>{
+    if(rootId===id)return [];
+    const marks=[];
+    if(index>=0&&i===index-1)marks.push('Previous');
+    if(index>=0&&i===index+1)marks.push('Next');
+    if(siblings.delete(rootId))marks.push('Sibling');
+    return [{node:findNode(rootId),adjacent:index>=0&&Math.abs(i-index)===1,label:[...marks,'Root '+(i+1)].join(' · ')}];
+  });
+  return {backward:parents,forward:graphChildren(current),lateral:[
+    ...lateral.filter(item=>item.adjacent),
+    ...[...siblings.values()].map(node=>({node,label:'Sibling'})),
+    ...lateral.filter(item=>!item.adjacent)
+  ]};
+}
 const graphDirections={backward:'← Backward',forward:'Forward →',lateral:'↔ Lateral'};
-function paintGraphNavigation(){const n=findNode(navId),bar=$('graph-navigation');bar.hidden=!n;$('reading-graph-navigation').hidden=!n;if(!n)return;const label=$('graph-nav-label');label.textContent=moduleLabel(n);label.title=label.textContent;const neighbors=graphNeighbors(n.id);for(const [direction,items] of Object.entries(neighbors)){for(const prefix of ['graph-','reading-']){const select=$(prefix+direction);select.replaceChildren();const initial=el('option','',graphDirections[direction]+' ('+items.length+')');initial.value='';initial.selected=true;select.append(initial);for(const item of items){const option=el('option','',moduleLabel(item));option.value=item.id;select.append(option)}select.disabled=!items.length}}}
+function paintGraphNavigation(){
+  const n=findNode(navId);
+  $('graph-navigation').hidden=$('reading-graph-navigation').hidden=!n;
+  if(!n)return;
+  const label=$('graph-nav-label');
+  label.textContent=label.title=moduleLabel(n);
+  for(const [direction,items] of Object.entries(graphNeighbors(n.id))){
+    for(const prefix of ['graph-','reading-']){
+      const select=$(prefix+direction);
+      const initial=el('option','',graphDirections[direction]+' ('+items.length+')');
+      initial.value='';
+      initial.selected=true;
+      select.replaceChildren(initial);
+      for(const item of items){
+        const node=item.node||item;
+        const option=el('option','',(item.label?item.label+' — ':'')+moduleLabel(node));
+        option.value=node.id;
+        select.append(option);
+      }
+      select.disabled=!items.length;
+    }
+  }
+}
 function scrollReadingWithinPane(){const target=runMap.get(navOccurrence)?.[0];if(!target)return;const pane=innerWidth<=760?$('preview'):document.querySelector('.preview');const p=pane.getBoundingClientRect(),r=target.getBoundingClientRect();const header=innerWidth<=760?0:document.querySelector('.reading-header').offsetHeight;pane.scrollTo({top:pane.scrollTop+r.top-p.top-header-(pane.clientHeight-header-r.height)/2,behavior:'smooth'})}
-function graphTravel(direction,id){const old=occurrences.find(o=>o.key===navOccurrence),candidates=selectedOccurrences(id);let match;if(old){if(direction==='backward')match=candidates.find(o=>o.key===old.parentKey);if(direction==='forward')match=candidates.find(o=>o.parentKey===old.key);if(direction==='lateral')match=(rootSequence.includes(old.id)&&rootSequence.includes(id)&&Math.abs(rootSequence.indexOf(old.id)-rootSequence.indexOf(id))===1?candidates.find(o=>!o.parentKey&&!o.reference):null)||candidates.find(o=>o.parentKey===old.parentKey)}navigateGraph(id,{key:match?.key??null});scrollReadingWithinPane()}
+function graphTravel(direction,id){
+  const old=occurrences.find(o=>o.key===navOccurrence),candidates=selectedOccurrences(id);
+  let match;
+  if(direction==='lateral'&&rootSequence.includes(id)){
+    match=candidates.find(o=>!o.parentKey&&!o.reference);
+  }else if(old){
+    if(direction==='backward')match=candidates.find(o=>o.key===old.parentKey);
+    if(direction==='forward')match=candidates.find(o=>o.parentKey===old.key);
+    if(direction==='lateral')match=candidates.find(o=>o.parentKey===old.parentKey);
+  }
+  navigateGraph(id,{key:match?.key??null});
+  scrollReadingWithinPane();
+}
 for(const direction of Object.keys(graphDirections))for(const prefix of ['graph-','reading-'])$(prefix+direction).addEventListener('change',e=>{if(e.target.value)graphTravel(direction,e.target.value)});
 
 function chooseOccurrence(id,key){navId=id;const list=selectedOccurrences(id);navOccurrence=list.some(o=>o.key===key)?key:(list.find(o=>!o.reference)||list[0])?.key??null;paintNavigation()}

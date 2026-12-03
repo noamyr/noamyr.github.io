@@ -15,8 +15,34 @@
         "of a city in which the heat becomes lethal"
       ],
       "pos": {
-        "x": 1799,
-        "y": 2814
+        "x": 2687,
+        "y": 1507
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-01",
+      "slots": [
+        {
+          "refs": [
+            "the-e002"
+          ],
+          "segments": [
+            "",
+            " before sunrise in India"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the narration registers the trap before he heads out to help: “Here there was no escaping it”"
+      ],
+      "pos": {
+        "x": 2036,
+        "y": 2077
       }
     },
     {
@@ -42,8 +68,8 @@
         "their ability to lose heat to the surrounding air"
       ],
       "pos": {
-        "x": 1657,
-        "y": 2446
+        "x": 1746,
+        "y": 1933
       }
     },
     {
@@ -68,8 +94,8 @@
         "he seeks refuge with others in the lake and survives when nearly everyone around him dies"
       ],
       "pos": {
-        "x": 1704,
-        "y": 2108
+        "x": 2091,
+        "y": 1754
       }
     },
     {
@@ -83,8 +109,8 @@
         "its assertion that it is not a god"
       ],
       "pos": {
-        "x": 1415,
-        "y": 2004
+        "x": 2386,
+        "y": 1355
       }
     },
     {
@@ -110,8 +136,8 @@
         }
       ],
       "pos": {
-        "x": 2001,
-        "y": 2105
+        "x": 2376,
+        "y": 1716
       }
     },
     {
@@ -126,8 +152,8 @@
         "pumping water and providing relief during the heat wave"
       ],
       "pos": {
-        "x": 1798,
-        "y": 3264
+        "x": 2733,
+        "y": 1084
       }
     },
     {
@@ -141,8 +167,23 @@
         "they set to work on the power plants before attending to the dead"
       ],
       "pos": {
-        "x": 1521,
-        "y": 1638
+        "x": 2394,
+        "y": 2065
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-02",
+      "slots": [
+        "the crew near Lucknow",
+        "one worker orders the first tasks in the stark terms of survivor testimony: “We set to work on the power plants before we did anything about all the dead”"
+      ],
+      "pos": {
+        "x": 2420,
+        "y": 974
       }
     },
     {
@@ -157,8 +198,23 @@
       ],
       "reference": "Ministry for the Future",
       "pos": {
-        "x": 2104,
-        "y": 2596
+        "x": 2364,
+        "y": 2416
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-03",
+      "slots": [
+        "the Paris Agreement’s reporting requirement",
+        "the chapter describes it as “a periodic taking stock of all the signatory nations’ carbon emissions”; the first attempt exposes the gap between promises and observed emissions"
+      ],
+      "pos": {
+        "x": 1129,
+        "y": 1845
       }
     },
     {
@@ -183,8 +239,34 @@
         "she leads the Ministry from Zurich"
       ],
       "pos": {
-        "x": 2089,
-        "y": 2962
+        "x": 1750,
+        "y": 2278
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-04",
+      "slots": [
+        {
+          "refs": [
+            "the-e003"
+          ],
+          "segments": [
+            "",
+            "’s first conversation with Badim about India’s intervention"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "Badim tells her that the Indian government is starting “a solar radiation management action”; the office receives the action as news of a national decision"
+      ],
+      "pos": {
+        "x": 1455,
+        "y": 2149
       }
     },
     {
@@ -198,8 +280,8 @@
         "following the heat wave it denounces the international failure to act on climate change"
       ],
       "pos": {
-        "x": 1873,
-        "y": 3652
+        "x": 982,
+        "y": 1500
       }
     },
     {
@@ -214,8 +296,8 @@
         "of a unilateral atmospheric intervention intended to lower temperatures"
       ],
       "pos": {
-        "x": 1088,
-        "y": 3073
+        "x": 1452,
+        "y": 1093
       }
     },
     {
@@ -241,8 +323,8 @@
         "his panic attacks, which make him hotter still"
       ],
       "pos": {
-        "x": 1210,
-        "y": 2393
+        "x": 2081,
+        "y": 1435
       }
     },
     {
@@ -256,8 +338,8 @@
         "the amount of additional fossil carbon that may be burned within a given temperature limit"
       ],
       "pos": {
-        "x": 899,
-        "y": 2230
+        "x": 2121,
+        "y": 838
       }
     },
     {
@@ -270,8 +352,8 @@
         "the limited carbon budget and the valuation of fossil reserves as if they could all be burned"
       ],
       "pos": {
-        "x": 609,
-        "y": 2273
+        "x": 2104,
+        "y": 550
       }
     },
     {
@@ -285,8 +367,8 @@
         "an imaginary relationship to a real situation"
       ],
       "pos": {
-        "x": 705,
-        "y": 1946
+        "x": 2463,
+        "y": 675
       }
     },
     {
@@ -300,8 +382,8 @@
         "the Saudi gazelle, the Japanese sea lion, and the Caribbean monk seal"
       ],
       "pos": {
-        "x": 1009,
-        "y": 1695
+        "x": 2763,
+        "y": 732
       }
     },
     {
@@ -315,8 +397,8 @@
         "he has to leave a place where it has become too dangerous for his family to remain"
       ],
       "pos": {
-        "x": 1281,
-        "y": 1328
+        "x": 3023,
+        "y": 1096
       }
     },
     {
@@ -331,8 +413,8 @@
         "the distribution of exposure to climate catastrophe"
       ],
       "pos": {
-        "x": 722,
-        "y": 1557
+        "x": 3331,
+        "y": 1152
       }
     },
     {
@@ -345,9 +427,36 @@
         "the Gini coefficient",
         "a measure of income or wealth disparity in a population"
       ],
+      "reference": "the Gini coefficient",
       "pos": {
-        "x": 1457,
-        "y": 1028
+        "x": 3287,
+        "y": 1504
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-05",
+      "slots": [
+        {
+          "refs": [
+            "the-r019"
+          ],
+          "segments": [
+            "the limits of ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the chapter calls monocausotaxophilia “the love of single ideas that explain everything”, and introduces other ways to assess inequality"
+      ],
+      "pos": {
+        "x": 2977,
+        "y": 1456
       }
     },
     {
@@ -361,8 +470,8 @@
         "their testimony describes labor from which they cannot freely depart"
       ],
       "pos": {
-        "x": 1134,
-        "y": 974
+        "x": 3587,
+        "y": 1582
       }
     },
     {
@@ -387,8 +496,8 @@
         "the notes for Badim show work dispersed across teams and disciplinary expertise"
       ],
       "pos": {
-        "x": 2290,
-        "y": 2088
+        "x": 2712,
+        "y": 2258
       }
     },
     {
@@ -401,8 +510,8 @@
         "some of the richest people abandon the pretense that development can be achieved for everyone"
       ],
       "pos": {
-        "x": 2138,
-        "y": 1814
+        "x": 2078,
+        "y": 2460
       }
     },
     {
@@ -416,8 +525,8 @@
         "it asks who actually enacts the world's economy"
       ],
       "pos": {
-        "x": 2876,
-        "y": 1702
+        "x": 2638,
+        "y": 3274
       }
     },
     {
@@ -443,8 +552,8 @@
         "the deaths of people during the Indian heat wave"
       ],
       "pos": {
-        "x": 2391,
-        "y": 2452
+        "x": 2279,
+        "y": 2759
       }
     },
     {
@@ -459,8 +568,8 @@
         "of a demand that the Ministry use its power differently"
       ],
       "pos": {
-        "x": 2736,
-        "y": 3381
+        "x": 1619,
+        "y": 3335
       }
     },
     {
@@ -485,8 +594,8 @@
         "police protection after the encounter with Frank constrains her everyday habits"
       ],
       "pos": {
-        "x": 2633,
-        "y": 3066
+        "x": 1779,
+        "y": 2554
       }
     },
     {
@@ -500,8 +609,8 @@
         "the hidden righteous ones who keep the world from falling apart"
       ],
       "pos": {
-        "x": 2435,
-        "y": 3389
+        "x": 1283,
+        "y": 3254
       }
     },
     {
@@ -514,8 +623,8 @@
         "slowing the movement of the Antarctic glaciers can limit sea-level rise"
       ],
       "pos": {
-        "x": 2160,
-        "y": 3949
+        "x": 593,
+        "y": 2682
       }
     },
     {
@@ -541,8 +650,8 @@
         "the water at the interface of the ice and its bed"
       ],
       "pos": {
-        "x": 2114,
-        "y": 3255
+        "x": 1467,
+        "y": 2559
       }
     },
     {
@@ -556,8 +665,8 @@
         "researchers work to make an unprecedented intervention physically practicable"
       ],
       "pos": {
-        "x": 1584,
-        "y": 3675
+        "x": 841,
+        "y": 2000
       }
     },
     {
@@ -571,8 +680,23 @@
         "the memory of the heat wave galvanizes a broad coalition determined to re-examine everything"
       ],
       "pos": {
-        "x": 1259,
-        "y": 3874
+        "x": 555,
+        "y": 2006
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-06",
+      "slots": [
+        "the period called the Trembling Twenties",
+        "the account draws on Raymond Williams’s “structure of feeling” to connect how people experience an era with how they later divide it into periods"
+      ],
+      "pos": {
+        "x": 696,
+        "y": 1557
       }
     },
     {
@@ -598,8 +722,34 @@
         }
       ],
       "pos": {
-        "x": 1351,
-        "y": 2748
+        "x": 1589,
+        "y": 1528
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-07",
+      "slots": [
+        {
+          "refs": [
+            "the-e005"
+          ],
+          "segments": [
+            "the ",
+            " in the Ministry discussion"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "Dick describes monetary discounting’s extension across generations in one sentence: “We discount the future generations”"
+      ],
+      "pos": {
+        "x": 1778,
+        "y": 1148
       }
     },
     {
@@ -623,8 +773,8 @@
         }
       ],
       "pos": {
-        "x": 1034,
-        "y": 2738
+        "x": 2084,
+        "y": 1159
       }
     },
     {
@@ -638,8 +788,8 @@
         "the horror of the heat wave endures in the survivors who organize in its aftermath"
       ],
       "pos": {
-        "x": 747,
-        "y": 2765
+        "x": 1791,
+        "y": 849
       }
     },
     {
@@ -653,8 +803,8 @@
         "their movement across borders is mediated by registration and confinement"
       ],
       "pos": {
-        "x": 453,
-        "y": 2589
+        "x": 1808,
+        "y": 487
       }
     },
     {
@@ -669,8 +819,8 @@
         "of exposed ocean absorbing more solar energy"
       ],
       "pos": {
-        "x": 314,
-        "y": 2151
+        "x": 2143,
+        "y": 133
       }
     },
     {
@@ -685,8 +835,8 @@
         "planetary warming"
       ],
       "pos": {
-        "x": 17,
-        "y": 2236
+        "x": 2475,
+        "y": 419
       }
     },
     {
@@ -700,8 +850,8 @@
         "migration involves years of displacement, separation and uncertainty"
       ],
       "pos": {
-        "x": 388,
-        "y": 1786
+        "x": 2788,
+        "y": 343
       }
     },
     {
@@ -715,8 +865,8 @@
         "the development of alternative institutions for provision"
       ],
       "pos": {
-        "x": 437,
-        "y": 1410
+        "x": 3094,
+        "y": 566
       }
     },
     {
@@ -730,8 +880,8 @@
         "it is a site where elites meet to discuss the future of a system that benefits them"
       ],
       "pos": {
-        "x": 807,
-        "y": 850
+        "x": 3447,
+        "y": 702
       }
     },
     {
@@ -744,9 +894,36 @@
         "Jevons Paradox",
         "increases in efficiency in the use of a resource can lead to an overall increase in its use"
       ],
+      "reference": "Jevons Paradox",
       "pos": {
-        "x": 1124,
-        "y": 680
+        "x": 3634,
+        "y": 1321
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-08",
+      "slots": [
+        {
+          "refs": [
+            "the-r041"
+          ],
+          "segments": [
+            "",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the expository voice lists “requirements for reinvestment, taxes, and regulations” as possible checks on increased consumption after an efficiency gain"
+      ],
+      "pos": {
+        "x": 3959,
+        "y": 1334
       }
     },
     {
@@ -760,8 +937,8 @@
         "that occasional rain and measures of conservation necessarily secure the water supply"
       ],
       "pos": {
-        "x": 1453,
-        "y": 605
+        "x": 3885,
+        "y": 1709
       }
     },
     {
@@ -774,8 +951,8 @@
         "central banks could use monetary creation to reward measurable reductions in atmospheric carbon"
       ],
       "pos": {
-        "x": 1772,
-        "y": 839
+        "x": 3755,
+        "y": 2126
       }
     },
     {
@@ -790,8 +967,8 @@
       ],
       "reference": "carbon coin",
       "pos": {
-        "x": 1936,
-        "y": 1462
+        "x": 3123,
+        "y": 2082
       }
     },
     {
@@ -817,8 +994,8 @@
         "commitments by central banks and verification of the carbon kept out of the atmosphere"
       ],
       "pos": {
-        "x": 1785,
-        "y": 1119
+        "x": 3424,
+        "y": 1963
       }
     },
     {
@@ -833,8 +1010,8 @@
       ],
       "reference": "the tragedy of the time horizon",
       "pos": {
-        "x": 2221,
-        "y": 1464
+        "x": 3139,
+        "y": 2370
       }
     },
     {
@@ -871,8 +1048,8 @@
         }
       ],
       "pos": {
-        "x": 1812,
-        "y": 1769
+        "x": 2815,
+        "y": 1948
       }
     },
     {
@@ -886,8 +1063,8 @@
         "they can’t be fixed no matter how much money future people have"
       ],
       "pos": {
-        "x": 2496,
-        "y": 847
+        "x": 3466,
+        "y": 2922
       }
     },
     {
@@ -912,8 +1089,8 @@
         "hundred-year bonds with guaranteed rates of return, underwritten by central banks working together"
       ],
       "pos": {
-        "x": 2505,
-        "y": 1216
+        "x": 2821,
+        "y": 2603
       }
     },
     {
@@ -938,8 +1115,8 @@
         }
       ],
       "pos": {
-        "x": 2529,
-        "y": 1593
+        "x": 3143,
+        "y": 2727
       }
     },
     {
@@ -964,8 +1141,8 @@
         }
       ],
       "pos": {
-        "x": 2584,
-        "y": 1918
+        "x": 2809,
+        "y": 2940
       }
     },
     {
@@ -979,8 +1156,8 @@
         "the creation of new money specifically aimed at carbon reduction"
       ],
       "pos": {
-        "x": 3120,
-        "y": 2364
+        "x": 2358,
+        "y": 3584
       }
     },
     {
@@ -1005,8 +1182,34 @@
         }
       ],
       "pos": {
-        "x": 2951,
-        "y": 2954
+        "x": 1965,
+        "y": 2972
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-09",
+      "slots": [
+        {
+          "refs": [
+            "the-e003"
+          ],
+          "segments": [
+            "",
+            "’s study of the Bank of England"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "she thinks “these people’s autonomous power” could allow central bankers to act quickly on carbon if they chose to use it"
+      ],
+      "pos": {
+        "x": 1369,
+        "y": 2863
       }
     },
     {
@@ -1021,8 +1224,8 @@
         "the arrangements made at Bretton Woods"
       ],
       "pos": {
-        "x": 3239,
-        "y": 3036
+        "x": 995,
+        "y": 3300
       }
     },
     {
@@ -1036,8 +1239,8 @@
         "its voice recalls the time when people came to it and reached inside it to pass things to each other"
       ],
       "pos": {
-        "x": 3178,
-        "y": 3454
+        "x": 1299,
+        "y": 3599
       }
     },
     {
@@ -1051,8 +1254,8 @@
         "its first-person account traverses the interior of the Sun and the distance to Earth"
       ],
       "pos": {
-        "x": 3131,
-        "y": 3768
+        "x": 698,
+        "y": 3291
       }
     },
     {
@@ -1066,8 +1269,8 @@
         "its first-person account begins with its formation in a stellar explosion"
       ],
       "pos": {
-        "x": 2804,
-        "y": 3848
+        "x": 592,
+        "y": 2955
       }
     },
     {
@@ -1081,8 +1284,8 @@
         "the state reorganizes agricultural practice through organic farming"
       ],
       "pos": {
-        "x": 2470,
-        "y": 4126
+        "x": 482,
+        "y": 2369
       }
     },
     {
@@ -1097,8 +1300,8 @@
         "soil health, livelihoods and carbon sequestration"
       ],
       "pos": {
-        "x": 2179,
-        "y": 4204
+        "x": 263,
+        "y": 2016
       }
     },
     {
@@ -1112,8 +1315,8 @@
         "people experiment with collective political organization under conditions of crisis"
       ],
       "pos": {
-        "x": 1895,
-        "y": 4302
+        "x": 397,
+        "y": 1652
       }
     },
     {
@@ -1128,8 +1331,8 @@
         "crimes beyond individual nation-state court systems"
       ],
       "pos": {
-        "x": 1595,
-        "y": 4433
+        "x": 102,
+        "y": 1593
       }
     },
     {
@@ -1143,8 +1346,8 @@
         "the task of pumping water from beneath the ice requires years of material work and adaptation"
       ],
       "pos": {
-        "x": 1297,
-        "y": 4579
+        "x": 175,
+        "y": 1275
       }
     },
     {
@@ -1158,8 +1361,8 @@
         "ecological grief and anger shape the capacity of people to act"
       ],
       "pos": {
-        "x": 1011,
-        "y": 4254
+        "x": 360,
+        "y": 999
       }
     },
     {
@@ -1174,8 +1377,8 @@
       ],
       "reference": "YourLock",
       "pos": {
-        "x": 974,
-        "y": 3930
+        "x": 692,
+        "y": 958
       }
     },
     {
@@ -1201,8 +1404,34 @@
         "the computing and electricity that sustain a distributed ledger"
       ],
       "pos": {
-        "x": 651,
-        "y": 3970
+        "x": 395,
+        "y": 624
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-10",
+      "slots": [
+        {
+          "refs": [
+            "the-r064"
+          ],
+          "segments": [
+            "users of ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "Mary’s team understands that signing up entails “hosting their part of a blockchained record of its history from its beginning”; members help maintain the record they use"
+      ],
+      "pos": {
+        "x": 718,
+        "y": 552
       }
     },
     {
@@ -1215,8 +1444,8 @@
         "the network represents a net gain in terms of a sustainable civilization"
       ],
       "pos": {
-        "x": 788,
-        "y": 3650
+        "x": 1033,
+        "y": 880
       }
     },
     {
@@ -1242,8 +1471,8 @@
         "the governance of data and collective digital infrastructure"
       ],
       "pos": {
-        "x": 1114,
-        "y": 3534
+        "x": 1050,
+        "y": 1170
       }
     },
     {
@@ -1268,8 +1497,8 @@
         "security threats force her out of her familiar surroundings"
       ],
       "pos": {
-        "x": 1400,
-        "y": 3197
+        "x": 1285,
+        "y": 1556
       }
     },
     {
@@ -1283,8 +1512,8 @@
         "Keynes's formulation revisited in the novel's discussion of economic transformation"
       ],
       "pos": {
-        "x": 791,
-        "y": 3119
+        "x": 1461,
+        "y": 745
       }
     },
     {
@@ -1298,8 +1527,8 @@
         "that formal permission to leave guarantees actual freedom to depart"
       ],
       "pos": {
-        "x": 444,
-        "y": 2940
+        "x": 1754,
+        "y": 105
       }
     },
     {
@@ -1314,8 +1543,8 @@
         "the distribution of social resources and incentives"
       ],
       "pos": {
-        "x": 0,
-        "y": 2474
+        "x": 2435,
+        "y": 146
       }
     },
     {
@@ -1329,8 +1558,23 @@
         "the negotiators struggle with their apparent irrelevance amid widening disasters"
       ],
       "pos": {
-        "x": 28,
-        "y": 1870
+        "x": 2743,
+        "y": 0
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-11",
+      "slots": [
+        "the recurring climate negotiations",
+        "the narration sets the delegates’ painstaking drafting against material disaster and weak enforcement: “Words are gossamer in a world of granite”"
+      ],
+      "pos": {
+        "x": 3102,
+        "y": 143
       }
     },
     {
@@ -1344,8 +1588,8 @@
         "a proposal to preserve space for other forms of life through protection and restoration of habitats"
       ],
       "pos": {
-        "x": 147,
-        "y": 1404
+        "x": 3452,
+        "y": 359
       }
     },
     {
@@ -1371,8 +1615,8 @@
         "habitats fragmented by human activity"
       ],
       "pos": {
-        "x": 789,
-        "y": 1184
+        "x": 3618,
+        "y": 1017
       }
     },
     {
@@ -1386,8 +1630,8 @@
         "public spending is considered in relation to human needs and real resources"
       ],
       "pos": {
-        "x": 466,
-        "y": 922
+        "x": 3952,
+        "y": 787
       }
     },
     {
@@ -1401,8 +1645,8 @@
         "administrative decisions shape the time they spend waiting for a future they cannot determine"
       ],
       "pos": {
-        "x": 165,
-        "y": 560
+        "x": 4279,
+        "y": 583
       }
     },
     {
@@ -1416,8 +1660,8 @@
         "the years pass without his being able to mark their passage clearly"
       ],
       "pos": {
-        "x": 181,
-        "y": 238
+        "x": 4613,
+        "y": 574
       }
     },
     {
@@ -1431,8 +1675,8 @@
         "individually borne obligations become a collective problem of the people who owe them"
       ],
       "pos": {
-        "x": 500,
-        "y": 0
+        "x": 4925,
+        "y": 835
       }
     },
     {
@@ -1447,8 +1691,23 @@
         "the livelihoods of people whose agricultural practices change"
       ],
       "pos": {
-        "x": 832,
-        "y": 9
+        "x": 4937,
+        "y": 1196
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-12",
+      "slots": [
+        "restoring land for no-till agriculture",
+        "one farmer insists that “first you need soil to not till”, pointing to preparatory labor hidden by the name of the technique"
+      ],
+      "pos": {
+        "x": 4728,
+        "y": 1528
       }
     },
     {
@@ -1463,8 +1722,8 @@
         "of release and uncertainty about how to live outside it"
       ],
       "pos": {
-        "x": 1160,
-        "y": 116
+        "x": 4406,
+        "y": 1786
       }
     },
     {
@@ -1478,8 +1737,8 @@
         "it adapts to changed constraints through new arrangements for moving goods"
       ],
       "pos": {
-        "x": 1446,
-        "y": 249
+        "x": 4113,
+        "y": 2114
       }
     },
     {
@@ -1493,8 +1752,8 @@
         "participants report situated methods of restoration and land management"
       ],
       "pos": {
-        "x": 1791,
-        "y": 485
+        "x": 3823,
+        "y": 2406
       }
     },
     {
@@ -1519,8 +1778,8 @@
         "after his release he lives in cooperative housing and meets Mary again"
       ],
       "pos": {
-        "x": 2076,
-        "y": 1142
+        "x": 3436,
+        "y": 2323
       }
     },
     {
@@ -1534,8 +1793,8 @@
         "we are a herd made of individuals, moving in lines one after another"
       ],
       "pos": {
-        "x": 2160,
-        "y": 555
+        "x": 3800,
+        "y": 2748
       }
     },
     {
@@ -1561,8 +1820,8 @@
         }
       ],
       "pos": {
-        "x": 2206,
-        "y": 840
+        "x": 3507,
+        "y": 2623
       }
     },
     {
@@ -1575,8 +1834,23 @@
         "technology by itself determines the direction of historical change"
       ],
       "pos": {
-        "x": 2790,
-        "y": 934
+        "x": 3751,
+        "y": 3033
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-13",
+      "slots": [
+        "the exchange on technology and history",
+        "one speaker draws out the effect of defining technology to include thinking: “you’ve proved technology drives history, by defining everything we do as a technology”"
+      ],
+      "pos": {
+        "x": 3168,
+        "y": 3081
       }
     },
     {
@@ -1590,8 +1864,8 @@
         "reports of transformations in different places become publicly perceptible together"
       ],
       "pos": {
-        "x": 2839,
-        "y": 1199
+        "x": 2952,
+        "y": 3485
       }
     },
     {
@@ -1606,8 +1880,8 @@
         "of uncertainty about where they will live"
       ],
       "pos": {
-        "x": 3166,
-        "y": 1568
+        "x": 2666,
+        "y": 3664
       }
     },
     {
@@ -1632,8 +1906,8 @@
         }
       ],
       "pos": {
-        "x": 2871,
-        "y": 2029
+        "x": 2250,
+        "y": 3263
       }
     },
     {
@@ -1648,8 +1922,8 @@
         "the changes produced by multiple interventions over decades"
       ],
       "pos": {
-        "x": 3171,
-        "y": 2017
+        "x": 2060,
+        "y": 3644
       }
     },
     {
@@ -1663,8 +1937,8 @@
         "it describes itself as a multiplicity and a whole, a polity of living and nonliving relations"
       ],
       "pos": {
-        "x": 3406,
-        "y": 2373
+        "x": 1774,
+        "y": 3786
       }
     },
     {
@@ -1689,8 +1963,8 @@
         "his medical treatment gives way to palliative care"
       ],
       "pos": {
-        "x": 2815,
-        "y": 2347
+        "x": 1929,
+        "y": 3354
       }
     },
     {
@@ -1727,8 +2001,8 @@
         }
       ],
       "pos": {
-        "x": 2772,
-        "y": 2655
+        "x": 1665,
+        "y": 3035
       }
     },
     {
@@ -1742,8 +2016,8 @@
         "their increased numbers make perceptible the conditions created by rewilding"
       ],
       "pos": {
-        "x": 3333,
-        "y": 2742
+        "x": 1452,
+        "y": 3914
       }
     },
     {
@@ -1757,8 +2031,8 @@
         "the notes for Badim record the end of her tenure at the Ministry"
       ],
       "pos": {
-        "x": 3539,
-        "y": 3042
+        "x": 1145,
+        "y": 3906
       }
     },
     {
@@ -1771,8 +2045,8 @@
         "one totalizing solution suffices to account for all the transformations needed in the climate crisis"
       ],
       "pos": {
-        "x": 3643,
-        "y": 3386
+        "x": 853,
+        "y": 3736
       }
     },
     {
@@ -1786,8 +2060,34 @@
         "slower travel creates different ways to inhabit the time between places"
       ],
       "pos": {
-        "x": 3698,
-        "y": 3700
+        "x": 413,
+        "y": 3323
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-14",
+      "slots": [
+        {
+          "refs": [
+            "the-e003"
+          ],
+          "segments": [
+            "",
+            "’s Atlantic crossing after retirement"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the chapter describes how the ship’s movement and exposure to daylight become sources of power: “Every surface of this ship was photovoltaic or piezoelectric or both”"
+      ],
+      "pos": {
+        "x": 883,
+        "y": 2870
       }
     },
     {
@@ -1801,8 +2101,8 @@
         "the organizers remain difficult to identify and the event emerges through collective participation"
       ],
       "pos": {
-        "x": 3456,
-        "y": 4093
+        "x": 292,
+        "y": 2901
       }
     },
     {
@@ -1817,8 +2117,8 @@
         "of choosing a different home in Zurich"
       ],
       "pos": {
-        "x": 3116,
-        "y": 4114
+        "x": 0,
+        "y": 2830
       }
     },
     {
@@ -1832,8 +2132,8 @@
         "a legal change makes new possibilities of movement available"
       ],
       "pos": {
-        "x": 2797,
-        "y": 4136
+        "x": 197,
+        "y": 2372
       }
     },
     {
@@ -1858,8 +2158,45 @@
         "Arthur Nolan is returning to Zurich in time for the festival, and she agrees to meet him"
       ],
       "pos": {
-        "x": 2446,
-        "y": 3786
+        "x": 793,
+        "y": 2341
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-15",
+      "slots": [
+        {
+          "refs": [
+            "the-e003"
+          ],
+          "segments": [
+            "",
+            " visiting Arthur’s co-op before Fasnacht"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "the-e002"
+          ],
+          "segments": [
+            "seeing what had been Frank’s last place prompts “Who remembered him now?” and makes her consider who else might remember ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 1163,
+        "y": 2260
       }
     },
     {
@@ -1872,8 +2209,8 @@
         "heat"
       ],
       "pos": {
-        "x": 1122,
-        "y": 2079
+        "x": 1442,
+        "y": 1993
       }
     },
     {
@@ -1886,8 +2223,8 @@
         "Frank May"
       ],
       "pos": {
-        "x": 2105,
-        "y": 2453
+        "x": 1677,
+        "y": 2893
       }
     },
     {
@@ -1900,8 +2237,8 @@
         "Mary Murphy"
       ],
       "pos": {
-        "x": 2397,
-        "y": 2932
+        "x": 1156,
+        "y": 2710
       }
     },
     {
@@ -1914,8 +2251,8 @@
         "glaciers"
       ],
       "pos": {
-        "x": 1497,
-        "y": 3065
+        "x": 2264,
+        "y": 3105
       }
     },
     {
@@ -1928,8 +2265,8 @@
         "discount rate"
       ],
       "pos": {
-        "x": 897,
-        "y": 2578
+        "x": 1447,
+        "y": 1843
       }
     },
     {
@@ -1942,8 +2279,8 @@
         "habitat corridors"
       ],
       "pos": {
-        "x": 1571,
-        "y": 1466
+        "x": 3292,
+        "y": 1838
       }
     }
   ],
@@ -1953,6 +2290,69 @@
     "publisher": "Orbit (source EPUB)",
     "publication": "2020 (first publication and copyright)",
     "relationship": "Interpretative synthesis in response to the original work",
-    "rights": "Publication permission for this reading has not been established."
+    "rights": "Publication permission for this reading has not been established.",
+    "expansionEdition": "Orbit EPUB",
+    "addedPassages": [
+      {
+        "module": "the-expanded-01",
+        "chapter": 1
+      },
+      {
+        "module": "the-expanded-02",
+        "chapter": 5
+      },
+      {
+        "module": "the-expanded-03",
+        "chapter": 3
+      },
+      {
+        "module": "the-expanded-04",
+        "chapter": 4
+      },
+      {
+        "module": "the-expanded-05",
+        "chapter": 20
+      },
+      {
+        "module": "the-expanded-06",
+        "chapter": 30
+      },
+      {
+        "module": "the-expanded-07",
+        "chapter": 32
+      },
+      {
+        "module": "the-expanded-08",
+        "chapter": 40
+      },
+      {
+        "module": "the-expanded-09",
+        "chapter": 50
+      },
+      {
+        "module": "the-expanded-10",
+        "chapter": 60
+      },
+      {
+        "module": "the-expanded-11",
+        "chapter": 70
+      },
+      {
+        "module": "the-expanded-12",
+        "chapter": 80
+      },
+      {
+        "module": "the-expanded-13",
+        "chapter": 90
+      },
+      {
+        "module": "the-expanded-14",
+        "chapter": 100
+      },
+      {
+        "module": "the-expanded-15",
+        "chapter": 106
+      }
+    ]
   }
 }

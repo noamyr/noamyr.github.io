@@ -25,8 +25,36 @@
         "it is ambiguous; what is inside and what is outside depends upon which side of it you are on"
       ],
       "pos": {
-        "x": 2226,
-        "y": 1145
+        "x": 1514,
+        "y": 2044
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-01",
+      "slots": [
+        {
+          "refs": [
+            "the-e001",
+            "the-e002"
+          ],
+          "segments": [
+            "the ",
+            " around the Port of ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the narrator frames the question of enclosure in terms of position: “What was inside it and what was outside it depended upon which side of it you were on”"
+      ],
+      "pos": {
+        "x": 1926,
+        "y": 2360
       }
     },
     {
@@ -63,8 +91,45 @@
         }
       ],
       "pos": {
-        "x": 1893,
-        "y": 1719
+        "x": 1633,
+        "y": 2379
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-02",
+      "slots": [
+        {
+          "refs": [
+            "the-e001"
+          ],
+          "segments": [
+            "the ",
+            " as seen from the Port"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "the-e002"
+          ],
+          "segments": [
+            "from this side, it makes the whole of ",
+            " look like “a great prison camp, cut off from other worlds and other men, in quarantine”"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 1815,
+        "y": 1930
       }
     },
     {
@@ -101,8 +166,34 @@
         }
       ],
       "pos": {
-        "x": 1588,
-        "y": 1520
+        "x": 2224,
+        "y": 2108
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-03",
+      "slots": [
+        {
+          "refs": [
+            "the-e003"
+          ],
+          "segments": [
+            "the freighters arriving from ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "some Anarresti experience their regular visits as “a perpetually renewed humiliation”, even as the shipments supply equipment they need"
+      ],
+      "pos": {
+        "x": 1535,
+        "y": 1279
       }
     },
     {
@@ -139,8 +230,8 @@
         "of travel to that world on the Mindful"
       ],
       "pos": {
-        "x": 1907,
-        "y": 1263
+        "x": 2508,
+        "y": 2163
       }
     },
     {
@@ -165,8 +256,8 @@
         "he wants the patch of sunlight for himself and is reproved for claiming it"
       ],
       "pos": {
-        "x": 2182,
-        "y": 814
+        "x": 2562,
+        "y": 2588
       }
     },
     {
@@ -179,8 +270,8 @@
         "the warmth of the sun belongs exclusively to a child"
       ],
       "pos": {
-        "x": 3050,
-        "y": 1604
+        "x": 1536,
+        "y": 3303
       }
     },
     {
@@ -206,8 +297,8 @@
         }
       ],
       "pos": {
-        "x": 2204,
-        "y": 1906
+        "x": 1338,
+        "y": 2420
       }
     },
     {
@@ -232,8 +323,8 @@
         "he dreams of a wall and numbers, seeking a way through"
       ],
       "pos": {
-        "x": 2149,
-        "y": 2178
+        "x": 1215,
+        "y": 2105
       }
     },
     {
@@ -247,8 +338,8 @@
         "that children raised without prisons cannot reproduce relations of imprisonment"
       ],
       "pos": {
-        "x": 2214,
-        "y": 2746
+        "x": 1018,
+        "y": 3157
       }
     },
     {
@@ -263,8 +354,8 @@
         "of releasing the prisoner"
       ],
       "pos": {
-        "x": 1844,
-        "y": 3072
+        "x": 441,
+        "y": 1267
       }
     },
     {
@@ -289,8 +380,8 @@
         "if they knew what Urras was really like, maybe some would want to go there"
       ],
       "pos": {
-        "x": 1580,
-        "y": 1875
+        "x": 1223,
+        "y": 1800
       }
     },
     {
@@ -305,8 +396,8 @@
       ],
       "reference": "PDC",
       "pos": {
-        "x": 1272,
-        "y": 1933
+        "x": 1301,
+        "y": 2687
       }
     },
     {
@@ -330,8 +421,8 @@
         }
       ],
       "pos": {
-        "x": 1549,
-        "y": 936
+        "x": 1212,
+        "y": 1521
       }
     },
     {
@@ -358,8 +449,8 @@
         "the category of private guests of the university"
       ],
       "pos": {
-        "x": 1295,
-        "y": 1618
+        "x": 1555,
+        "y": 1663
       }
     },
     {
@@ -373,8 +464,36 @@
         "here, in the realm of inequity, Shevek encounters physicists who are his equals"
       ],
       "pos": {
-        "x": 680,
-        "y": 1693
+        "x": 1507,
+        "y": 621
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-04",
+      "slots": [
+        {
+          "refs": [
+            "the-e004",
+            "the-e003"
+          ],
+          "segments": [
+            "",
+            "’s first morning on ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the grounds outside his window present “the most beautiful view Shevek had ever seen”, unsettling the landscape by which he has measured abundance"
+      ],
+      "pos": {
+        "x": 1840,
+        "y": 1504
       }
     },
     {
@@ -387,8 +506,8 @@
         "it is of the nature of the idea to be communicated: written, spoken, done"
       ],
       "pos": {
-        "x": 659,
-        "y": 1989
+        "x": 2437,
+        "y": 1419
       }
     },
     {
@@ -425,8 +544,8 @@
         }
       ],
       "pos": {
-        "x": 1843,
-        "y": 920
+        "x": 2129,
+        "y": 1436
       }
     },
     {
@@ -440,8 +559,8 @@
         "she recognizes Shevek's intellectual capacity and warns him about the institute in Abbenay"
       ],
       "pos": {
-        "x": 1561,
-        "y": 223
+        "x": 2739,
+        "y": 1111
       }
     },
     {
@@ -467,8 +586,8 @@
         "access to foreign physics and scientific publication"
       ],
       "pos": {
-        "x": 2493,
-        "y": 838
+        "x": 2803,
+        "y": 2299
       }
     },
     {
@@ -483,8 +602,8 @@
         "of a publication bearing both Sabul's and Shevek's names"
       ],
       "pos": {
-        "x": 3092,
-        "y": 980
+        "x": 3172,
+        "y": 2756
       }
     },
     {
@@ -498,8 +617,36 @@
         "the exchange in which Shevek requires access to other physicists and Sabul requires credit for his work"
       ],
       "pos": {
-        "x": 3022,
-        "y": 539
+        "x": 2614,
+        "y": 3184
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-05",
+      "slots": [
+        {
+          "refs": [
+            "the-e004",
+            "the-e006"
+          ],
+          "segments": [
+            "",
+            "’s dependence on ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "he comes to see the exchange as an “unadmitted profit contract” sustained without a formal market"
+      ],
+      "pos": {
+        "x": 2261,
+        "y": 2583
       }
     },
     {
@@ -526,8 +673,8 @@
         "that abolition of private property abolishes exploitation"
       ],
       "pos": {
-        "x": 2449,
-        "y": 1485
+        "x": 1619,
+        "y": 2782
       }
     },
     {
@@ -553,8 +700,8 @@
         }
       ],
       "pos": {
-        "x": 2513,
-        "y": 1881
+        "x": 1318,
+        "y": 2981
       }
     },
     {
@@ -568,8 +715,8 @@
         "his contempt for money and power coexists with inherited aristocratic privilege"
       ],
       "pos": {
-        "x": 3073,
-        "y": 2325
+        "x": 1336,
+        "y": 3508
       }
     },
     {
@@ -583,8 +730,8 @@
         "that property relations alone determine every interpersonal relation"
       ],
       "pos": {
-        "x": 2796,
-        "y": 2630
+        "x": 723,
+        "y": 3258
       }
     },
     {
@@ -609,8 +756,8 @@
         "they present prosperity to Shevek while limiting what he can see of the poor"
       ],
       "pos": {
-        "x": 2447,
-        "y": 2231
+        "x": 1004,
+        "y": 2428
       }
     },
     {
@@ -625,8 +772,34 @@
         "labor hidden from the foreign guest"
       ],
       "pos": {
-        "x": 2178,
-        "y": 3149
+        "x": 411,
+        "y": 3056
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-06",
+      "slots": [
+        "the students at Ieu Eun",
+        {
+          "refs": [
+            "the-e004"
+          ],
+          "segments": [
+            "to ",
+            " it appears that their “freedom from obligation was in exact proportion to their lack of freedom of initiative”; time to study comes with a prescribed use for it"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 696,
+        "y": 2447
       }
     },
     {
@@ -652,8 +825,8 @@
         }
       ],
       "pos": {
-        "x": 1927,
-        "y": 2738
+        "x": 898,
+        "y": 2147
       }
     },
     {
@@ -668,8 +841,8 @@
       ],
       "reference": "Sequency",
       "pos": {
-        "x": 1778,
-        "y": 2352
+        "x": 391,
+        "y": 2446
       }
     },
     {
@@ -684,8 +857,34 @@
       ],
       "reference": "Simultaneity",
       "pos": {
-        "x": 1339,
-        "y": 2702
+        "x": 597,
+        "y": 2168
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-07",
+      "slots": [
+        {
+          "refs": [
+            "the-r030"
+          ],
+          "segments": [
+            "",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "in Shevek’s account of the mystical perspective, “he sees all becoming as one being”"
+      ],
+      "pos": {
+        "x": 859,
+        "y": 1832
       }
     },
     {
@@ -700,8 +899,34 @@
         "the coexistence of the book between its covers"
       ],
       "pos": {
-        "x": 734,
-        "y": 2689
+        "x": 162,
+        "y": 1653
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-08",
+      "slots": [
+        {
+          "refs": [
+            "the-e004"
+          ],
+          "segments": [
+            "",
+            "’s analogy for the experience of time"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "he locates simultaneous availability in the finished book: “The book is all there, all at once, between its covers.” Reading still entails turning pages in order"
+      ],
+      "pos": {
+        "x": 1224,
+        "y": 1117
       }
     },
     {
@@ -714,8 +939,8 @@
         "the book is already written and therefore no one can be responsible for what happens in it, yet moral choice requires responsibility"
       ],
       "pos": {
-        "x": 579,
-        "y": 2261
+        "x": 333,
+        "y": 951
       }
     },
     {
@@ -741,8 +966,8 @@
         "present acts and future obligations"
       ],
       "pos": {
-        "x": 1459,
-        "y": 2234
+        "x": 1833,
+        "y": 1140
       }
     },
     {
@@ -767,8 +992,34 @@
         "he calls public opinion the unadmitted, inadmissible government that rules the Odonian society by stifling the individual mind"
       ],
       "pos": {
-        "x": 1165,
-        "y": 2326
+        "x": 905,
+        "y": 951
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-09",
+      "slots": [
+        {
+          "refs": [
+            "the-e009"
+          ],
+          "segments": [
+            "",
+            "’s criticism of Odonian society"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "calling public opinion the “unadmitted, inadmissible government” lets him name a governing force inside a society without a state"
+      ],
+      "pos": {
+        "x": 1527,
+        "y": 911
       }
     },
     {
@@ -781,8 +1032,8 @@
         "the absence of a state guarantees the absence of power structures"
       ],
       "pos": {
-        "x": 1354,
-        "y": 2962
+        "x": 1205,
+        "y": 519
       }
     },
     {
@@ -798,8 +1049,8 @@
       ],
       "reference": "the transformation of cooperation into obedience",
       "pos": {
-        "x": 970,
-        "y": 1975
+        "x": 1203,
+        "y": 760
       }
     },
     {
@@ -824,8 +1075,8 @@
         "it makes an Urrasti's attempt to own Anarres ridiculous"
       ],
       "pos": {
-        "x": 966,
-        "y": 1676
+        "x": 2151,
+        "y": 1126
       }
     },
     {
@@ -840,8 +1091,8 @@
         "of someone subjected to bad postings and ultimately the asylum on Segvina Island"
       ],
       "pos": {
-        "x": 404,
-        "y": 1022
+        "x": 2650,
+        "y": 613
       }
     },
     {
@@ -889,8 +1140,8 @@
         }
       ],
       "pos": {
-        "x": 1495,
-        "y": 1209
+        "x": 2133,
+        "y": 1772
       }
     },
     {
@@ -915,8 +1166,8 @@
         "her research concerns life and the interdependence of organisms on the barren planet"
       ],
       "pos": {
-        "x": 1254,
-        "y": 802
+        "x": 2713,
+        "y": 1847
       }
     },
     {
@@ -942,8 +1193,8 @@
         "of rationed water and threatened harvests of holum"
       ],
       "pos": {
-        "x": 1546,
-        "y": 544
+        "x": 3097,
+        "y": 2137
       }
     },
     {
@@ -957,8 +1208,8 @@
         "the cultivation of holum, transport federatives, shared refectories and voluntary work"
       ],
       "pos": {
-        "x": 1258,
-        "y": 93
+        "x": 3299,
+        "y": 1423
       }
     },
     {
@@ -983,8 +1234,8 @@
         "emergency postings coordinate labor in regions threatened by hunger"
       ],
       "pos": {
-        "x": 1834,
-        "y": 620
+        "x": 3005,
+        "y": 1821
       }
     },
     {
@@ -998,8 +1249,8 @@
         "that every community can maintain unrestricted mutual aid in a famine"
       ],
       "pos": {
-        "x": 2159,
-        "y": 0
+        "x": 3398,
+        "y": 2102
       }
     },
     {
@@ -1014,8 +1265,8 @@
         "the provision of food during the drought"
       ],
       "pos": {
-        "x": 2503,
-        "y": 114
+        "x": 2922,
+        "y": 3229
       }
     },
     {
@@ -1040,8 +1291,8 @@
         "she works in the laboratory while nursing Sadik; Shevek cares for the child in the mornings"
       ],
       "pos": {
-        "x": 2808,
-        "y": 893
+        "x": 2587,
+        "y": 2884
       }
     },
     {
@@ -1056,8 +1307,8 @@
         "of years apart under conditions of drought"
       ],
       "pos": {
-        "x": 3383,
-        "y": 766
+        "x": 2247,
+        "y": 3604
       }
     },
     {
@@ -1095,8 +1346,8 @@
         }
       ],
       "pos": {
-        "x": 2746,
-        "y": 1216
+        "x": 1933,
+        "y": 2761
       }
     },
     {
@@ -1110,8 +1361,8 @@
         "he never receives it because he has left Southrising before it reaches the depot"
       ],
       "pos": {
-        "x": 3335,
-        "y": 1516
+        "x": 1711,
+        "y": 3729
       }
     },
     {
@@ -1136,8 +1387,34 @@
         "the less he had, the more absolute became his need to be"
       ],
       "pos": {
-        "x": 2765,
-        "y": 1563
+        "x": 1908,
+        "y": 3111
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-10",
+      "slots": [
+        {
+          "refs": [
+            "the-e004"
+          ],
+          "segments": [
+            "",
+            " during the famine"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "the narrator describes the effect of going without food in these terms: “The less he had, the more absolute became his need to be”"
+      ],
+      "pos": {
+        "x": 1016,
+        "y": 2765
       }
     },
     {
@@ -1151,8 +1428,8 @@
         "the work the individual can do best, therefore the individual's best contribution to society"
       ],
       "pos": {
-        "x": 3353,
-        "y": 1875
+        "x": 1024,
+        "y": 3552
       }
     },
     {
@@ -1167,8 +1444,23 @@
         "the individual's power of moral choice"
       ],
       "pos": {
-        "x": 3361,
-        "y": 2291
+        "x": 719,
+        "y": 3641
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-11",
+      "slots": [
+        "moral choice in an Odonian society",
+        "the narrator calls it “the power of change, the essential function of life”, locating the capacity in persons even when institutions aspire to stability"
+      ],
+      "pos": {
+        "x": 418,
+        "y": 3360
       }
     },
     {
@@ -1183,8 +1475,8 @@
         "in which the accumulated administrative machinery may persist"
       ],
       "pos": {
-        "x": 3082,
-        "y": 2606
+        "x": 93,
+        "y": 2885
       }
     },
     {
@@ -1209,8 +1501,8 @@
         "anarchist education can become rigid and authoritarian when Odo’s words are treated as laws"
       ],
       "pos": {
-        "x": 2498,
-        "y": 2575
+        "x": 715,
+        "y": 2871
       }
     },
     {
@@ -1236,8 +1528,8 @@
         }
       ],
       "pos": {
-        "x": 2767,
-        "y": 2212
+        "x": 384,
+        "y": 2688
       }
     },
     {
@@ -1262,8 +1554,8 @@
         "they acknowledge how they let convention and the fear of being different make their choices"
       ],
       "pos": {
-        "x": 3062,
-        "y": 1951
+        "x": 290,
+        "y": 2119
       }
     },
     {
@@ -1277,8 +1569,8 @@
         "printing syndicate"
       ],
       "pos": {
-        "x": 2506,
-        "y": 2984
+        "x": 98,
+        "y": 2511
       }
     },
     {
@@ -1292,8 +1584,8 @@
         "the uncut Principles of Simultaneity, Bedap's Sketch of Open Education in Science, and Tirin's play"
       ],
       "pos": {
-        "x": 2028,
-        "y": 3451
+        "x": 0,
+        "y": 2048
       }
     },
     {
@@ -1330,8 +1622,47 @@
         "of radio exchanges and publication of the communications"
       ],
       "pos": {
-        "x": 1641,
-        "y": 2608
+        "x": 449,
+        "y": 1652
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-12",
+      "slots": [
+        {
+          "refs": [
+            "the-e011",
+            "the-e003"
+          ],
+          "segments": [
+            "the ",
+            "’s radio contact with ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        {
+          "refs": [
+            "the-e009"
+          ],
+          "segments": [
+            "one council member reminds ",
+            " that the contact has proceeded against “the recommendation of this council”; the interruption demonstrates continuing disagreement over the mandate"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        }
+      ],
+      "pos": {
+        "x": 735,
+        "y": 1268
       }
     },
     {
@@ -1344,8 +1675,8 @@
         "the danger lies in the act of finding out, as Rulag argues against inviting Urrasti visitors"
       ],
       "pos": {
-        "x": 1530,
-        "y": 3204
+        "x": 731,
+        "y": 629
       }
     },
     {
@@ -1370,8 +1701,8 @@
         "that public disapproval has the force of a legal prohibition"
       ],
       "pos": {
-        "x": 1046,
-        "y": 2713
+        "x": 618,
+        "y": 860
       }
     },
     {
@@ -1385,8 +1716,8 @@
         "she rejects the social ethics by which Shevek understands freedom, and their encounter exposes his own failures of understanding and conduct"
       ],
       "pos": {
-        "x": 1158,
-        "y": 3202
+        "x": 772,
+        "y": 332
       }
     },
     {
@@ -1401,8 +1732,8 @@
         "A-Io and Thu"
       ],
       "pos": {
-        "x": 808,
-        "y": 3208
+        "x": 1071,
+        "y": 216
       }
     },
     {
@@ -1416,8 +1747,8 @@
         "the servant makes visible the life of the workers beyond Shevek's protected university existence"
       ],
       "pos": {
-        "x": 518,
-        "y": 3061
+        "x": 1357,
+        "y": 224
       }
     },
     {
@@ -1432,8 +1763,8 @@
         "of Shevek's participation in the strike and demonstration"
       ],
       "pos": {
-        "x": 426,
-        "y": 2574
+        "x": 1821,
+        "y": 307
       }
     },
     {
@@ -1458,8 +1789,8 @@
         }
       ],
       "pos": {
-        "x": 880,
-        "y": 2324
+        "x": 1813,
+        "y": 772
       }
     },
     {
@@ -1474,8 +1805,8 @@
         "the government of A-Io"
       ],
       "pos": {
-        "x": 290,
-        "y": 2019
+        "x": 2136,
+        "y": 160
       }
     },
     {
@@ -1489,8 +1820,8 @@
         "she describes a Terra devastated by its own history, making Urras appear abundant from another planetary position"
       ],
       "pos": {
-        "x": 0,
-        "y": 2034
+        "x": 1814,
+        "y": 0
       }
     },
     {
@@ -1514,8 +1845,8 @@
         }
       ],
       "pos": {
-        "x": 137,
-        "y": 1778
+        "x": 2233,
+        "y": 414
       }
     },
     {
@@ -1530,8 +1861,8 @@
       ],
       "reference": "ansible",
       "pos": {
-        "x": 379,
-        "y": 1463
+        "x": 2334,
+        "y": 689
       }
     },
     {
@@ -1544,8 +1875,8 @@
         "Shevek's equations establish instantaneous transferral of matter across space"
       ],
       "pos": {
-        "x": 118,
-        "y": 1222
+        "x": 2940,
+        "y": 807
       }
     },
     {
@@ -1571,8 +1902,8 @@
         "worlds divided by years of travel and message delays"
       ],
       "pos": {
-        "x": 704,
-        "y": 1241
+        "x": 2435,
+        "y": 1043
       }
     },
     {
@@ -1597,8 +1928,34 @@
         "he wants to save the theory from becoming a property of the Ioti, an investment or a weapon"
       ],
       "pos": {
-        "x": 902,
-        "y": 891
+        "x": 2723,
+        "y": 1407
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-13",
+      "slots": [
+        {
+          "refs": [
+            "the-e004"
+          ],
+          "segments": [
+            "the equations ",
+            " brings to Keng"
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "he asks her to help prevent the work from becoming private state property, “an investment or a weapon”"
+      ],
+      "pos": {
+        "x": 3014,
+        "y": 1404
       }
     },
     {
@@ -1612,8 +1969,8 @@
         "their broadcast to physicists throughout the known worlds, where others can work on the proofs and implications"
       ],
       "pos": {
-        "x": 597,
-        "y": 669
+        "x": 3030,
+        "y": 1030
       }
     },
     {
@@ -1627,8 +1984,8 @@
         "that scientific discovery must be privately appropriated before it can have consequences"
       ],
       "pos": {
-        "x": 897,
-        "y": 485
+        "x": 3348,
+        "y": 1003
       }
     },
     {
@@ -1676,8 +2033,8 @@
         }
       ],
       "pos": {
-        "x": 1209,
-        "y": 1146
+        "x": 2429,
+        "y": 1660
       }
     },
     {
@@ -1702,8 +2059,8 @@
         "things have broken loose on Anarres, and nobody is quite sure what happens next"
       ],
       "pos": {
-        "x": 1185,
-        "y": 458
+        "x": 3290,
+        "y": 1763
       }
     },
     {
@@ -1717,8 +2074,8 @@
         "his own initiative leads him to ask to land on Anarres after reading Odo's work"
       ],
       "pos": {
-        "x": 960,
-        "y": 166
+        "x": 3593,
+        "y": 1810
       }
     },
     {
@@ -1742,8 +2099,8 @@
         }
       ],
       "pos": {
-        "x": 1852,
-        "y": 357
+        "x": 3162,
+        "y": 2505
       }
     },
     {
@@ -1768,8 +2125,8 @@
         "the condition that he shares the responsibilities and options of the Anarresti"
       ],
       "pos": {
-        "x": 2141,
-        "y": 385
+        "x": 2874,
+        "y": 2623
       }
     },
     {
@@ -1783,8 +2140,34 @@
         "it is never very safe"
       ],
       "pos": {
-        "x": 2797,
-        "y": 233
+        "x": 3212,
+        "y": 3251
+      }
+    },
+    {
+      "name": "Predicate",
+      "category": "Relational",
+      "template": "Of (), it may be said that ().",
+      "unitId": "b9",
+      "id": "the-expanded-14",
+      "slots": [
+        {
+          "refs": [
+            "the-e002"
+          ],
+          "segments": [
+            "Ketho’s decision to land on ",
+            ""
+          ],
+          "text": "",
+          "textAt": 0,
+          "join": "and"
+        },
+        "Shevek describes the risks of joining the society as an individual: “Freedom is never very safe”"
+      ],
+      "pos": {
+        "x": 2279,
+        "y": 2956
       }
     },
     {
@@ -1809,8 +2192,8 @@
         "he wonders whether Takver and the girls will be there at the Port"
       ],
       "pos": {
-        "x": 2427,
-        "y": 465
+        "x": 2276,
+        "y": 3299
       }
     },
     {
@@ -1836,8 +2219,8 @@
         }
       ],
       "pos": {
-        "x": 2736,
-        "y": 508
+        "x": 1861,
+        "y": 3407
       }
     },
     {
@@ -1850,8 +2233,8 @@
         "wall"
       ],
       "pos": {
-        "x": 1856,
-        "y": 33
+        "x": 2888,
+        "y": 3054
       }
     },
     {
@@ -1864,8 +2247,8 @@
         "Anarres"
       ],
       "pos": {
-        "x": 1544,
-        "y": 92
+        "x": 2224,
+        "y": 2452
       }
     },
     {
@@ -1878,8 +2261,8 @@
         "Urras"
       ],
       "pos": {
-        "x": 2086,
-        "y": 2511
+        "x": 2125,
+        "y": 994
       }
     },
     {
@@ -1892,8 +2275,8 @@
         "Shevek"
       ],
       "pos": {
-        "x": 1842,
-        "y": 2187
+        "x": 2794,
+        "y": 2141
       }
     },
     {
@@ -1906,8 +2289,8 @@
         "Tirin"
       ],
       "pos": {
-        "x": 91,
-        "y": 1648
+        "x": 4161,
+        "y": 1673
       }
     },
     {
@@ -1920,8 +2303,8 @@
         "Sabul"
       ],
       "pos": {
-        "x": 3095,
-        "y": 384
+        "x": 3449,
+        "y": 2612
       }
     },
     {
@@ -1934,8 +2317,8 @@
         "promise"
       ],
       "pos": {
-        "x": 3377,
-        "y": 1274
+        "x": 3877,
+        "y": 2332
       }
     },
     {
@@ -1948,8 +2331,8 @@
         "Bedap"
       ],
       "pos": {
-        "x": 2493,
-        "y": 3269
+        "x": 148,
+        "y": 1487
       }
     },
     {
@@ -1962,8 +2345,8 @@
         "Takver"
       ],
       "pos": {
-        "x": 1853,
-        "y": 164
+        "x": 2586,
+        "y": 3545
       }
     },
     {
@@ -1976,8 +2359,8 @@
         "Syndicate of Initiative"
       ],
       "pos": {
-        "x": 288,
-        "y": 2361
+        "x": 154,
+        "y": 1311
       }
     }
   ],
@@ -1987,6 +2370,65 @@
     "publisher": "Harper & Row (Book Club Edition, source scan)",
     "publication": "1974 (first publication and copyright)",
     "relationship": "Interpretative synthesis in response to the original work",
-    "rights": "Publication permission for this reading has not been established."
+    "rights": "Publication permission for this reading has not been established.",
+    "expansionEdition": "HarperCollins EPUB",
+    "addedPassages": [
+      {
+        "module": "the-expanded-01",
+        "chapter": 1
+      },
+      {
+        "module": "the-expanded-02",
+        "chapter": 1
+      },
+      {
+        "module": "the-expanded-03",
+        "chapter": 4
+      },
+      {
+        "module": "the-expanded-04",
+        "chapter": 3
+      },
+      {
+        "module": "the-expanded-05",
+        "chapter": 4
+      },
+      {
+        "module": "the-expanded-06",
+        "chapter": 5
+      },
+      {
+        "module": "the-expanded-07",
+        "chapter": 7
+      },
+      {
+        "module": "the-expanded-08",
+        "chapter": 7
+      },
+      {
+        "module": "the-expanded-09",
+        "chapter": 6
+      },
+      {
+        "module": "the-expanded-10",
+        "chapter": 10
+      },
+      {
+        "module": "the-expanded-11",
+        "chapter": 10
+      },
+      {
+        "module": "the-expanded-12",
+        "chapter": 12
+      },
+      {
+        "module": "the-expanded-13",
+        "chapter": 11
+      },
+      {
+        "module": "the-expanded-14",
+        "chapter": 13
+      }
+    ]
   }
 }
