@@ -55,7 +55,7 @@
       </p>
 
       <label class="search-field" for="node-search">
-        <span>Search nodes and immediate relations</span>
+        <span>Search studies, fiction and relations</span>
         <input
           id="node-search"
           type="search"
@@ -87,7 +87,7 @@
       </fieldset>
 
       <p class="interaction-note">
-        Hover for details. Click a node to pin its card; click the pinned card to open its source.
+        <span class="desktop-instruction">Hover to preview. Click to pin.</span><span class="touch-instruction">Tap a point or constellation to open.</span>
       </p>
     </aside>
 
@@ -98,14 +98,23 @@
       <button id="random-node" type="button" aria-label="Random numbered study" title="Random numbered study">↝</button>
     </nav>
 
-    <div id="preview" role="dialog" aria-live="polite" aria-label="Node details" tabindex="-1">
-      <button id="preview-close" type="button" aria-label="Close node details">×</button>
+    <div id="preview" role="dialog" aria-live="polite" aria-label="Study details" tabindex="-1">
+      <button id="preview-close" type="button" aria-label="Close details">×</button>
       <div id="preview-content"></div>
     </div>
 
     <div id="site-title">The Archive of Patchy Studies</div>
 
-    <nav id="bottom-buttons" aria-label="External links">
+    <dialog id="loan-catalogue" aria-labelledby="loan-catalogue-title">
+      <header class="loan-catalogue-header">
+        <h2 id="loan-catalogue-title">Fiction catalogue</h2>
+        <button id="close-catalogue" type="button" aria-label="Close fiction catalogue">×</button>
+      </header>
+      <p class="catalogue-note">Read published fictions at their source or request to borrow a manuscript.</p>
+      <div id="loan-list"></div>
+    </dialog>
+    <nav id="bottom-buttons" aria-label="Archive links">
+      <button id="open-catalogue" type="button">Fictions</button>
       <a href="https://noamyr.substack.com/subscribe" target="_blank" rel="noopener noreferrer">Subscribe</a>
       <a href="https://noamyr.substack.com/about" target="_blank" rel="noopener noreferrer">About</a>
       <a href="https://www.d-act.org" target="_blank" rel="noopener noreferrer">Bio</a>
@@ -113,6 +122,9 @@
     </nav>
   </main>
 
-  <script type="module" src="js/diagramView.js"></script>
+  <script src="js/d3.min.js"></script>
+  <script src="js/snapshot.js"></script>
+  <script src="js/request-config.js"></script>
+  <script src="js/diagramView.js"></script>
 </body>
 </html>
