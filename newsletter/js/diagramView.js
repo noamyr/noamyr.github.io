@@ -145,7 +145,11 @@ async function loadArchiveData() {
   const controller = new AbortController(), timeout = setTimeout(()=>controller.abort(), 6500);
   try {
     const [nodes,links] = await Promise.all([d3.csv(nodesCSVURL,{signal:controller.signal,cache:"no-store"}),d3.csv(linksCSVURL,{signal:controller.signal,cache:"no-store"})]);
-    if(!nodes.columns?.includes("title") || !nodes.some(row=>clean(row.title)&&clean(row.category)) || !links.columns?.includes("source")) throw new Error("Unrecognized database");
+    if(!nodes.columns?.includes("title") || !nodes.columns?.includes("sequence") || !nodes.columns?.includes("chronology_date") || !nodes.some(row=>clean(row.title)&&clean(row.category)) || !links.columns?.includes("source")) throw new Error("Unrecognized or outdated catalogue");
+    // Sequence is calculated in the spreadsheet. Do not silently substitute permanent borrowing keys.
+    const studies=nodes.filter(row => clean(row.title) && ["essay","sci-fi"].includes(clean(row.category).toLowerCase()));
+    const order=studies.map(row=>Number(clean(row.sequence))).sort((a,b)=>a-b);
+    if(order.length===0 || !order.every((n,i)=>n===i+1)) throw new Error("Catalogue sequence not yet available");
     state.dataMode = "live";
     return [nodes,links];
   } catch(error) {
@@ -156,7 +160,8 @@ async function loadArchiveData() {
 }
 function appendInlineRelations() {
   const byNumber=new Map(), ambiguous=new Set();
-  for(const node of state.nodes) if(node.number){if(byNumber.has(node.number))ambiguous.add(node.number);else byNumber.set(node.number,node);}
+  // Numeric relation shorthand uses permanent catalogue keys, never mutable public sequence numbers.
+  for(const node of state.nodes) if(node.requestNumber){if(byNumber.has(node.requestNumber))ambiguous.add(node.requestNumber);else byNumber.set(node.requestNumber,node);}
   const pair=(a,b)=>[a,b].sort().join("\u0000"),seen=new Set(state.links.map(l=>pair(l.source,l.target)));
   for(const node of state.nodes){
     for(const raw of node.relatedTo.split(/[,;\n\s]+/)){
@@ -178,9 +183,12 @@ function parseNode(row) {
   const category=clean(row.category).toLowerCase() || "default", fiction=category === "sci-fi";
   // The legacy link column alone does not establish a manuscript's publication status.
   const rawAccess=clean(row.fiction_access).toLowerCase();
-  const fictionAccess=fiction?(!rawAccess||rawAccess==="borrow"?"borrow":rawAccess==="published"?"published":"withheld"):null;
   const requestNumber=clean(row.number)||null;
-  const number=clean(row.sequence)||requestNumber;
+  const hasRequestNumber=/^\d{1,8}$/.test(requestNumber||"");
+  const fictionAccess=fiction?(rawAccess==="published"?"published":(!rawAccess||rawAccess==="borrow")&&hasRequestNumber?"borrow":"withheld"):null;
+  // Only essays and fiction participate in the numbered chronology.
+  const sequence=clean(row.sequence);
+  const number=(category==="essay"||fiction)&&/^[1-9]\d*$/.test(sequence)?sequence:null;
   const id=clean(row.id)||(requestNumber&&/^\d+$/.test(requestNumber)?"study-"+requestNumber:"");
   const link=fiction ? (fictionAccess === "published" ? validHttpURL(row.publication_url) : "") : validHttpURL(row.link);
   return {
