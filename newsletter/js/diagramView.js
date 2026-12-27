@@ -179,11 +179,12 @@ function parseNode(row) {
   // The legacy link column alone does not establish a manuscript's publication status.
   const rawAccess=clean(row.fiction_access).toLowerCase();
   const fictionAccess=fiction?(!rawAccess||rawAccess==="borrow"?"borrow":rawAccess==="published"?"published":"withheld"):null;
-  const number=clean(row.number)||null;
-  const id=clean(row.id)||(number&&/^\d+$/.test(number)?"study-"+number:"");
+  const requestNumber=clean(row.number)||null;
+  const number=clean(row.sequence)||requestNumber;
+  const id=clean(row.id)||(requestNumber&&/^\d+$/.test(requestNumber)?"study-"+requestNumber:"");
   const link=fiction ? (fictionAccess === "published" ? validHttpURL(row.publication_url) : "") : validHttpURL(row.link);
   return {
-    id, title: clean(row.title), number, relatedTo:clean(row.related_to),
+    id, title: clean(row.title), number, requestNumber, relatedTo:clean(row.related_to),
     caption: clean(row.caption), link, fictionAccess, image: clean(row.image) || null,
     category,
     x: !fiction && clean(row.x) && Number.isFinite(+row.x) ? +row.x : undefined,
@@ -2007,7 +2008,7 @@ function constellationGeometry(members) {
 function borrowFormHTML(node){
   const configured=clean(window.ARCHIVE_BORROW_FORM_URL);
   if(/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(configured)){
-    const url=new URL(configured);url.searchParams.set("study",node.number);
+    const url=new URL(configured);url.searchParams.set("study",node.requestNumber);
     return `<div class="borrow-block"><iframe class="borrow-frame" title="Request to borrow ${escapeAttribute(node.title)}" src="${escapeAttribute(url.href)}" loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe><a class="borrow-fallback" href="${escapeAttribute(url.href)}" target="_blank" rel="noopener noreferrer">Open request form if it does not load</a></div>`;
   }
   return `<div class="borrow-block"><form class="borrow-form" data-demo-borrow="true"><label for="borrow-email">Your subscriber email</label><input id="borrow-email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"><button class="preview-action borrow-action" type="submit">Request to borrow</button><p>Your email is used to check your subscription and respond to this request. Reading copies are sent individually in the body of an email, subject to approval.</p><p class="borrow-form-note" role="status">Preview only — delivery is not connected.</p></form></div>`;

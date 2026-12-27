@@ -878,13 +878,13 @@ label {
 .category-mark.mark-fiction { border-radius:0; background:linear-gradient(140deg,transparent 39%,#008949 40%,#008949 59%,transparent 60%); }
 .preview-neighbor span:last-child { flex:1; min-width:0; overflow-wrap:anywhere; }
 .catalogue-row { color:var(--text); }
-.borrow-frame { display:block; width:100%; height:228px; border:0; background:#e5f4e9; }
+.borrow-frame { display:block; width:100%; height:170px; border:0; background:#e5f4e9; }
 .borrow-fallback { display:block; font-size:11px; color:#4a6654; text-align:center; text-decoration:underline; margin-top:3px; }
 .borrow-form label { display:block; font-size:13px; font-weight:600; margin-bottom:5px; }
 .borrow-form input { width:100%; min-height:39px; border:1px solid #9ab9a5; border-radius:6px; padding:8px 10px; background:white; color:#203b2c; font-size:16px; }
 .borrow-form button { width:100%; border:0; margin-top:7px; cursor:pointer; }
 .borrow-form-note { font-weight:600; }
-@media (max-width:900px) { .preview-neighbor { min-height:38px; align-items:center; } .borrow-frame { height:240px; } }
+@media (max-width:900px) { .preview-neighbor { min-height:38px; align-items:center; } .borrow-frame { height:166px; } }
 #preview.fiction-preview { background: #e5f4e9; }
 .borrow-block { margin: 11px 0 7px; }
 .borrow-action { display: block; color: #fff; background: #007b43; border-radius: 6px; padding: 9px 10px; text-align: center; text-decoration: none; font-size: .88rem; font-weight: 600; }
@@ -941,3 +941,5 @@ label {
 /* The marker carries the category signal consistently, including in the catalogue. */
 .catalogue-row .catalogue-title { color: var(--text); }
 
+
+@media (max-width:350px) { .borrow-frame { height:186px; } }
